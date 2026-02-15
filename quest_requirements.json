@@ -1,0 +1,1855 @@
+{
+  "barcrawl": {
+    "name": "Alfred Grimhand's Barcrawl",
+    "slug": "barcrawl",
+    "type": "mini",
+    "difficulty": "Easy",
+    "length": "Medium",
+    "members": false,
+    "description": "Complete this Fremennik 'rite of passage' to gain access to the Barbarian Outpost agility course.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "208 coins",
+      "Food for players with low HP"
+    ],
+    "recommended": [
+      "Teleport to Camelot",
+      "Teleport to Falador",
+      "Teleport to Varrock",
+      "Teleport to Ardougne"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Barbarian Outpost agility course",
+    "rewards": {
+      "quest_points": 0,
+      "xp": {},
+      "unlocks": [
+        "Access to the Barbarian Outpost agility course"
+      ],
+      "raw": "Access to the Barbarian Outpost agility course"
+    }
+  },
+  "bigchompybirdhunting": {
+    "name": "Big Chompy Bird Hunting",
+    "slug": "bigchompybirdhunting",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "members": true,
+    "description": "Rantz the Ogre needs to feed his demanding children, Fycie and Bugs so he wants to go Big Chompy Bird hunting. Problem is, he's all fingers and thumbs when it comes to making ogre arrows. Could someone please give him a hand.",
+    "skill_requirements": {
+      "fletching": 5,
+      "cooking": 30,
+      "ranged": 30
+    },
+    "item_requirements": [
+      "Chisel",
+      "Knife",
+      "Any woodcutting axe",
+      "About 100 feathers",
+      "About 4-5 wolf bones"
+    ],
+    "recommended": [
+      "Weapons/armor to kill a level 64 wolf if necessary (can be safespotted)"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Southeast of Ogre City, which is southeast of Yanille",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "ranged": 735,
+        "fletching": 262,
+        "cooking": 1470
+      },
+      "unlocks": [
+        "ability to make Ogre Arrows"
+      ],
+      "raw": "2 Quest points, 735 Ranged XP, 262 Fletching XP, 1,470 Cooking XP, Ogre Bow, the ability to make Ogre Arrows"
+    }
+  },
+  "biohazard": {
+    "name": "Biohazard",
+    "slug": "biohazard",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Long",
+    "members": true,
+    "description": "Second part of an ongoing adventure. Help Elena discover the truth about the infamous ardounge plague. Smuggle test samples across ardounge to Elena's old mentor.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "12 coins (if you do not have a priest gown top and bottom)",
+      "Priest gown",
+      "Priest gown"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Talk with Elena in Ardougne. She lives just across the street (east) of where her parents live",
+    "rewards": {
+      "quest_points": 3,
+      "xp": {
+        "thieving": 1250
+      },
+      "unlocks": [
+        "ability to use King Lathas' training field"
+      ],
+      "raw": "3 Quest points, 1,250 Thieving XP, the ability to use King Lathas' training field"
+    }
+  },
+  "blackknightsfortress": {
+    "name": "Black Knight's Fortress",
+    "slug": "blackknightsfortress",
+    "type": "free",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "members": false,
+    "description": "The black knights are up to no good. You are hired by the white knights to spy on them and uncover their evil scheme.",
+    "skill_requirements": {
+      "quest_points": 12
+    },
+    "item_requirements": [
+      "Cabbage",
+      "Bronze med helm",
+      "Iron chainbody"
+    ],
+    "recommended": [
+      "Food and/or equipment to run past aggressive level 33 Black Knights"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "3rd floor [?] of White Knights' Castle in Falador",
+    "rewards": {
+      "quest_points": 3,
+      "xp": {},
+      "unlocks": [],
+      "raw": "3 Quest points, 2,500 coins"
+    }
+  },
+  "clocktower": {
+    "name": "Clock Tower",
+    "slug": "clocktower",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "members": true,
+    "description": "Help the confused Brother Kojo find the missing cogs and fix his watch tower. Search the dungeon using brawn and brains to correctly place the four cogs.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Bucket of water (can be obtained during quest)         or         Ice gloves",
+      "Some good armour to get past some level 48 ogres"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Southwest of Ardougne Zoo",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {},
+      "unlocks": [],
+      "raw": "1 Quest point, 500 coins"
+    }
+  },
+  "cooksassistant": {
+    "name": "Cook's Assistant",
+    "slug": "cooksassistant",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": false,
+    "description": "The Lumbridge castle cook is in a mess. It is the Duke of Lumbridge's birthday and the cook is making the cake. He needs a lot of ingredients and doesn't have much time.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Egg",
+      "Bucket of milk",
+      "Pot of flour"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Lumbridge Castle",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "cooking": 300
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 300 Cooking XP, permission to use the Cook's range"
+    }
+  },
+  "deathplateau": {
+    "name": "Death Plateau",
+    "slug": "deathplateau",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "Trolls have come down from the north and are camped on Death Plateau. They are using this base to launch attacks on the principality of Burthorpe! The Imperial Guard is taking heavy losses. They need your help!",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Asgarnian ale",
+      "About 1,000 coins",
+      "10 Cooked Trout",
+      "10 Bread",
+      "Iron bar",
+      "Blurberry special (Not always, Premade works)"
+    ],
+    "recommended": [
+      "Able to hold your own against trolls, Protect from Missiles if you wish to fight the trolls"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Imperial Guard training camp in Burthorpe, North of the Hero's Guild",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {},
+      "unlocks": [
+        "ability to make claws depending on your smithing level, a pair of steel claws, and"
+      ],
+      "raw": "1 quest point, 3k attack exp, the ability to make claws depending on your smithing level, a pair of steel claws, and membership to the Imperial Forces"
+    }
+  },
+  "demonslayer": {
+    "name": "Demon Slayer",
+    "slug": "demonslayer",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "A mighty demon is being summoned to destroy the city of Varrock. You find out you are the one destined to stop him.(or at least to try)",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Bucket of water (can be obtained during quest)",
+      "Bones x25 (can't be noted, but can be delivered in increments)",
+      "Coins (1gp)"
+    ],
+    "recommended": [
+      "Runes for Teleport to Lumbridge",
+      "Runes for Teleport to Varrock",
+      "41 Combat (avoids aggro from level 20 Dark Wizards)"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "The Gypsy in her tent at Varrock Square",
+    "rewards": {
+      "quest_points": 3,
+      "xp": {},
+      "unlocks": [],
+      "raw": "3 Quest points, Silverlight (which is useful for weakening any kind of demon)"
+    }
+  },
+  "digsite": {
+    "name": "Digsite Quest",
+    "slug": "digsite",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Long",
+    "members": true,
+    "description": "Feeling uneducated? Desperate for buried treasure? ...\"There's gold in them there hills\" (well stream actually) as well as many other items that can be found at the digsite. Join the students in their attempt to be a qualified archaeologist, and become experienced in making the earth move! Have you got what it takes to unearth the hidden altar to one of Runescape's lesser-known Gods...?",
+    "skill_requirements": {
+      "thieving": 25,
+      "agility": 10,
+      "herblore": 10
+    },
+    "item_requirements": [
+      "Pestle and mortar",
+      "Vial",
+      "Tinderbox",
+      "Cup of tea (can be stolen from the Varrock tea stall)",
+      "Chisel (only necessary if you do not have a cut opal)",
+      "Opal (can be obtained during quest if you bring a chisel)",
+      "Charcoal (obtainable during the quest)",
+      "2 Ropes (can be slowly obtained during quest, but may be faster to bring your own)"
+    ],
+    "recommended": [
+      "Runes for 1-2 Varrock Teleports",
+      "The ability to run pass level 22 skeletons"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "All the way southeast of Varrock, (north of Al Kharid mine). Go through gate, head east into building with red floor and talk to Examiners",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "mining": 15300,
+        "herblore": 2000
+      },
+      "unlocks": [],
+      "raw": "2 Quest points, 15,300 Mining XP, 2,000 Herblore XP, 2 Gold Bars, the ability to pan and dig at the Dig Site\n    \n    Extra: Show the Curator all Digging Certificates and you can choose between a free Snack (Chocolate Cake) or a Drink (Fruit Blast Cocktail)"
+    }
+  },
+  "dorics": {
+    "name": "Doric's Quest",
+    "slug": "dorics",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": false,
+    "description": "Doric the dwarf is happy to let you use his anvils but first he would like you to run an errand for him.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "6 clay (not soft clay)",
+      "4 copper ores",
+      "2 iron ores"
+    ],
+    "recommended": [
+      "15 Mining",
+      "Any pickaxe"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Doric's Anvil (north of Falador)",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "mining": 1300
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 1,300 Mining XP, 180 coins, permission to use Doric's anvils"
+    }
+  },
+  "dragonslayer": {
+    "name": "Dragon Slayer",
+    "slug": "dragonslayer",
+    "type": "free",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": false,
+    "description": "Prove yourself a true hero. Kill the mighty dragon Elvarg of Crandor Island and earn the right to buy and wear the powerful rune plate mail body.",
+    "skill_requirements": {
+      "quest_points": 32
+    },
+    "item_requirements": [
+      "Unfired bowl (requies 8 crafting to make)",
+      "Wizard's mind bomb",
+      "Lobster pot",
+      "Silk (can be purchased for 2-30 coins or can be stolen with 20 Thieving)",
+      "Hammer",
+      "Dragonfire shield (obtained during quest)",
+      "12 nails",
+      "3 planks",
+      "2,000 coins (and an extra 10,000 coins if you can't cast Telekinetic Grab)"
+    ],
+    "recommended": [
+      "45 Combat",
+      "Lobster or better food",
+      "Adamant or better armor (if using melee)",
+      "Runes for Teleport to Lumbridge",
+      "Ring of recoil",
+      "Ring of dueling (for an emergency teleport)",
+      "A friend to bring you more food"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Guildmaster in the Champion's Guild",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "strength": 18650,
+        "defence": 18650
+      },
+      "unlocks": [
+        "allows you to buy and equip Rune platebody (84,500 gp) and Green Dragonhide Body (10,400 gp) from Oziach"
+      ],
+      "raw": "2 Quest points, 18,650 Strength XP, 18,650 Defence XP. Completing the quest allows you to buy and equip Rune platebody (84,500 gp) and Green Dragonhide Body (10,400 gp) from Oziach."
+    }
+  },
+  "druidicritual": {
+    "name": "Druidic Ritual",
+    "slug": "druidicritual",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "To start using the herblore skill you will need to ask for some training from the druids. However, they require some help with a ritual before they will help you.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Raw beef",
+      "Raw bear meat",
+      "Raw rat meat",
+      "Raw chicken"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Stone circle north of Taverley",
+    "rewards": {
+      "quest_points": 4,
+      "xp": {
+        "herblore": 250
+      },
+      "unlocks": [
+        "access to the Herblore skill"
+      ],
+      "raw": "4 Quest points, 250 Herblore XP, access to the Herblore skill"
+    }
+  },
+  "dwarfcannon": {
+    "name": "Dwarf Cannon",
+    "slug": "dwarfcannon",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": true,
+    "description": "For several years now the dwarven black guard have been developing the lastest in projectile warfare. Now with the constant attack of goblin renegades, the dwarven troops who protect the mines need to put this secret weapon into action. Only with your help can the true power of this cannon be harnessed!",
+    "skill_requirements": {
+      "agility": 20
+    },
+    "item_requirements": [
+      "Runes for Teleport to Falador",
+      "Runes for Teleport to Camelot",
+      "Food at very low combat levels"
+    ],
+    "recommended": [
+      "Runes for Teleport to Falador",
+      "Runes for Teleport to Camelot",
+      "20 Agility is required to cross the log bridge",
+      "Food at very low combat levels"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Talk to the dwarf commander across the log bridge from Seers' Village",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "crafting": 750
+      },
+      "unlocks": [
+        "ability to buy a multicannon for 750k (or individual pieces for 200k each), the ability to make cannonballs"
+      ],
+      "raw": "1 Quest point, 750 Crafting XP, the ability to buy a multicannon for 750k (or individual pieces for 200k each), the ability to make cannonballs"
+    }
+  },
+  "elementalworkshop": {
+    "name": "Elemental Workshop",
+    "slug": "elementalworkshop",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": true,
+    "description": "Hundreds of years ago a mineral was found that had the ability to change the property of magic. The magicians, fearing the effect this may have on there profession, sealed this workshop forever; or so they had hoped. See if you can rediscover the lost knowledge of elemental ore.",
+    "skill_requirements": {
+      "mining": 20,
+      "smithing": 20,
+      "crafting": 20
+    },
+    "item_requirements": [
+      "Any pickaxe",
+      "4 coal",
+      "Hammer",
+      "Thread",
+      "Needle (can be obtained during quest)",
+      "Leather (can be obtained during quest)",
+      "Knife (can be obtained during quest)",
+      "The ability to defeat a level 35 Earth Elemental"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Search the bookcase on the east wall in the house southwest of the bank in Seers' Village",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "crafting": 5000,
+        "smithing": 5000
+      },
+      "unlocks": [
+        "access to the Elemental Workshop, Elemental Shield, as well as the ability to make and wield them"
+      ],
+      "raw": "1 Quest point, 5,000 Crafting XP, 5,000 Smithing XP, access to the Elemental Workshop, Elemental Shield, as well as the ability to make and wield them"
+    }
+  },
+  "ernestthechicken": {
+    "name": "Ernest the Chicken",
+    "slug": "ernestthechicken",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "Veronica is very worried. Her fiancee went into the big spooky manor house to ask for directions. An hour later and he's still not out yet.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Spade (can be obtained during the quest)",
+      "Fish food (can be obtained during the quest)",
+      "Poison (can be obtained during the quest)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "South of Draynor Manor",
+    "rewards": {
+      "quest_points": 4,
+      "xp": {},
+      "unlocks": [],
+      "raw": "4 Quest points, 300 coins"
+    }
+  },
+  "familycrest": {
+    "name": "Family Crest",
+    "slug": "familycrest",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "The Fitzharmon family crest has gone missing, and the family honour has been lost. Can you find the crest and return it to Dimintheis in Varrock? There are 3 different rewards available, but you can only choose one, so choose carefully!",
+    "skill_requirements": {
+      "mining": 40,
+      "smithing": 40,
+      "crafting": 40,
+      "magic": 59
+    },
+    "item_requirements": [
+      "2 Cut rubies",
+      "Any Pickaxe",
+      "Shrimps",
+      "Salmon",
+      "Tuna",
+      "Bass",
+      "Swordfish",
+      "Ring mould",
+      "Necklace mould",
+      "Any antipoison potion",
+      "4 Death runes",
+      "13 Air runes",
+      "3 Water runes",
+      "4 Earth runes",
+      "5 Fire runes"
+    ],
+    "recommended": [
+      "50 Fishing (to obtain a swordfish)",
+      "45 Cooking (to cook a swordfish)",
+      "Decent weapon and armor",
+      "Another Antipoison potion",
+      "Food",
+      "Runes for Teleport to Ardougne or Camelot",
+      "Runes for Teleport to Lumbridge",
+      "Runes for Teleport to Falador",
+      "Runes for Teleport to Varrock"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Southeast of the East Varrock bank",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {},
+      "unlocks": [],
+      "raw": "1 Quest point, a pair of Steel Gauntlets"
+    }
+  },
+  "fightarena": {
+    "name": "Fight Arena",
+    "slug": "fightarena",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Medium",
+    "members": true,
+    "description": "The prosperous Servil family have been abducted by the infamous General Khazard. He plans to have the family battle for his entertainment in the fight arena. Can you rescue the Servil's before the tyrant has these innocent (not to mention wealthy) civillians slain.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "5 coins",
+      "The ability to defeat level 44, 55, and 132 enemies (all can be safespotted)"
+    ],
+    "recommended": [
+      "Decent weapon and armor",
+      "Alternatively: Any Magic level and runes to cast combat spells or 50+ Ranged and ranged gear",
+      "Food"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Lady Servil is southeast of the Gnome Battlefield, on the northwest edge of the arena camp",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "thieving": 3375,
+        "attack": 12175
+      },
+      "unlocks": [],
+      "raw": "2 Quest points, 3,375 Thieving XP, 12,175 Attack XP, 1,000 coins"
+    }
+  },
+  "fishingcontest": {
+    "name": "Fishing Contest",
+    "slug": "fishingcontest",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "The mountain Dwarves home would be an ideal way to get across White Wolf mountain safely. However, the Dwarves aren't too fond of strangers. They will let you through if you can bring them a trophy. The trophy is the prize for the annual Hemenster fishing competition.",
+    "skill_requirements": {
+      "fishing": 10
+    },
+    "item_requirements": [
+      "5 coins",
+      "Fishing rod",
+      "Garlic",
+      "Spade"
+    ],
+    "recommended": [
+      "The ability to run past level 44 enemies",
+      "Food at low combat levels"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "East or west of White Wolf Mountain, talk to the dwarf",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "fishing": 2437
+      },
+      "unlocks": [
+        "access to the underground White Wolf Mountain passage"
+      ],
+      "raw": "1 Quest point, 2,437 Fishing XP, access to the underground White Wolf Mountain passage"
+    }
+  },
+  "gertrudescat": {
+    "name": "Gertrude's Cat",
+    "slug": "gertrudescat",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": true,
+    "description": "Gertrude's cat has been missing for some time now - for her piece of mind her prized pet must be rescued. Handling cats isn't an easy business. They get hungry and need plenty of attention but if you're the pet type, then this is the quest for you!",
+    "skill_requirements": {},
+    "item_requirements": [
+      "100 Coins",
+      "Raw sardine",
+      "Bucket of milk",
+      "Doogle leaves (can be obtained during quest)"
+    ],
+    "recommended": [
+      "Runes for Teleport to Varrock"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Just across the road from Juliet's house, west of Varrock",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "cooking": 1525
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 1,525 Cooking XP, Chocolate Cake, Stew, a Kitten"
+    }
+  },
+  "goblindiplomacy": {
+    "name": "Goblin Diplomacy",
+    "slug": "goblindiplomacy",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "There's a disturbance in the goblin village. Help the goblins solve their dispute so the world doesn't have to worry about rioting goblins.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "3 Goblin Mail",
+      "Blue dye (or 2 woad leaves and 5 coins to obtain a blue dye from Aggie)",
+      "Orange dye (or 3 redberries, 2 onions, and 10 coins to obtain a red and yellow dye from Aggie)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Port Sarim Pub",
+    "rewards": {
+      "quest_points": 5,
+      "xp": {
+        "crafting": 815
+      },
+      "unlocks": [],
+      "raw": "5 Quest points, 815 Crafting XP, 1 Gold Bar"
+    }
+  },
+  "grandtree": {
+    "name": "The Grand Tree",
+    "slug": "grandtree",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "The Grand Tree, which shelters the majority of RuneScape's small gnome population, is dying. Is it human sabotage or an inside job? Help King Shareem to find the true cause and save the tree gnomes from an uncertain fate.",
+    "skill_requirements": {
+      "agility": 25
+    },
+    "item_requirements": [
+      "30 coins",
+      "The ability to beat level 172 demon (can be safespotted)"
+    ],
+    "recommended": [
+      "Access to the Spirit Tree system (requires completion of Tree Gnome Village)",
+      "Runes for Teleport to Watchtower/Ardougne",
+      "Adamant or better armor (if using melee)",
+      "Lobster or better food (if using melee)"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Grand Tree in the Gnome Stronghold northwest of Ardougne",
+    "rewards": {
+      "quest_points": 5,
+      "xp": {
+        "agility": 11200,
+        "attack": 18400,
+        "magic": 2150
+      },
+      "unlocks": [
+        "ability to use spirit tree teleport from gnome stronghold, the ability to use the gnome gliders"
+      ],
+      "raw": "5 Quest points, 11,200 Agility XP, 18,400 Attack XP, 2,150 Magic XP, the ability to use spirit tree teleport from gnome stronghold, the ability to use the gnome gliders"
+    }
+  },
+  "hazeelcult": {
+    "name": "Hazeel Cult",
+    "slug": "hazeelcult",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "Discover the truth behind the Carnillean family fortune. Decide for yourself whether to aid the Carnilleans in retrieving stolen goods, or join the Hazeel cult members in their mission to resurrect the infamous Lord Hazeel.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "None"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "West Ardougne, southeast of the plague gate",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "thieving": 1000
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 1,000 Thieving XP, 2,000 coins, a real cool armour if you side with Clivet"
+    }
+  },
+  "heros": {
+    "name": "Hero's Quest",
+    "slug": "heros",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "Prove you are worthy to enter the hero's guild. To prove your status as a hero you will need to obtain a number of items. There are many challenges standing between you and these items.",
+    "skill_requirements": {
+      "quest_points": 55,
+      "mining": 50,
+      "herblore": 25,
+      "fishing": 53,
+      "cooking": 53
+    },
+    "item_requirements": [
+      "Fishing rod",
+      "Fishing bait",
+      "Unfinished potion (or a harralander and vial of water)",
+      "Any pickaxe"
+    ],
+    "recommended": [
+      "43 Prayer",
+      "Dragonfire shield",
+      "Dusty key",
+      "Food"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "North of Taverley, outside the Hero's guild",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "attack": 3075,
+        "defence": 3075,
+        "strength": 3075,
+        "hitpoints": 3075,
+        "ranged": 2075,
+        "fishing": 2725,
+        "cooking": 2825,
+        "woodcutting": 1575,
+        "firemaking": 1575,
+        "smithing": 2275,
+        "mining": 2575,
+        "herblore": 1325
+      },
+      "unlocks": [
+        "access to the Hero's Guild, ability to buy a Dragon Axe and Mace"
+      ],
+      "raw": "1 Quest point, 3,075 Attack XP, 3,075 Defence XP, 3,075 Strength XP, 3,075 Hitpoints XP, 2,075 Ranged XP, 2,725 Fishing XP, 2,825 Cooking XP, 1,575 Woodcutting XP, 1,575 Firemaking XP, 2,275 Smithing XP, 2,575 Mining XP, 1,325 Herblore XP, access to the Hero's Guild, ability to buy a Dragon Axe and Mace"
+    }
+  },
+  "holygrail": {
+    "name": "Holy Grail",
+    "slug": "holygrail",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "King Arthur is sending out his knights on a quest for the famous holy grail. If you are a knight of the round table go to King Arthur for further orders.",
+    "skill_requirements": {
+      "attack": 20
+    },
+    "item_requirements": [
+      "Excalibur",
+      "Must be able to defeat a level 120 Black Knight Titan with melee (can be flinched)"
+    ],
+    "recommended": [
+      "43 Prayer",
+      "1-2 Prayer Potion",
+      "1-2 Antipoison Potions",
+      "Decent weapon and armor"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Talk to King Arthur in Camelot Castle",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "defence": 15300,
+        "prayer": 11000
+      },
+      "unlocks": [],
+      "raw": "2 Quest points, 15,300 Defence XP, 11,000 Prayer XP"
+    }
+  },
+  "impcatcher": {
+    "name": "Imp Catcher",
+    "slug": "impcatcher",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "The Wizard Grayzag has summoned hundreds of little imps. They have stolen a lot of things belonging to the Wizard Mizgog including his magic beads.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Black bead",
+      "Red bead",
+      "White bead",
+      "Yellow bead"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "3rd floor [?] of the Wizard's Tower south of Draynor Village",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "magic": 375
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 375 Magic XP, Amulet of Accuracy (+4 weapon accuracy)"
+    }
+  },
+  "junglepotion": {
+    "name": "Jungle Potion",
+    "slug": "junglepotion",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "members": true,
+    "description": "Trufitus Shakaya of the Tai Bwo Wannai Village requires that you collect five special jungle herbs for a potion so he can commune with his Gods.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "None"
+    ],
+    "recommended": [
+      "1-2 Antipoison Potions",
+      "Weapon and armor to run past Jogres (level 48)"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Tai Bwo Wannai's circular bamboo house",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "herblore": 775
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 775 Herblore XP"
+    }
+  },
+  "knightssword": {
+    "name": "The Knight's Sword",
+    "slug": "knightssword",
+    "type": "free",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "members": false,
+    "description": "Sir Vyvin's squire is in trouble. He has accidentally lost Sir Vyvin's ceremonial sword. Help him find a replacement without Sir Vyvin finding out.",
+    "skill_requirements": {
+      "mining": 10
+    },
+    "item_requirements": [
+      "Redberry pie",
+      "2 Iron Bars (2 more for every extra sword you may want)",
+      "Blurite ore (1 more for every extra sword you may want; obtained during quest)",
+      "Any pickaxe",
+      "The ability to run past level 57 ice warriors and level 53 ice giants"
+    ],
+    "recommended": [
+      "Runes for 3x Teleport to Falador",
+      "Runes for Teleport to Varrock"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "The courtyard of the White Knight's Castle",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "smithing": 12725
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 12,725 Smithing XP, Blurite sword (if you got Thurgo to make you an extra one)"
+    }
+  },
+  "legends": {
+    "name": "Legends Quest",
+    "slug": "legends",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "Accept the challenge of the Legends Guild to map the Southern part of Karamja Island, make friends with the natives and bring back a prize to display in the Legends Guild Main Hall.",
+    "skill_requirements": {
+      "quest_points": 107,
+      "strength": 50,
+      "prayer": 42,
+      "magic": 56,
+      "agility": 50,
+      "herblore": 45,
+      "thieving": 50,
+      "crafting": 50,
+      "mining": 52,
+      "smithing": 50,
+      "woodcutting": 50
+    },
+    "item_requirements": [
+      "Hammer",
+      "Rope",
+      "Rune axe",
+      "Lockpick",
+      "Vial of water",
+      "Unpowered orb",
+      "Sapphire",
+      "Emerald",
+      "Ruby",
+      "Diamond",
+      "Opal",
+      "Jade",
+      "Red topaz",
+      "Soul rune",
+      "Mind rune",
+      "Earth rune",
+      "2 law runes",
+      "Runes to cast any Charge Orb",
+      "2-3 charcoal",
+      "4-5 papyrus",
+      "2-6 gold bars",
+      "Any pickaxe",
+      "Snake weed (obtainable during quest)",
+      "Ardrigal (obtainable during quest)",
+      "The ability to defeat a level 187 demon"
+    ],
+    "recommended": [
+      "Your best weapons, armor, and food",
+      "Restore potion(4)",
+      "Prayer potion(4)",
+      "Amulet of glory(4)",
+      "Teleportation runes"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Talk to Radimus Erkle in Legends' Guild",
+    "rewards": {
+      "quest_points": 4,
+      "xp": {},
+      "unlocks": [
+        "access to the Legends' Guild (including shop to buy the cape of legends), the ability to wield the dragon sq shield, you can now receive the Rune spear, Dragon spear, and"
+      ],
+      "raw": "4 Quest points, 7,650 experience each in four skills of your choice (limited to Attack, Defence, Strength, Hitpoints, Prayer, Magic, Woodcutting, Crafting, Smithing, Herblore, Agility, Thieving; it is possible to choose the same skill all four times), access to the Legends' Guild (including shop to buy the cape of legends), the ability to wield the dragon sq shield, you can now receive the Rune spear, Dragon spear, and Shield left half from the Gem drop table"
+    }
+  },
+  "lostcity": {
+    "name": "Lost City",
+    "slug": "lostcity",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "Legends tell of a magical lost city hidden in the swamps. Many adventurers have tried to find this city, but it is proving difficult. Can you unlock the secrets of the city of Zanaris?",
+    "skill_requirements": {
+      "crafting": 31,
+      "woodcutting": 36
+    },
+    "item_requirements": [
+      "Any hatchet",
+      "Knife",
+      "Ability to kill a level 101 Tree spirit with limited armour and weapons (can be safespotted)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Speak to Adventurers in the Lumbridge Swamp, south of Lumbridge/Draynor forest",
+    "rewards": {
+      "quest_points": 3,
+      "xp": {},
+      "unlocks": [
+        "access to Zanaris, the ability to wield the Dragon Longsword and Dragon Dagger"
+      ],
+      "raw": "3 Quest points, access to Zanaris, the ability to wield the Dragon Longsword and Dragon Dagger"
+    }
+  },
+  "magearena": {
+    "name": "Mage Arena",
+    "slug": "magearena",
+    "type": "mini",
+    "difficulty": "Hard",
+    "length": "Short",
+    "members": false,
+    "description": "This quest allows you to learn three new magic spells and get three new staves.",
+    "skill_requirements": {
+      "magic": 60
+    },
+    "item_requirements": [
+      "Runes to fight Kolodion",
+      "Something to cut webs (knife/slash weapon)"
+    ],
+    "recommended": [
+      "15 Lobsters",
+      "Mage boosting armour",
+      "Staff of air, Air battlestaff, or Mystic air staff",
+      "~100 Death Runes",
+      "Prayer potion(4)",
+      "55 Combat level"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Mage Arena (West of the Member Wilderness Gate in Level 55 Wilderness)",
+    "rewards": {
+      "quest_points": 0,
+      "xp": {},
+      "unlocks": [
+        "ability to purchase the God Staves, the ability to unlock the god spells (after casting them 100 times in the arena)"
+      ],
+      "raw": "A God Cape of your choice, the ability to purchase the God Staves, the ability to unlock the god spells (after casting them 100 times in the arena)"
+    }
+  },
+  "merlinscrystal": {
+    "name": "Merlin's Crystal",
+    "slug": "merlinscrystal",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "members": true,
+    "description": "Merlin the wizard has carelessly become imprisoned inside a giant crystal. Take up King Arthur's quest to free Merlin and become one of the knights of the round table.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Bat bones (can be obtained during quest)",
+      "Bucket of wax (can be obtained during quest)",
+      "Tinderbox",
+      "Bread",
+      "The ability to fight a level 39 Sir Mordred"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Talk to King Arthur in Camelot Castle",
+    "rewards": {
+      "quest_points": 6,
+      "xp": {},
+      "unlocks": [],
+      "raw": "6 Quest points, Excalibur"
+    }
+  },
+  "monksfriend": {
+    "name": "Monk's Friend",
+    "slug": "monksfriend",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": true,
+    "description": "A monk's child has had their blanket stolen. Find the thieves' den and return the blanket, then help Brother Omad organise the drinks for the child's birthday party.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Jug of water",
+      "Logs or Any hatchet",
+      "Food or armor to run past some thieves (level 14 and 26)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "The monastery south of Ardougne Zoo",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "woodcutting": 2000
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 2,000 Woodcutting XP, 8 Law Runes"
+    }
+  },
+  "murdermystery": {
+    "name": "Murder Mystery",
+    "slug": "murdermystery",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": true,
+    "description": "Lord Sinclair, a highly respected Nobleman of Kandarin has been found murdered in his mansion. Despite the presence of a large number of guards all working hard to solve the crime, local law enforcement officers are totally baffled. Can you use your razor sharp analytical mind to uncover the evidence and unmask the culprit?",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Pot"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Talk to the guard at Lord Sinclair's Mansion",
+    "rewards": {
+      "quest_points": 3,
+      "xp": {
+        "crafting": 1406
+      },
+      "unlocks": [],
+      "raw": "3 Quest points, 1,406 Crafting XP, 2,000 coins"
+    }
+  },
+  "naturespirit": {
+    "name": "Nature Spirit",
+    "slug": "naturespirit",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "After saving the holy man Drezel, he's seeking some assistance again.\n    This time he has a special request for any adventurous sorts to search for the Druid 'Filliman Tarlock' and brave the terrors that infest the swamp of Mort Myre.",
+    "skill_requirements": {
+      "crafting": 18
+    },
+    "item_requirements": [
+      "Ghostspeak amulet",
+      "Silver bar",
+      "Sickle mould",
+      "The ability to defeat a level 30 monster"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Underground passageway of Sarodomin Temple (where you finish the Priest in Peril Quest)",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "defence": 2000,
+        "hitpoints": 2000,
+        "crafting": 3000
+      },
+      "unlocks": [
+        "ability to kill Ghasts in swamp)"
+      ],
+      "raw": "2 Quest points, 2,000 Defence XP, 2,000 Hitpoints XP, 3,000 Crafting XP, a Blessed Silver Sickle, and a Druid Pouch (and with it, the ability to kill Ghasts in swamp)"
+    }
+  },
+  "observatory": {
+    "name": "Observatory Quest",
+    "slug": "observatory",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": true,
+    "description": "The observatory in South West Ardougne has been ransacked by a family of nearby goblins. Can you help the professors to rebuild it? Use your skills at crafting to make the various parts, and fight your way through the cavern under the observatory. Use the telescope and the stars hold a secret for you.",
+    "skill_requirements": {
+      "crafting": 10
+    },
+    "item_requirements": [
+      "Bronze bar",
+      "Molten glass",
+      "3 planks"
+    ],
+    "recommended": [
+      "Antipoison(3)",
+      "Food or armor to run past a level 42 Goblin guard"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "West across the river from the gnome maze, just next to the small goblin town",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "crafting": 2250
+      },
+      "unlocks": [],
+      "raw": "2 Quest points, 2,250 Crafting XP, an Uncut Sapphire, a random reward depending on the constellation you see"
+    }
+  },
+  "piratestreasure": {
+    "name": "Pirate's Treasure",
+    "slug": "piratestreasure",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "Redbeard Frank knows where secret pirate treasure is hidden, it may require some work to persuade him to let you know where though.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "White apron",
+      "30 coins",
+      "Spade (obtainable during quest)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "The pub in Port Sarim",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {},
+      "unlocks": [],
+      "raw": "2 Quest points, 450 coins, a cut Emerald, a Gold Ring"
+    }
+  },
+  "plaguecity": {
+    "name": "Plague City",
+    "slug": "plaguecity",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "A shadow of disease has overcast Ardounge. Edmond's daugher Elena has gone missing in West Ardougne whilst trying to help the plague victims there. See if you can find out what's going on.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "4 buckets of water",
+      "Rope",
+      "Spade",
+      "Dwellberries",
+      "Hangover cure"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "North of the Paladin Tower, in northwest Ardougne",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "mining": 2425
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 2,425 Mining XP, Ardougne teleport scroll, reading it unlocks the Ardougne Teleport with 51 Magic"
+    }
+  },
+  "priestinperil": {
+    "name": "Priest in Peril",
+    "slug": "priestinperil",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "Recently contact has been lost with the temple to Saradomin on Misthalins' Eastern border. King Roald would be very interested to know what has caused this lack of communication, and seeks an adventurer willing to report back to him on the situation.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Bucket",
+      "50 rune essence",
+      "The ability to defeat two level 30 enemies"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "King Roald in Varrock Palace",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "prayer": 1406
+      },
+      "unlocks": [
+        "access to a new town"
+      ],
+      "raw": "1 Quest point, 1,406 Prayer XP, Wolfbane - a special silver dagger that prevents werewolves from shapeshifting into wolves when attacked, and access to a new town"
+    }
+  },
+  "princealirescue": {
+    "name": "Prince Ali Rescue",
+    "slug": "princealirescue",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Long",
+    "members": false,
+    "description": "Prince Ali of Al Kharid has been kidnapped by the scheming Lady Keli. You are hired to stage a rescue mission.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Soft clay",
+      "3 Balls of wool",
+      "Yellow dye",
+      "Ashes",
+      "Jug of water (obtainable during quest) or Bucket of water",
+      "Pot of flour",
+      "Bronze bar",
+      "Pink skirt",
+      "3 beers",
+      "Rope"
+    ],
+    "recommended": [
+      "20 coins or a Ring of Dueling for the Al Kharid toll gate"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Talk to Hassan in the Al Kharid palace",
+    "rewards": {
+      "quest_points": 3,
+      "xp": {},
+      "unlocks": [],
+      "raw": "3 Quest points, 700 coins, free passage through the Al Kharid gate"
+    }
+  },
+  "restlessghost": {
+    "name": "The Restless Ghost",
+    "slug": "restlessghost",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "A ghost is haunting Lumbridge graveyard. The priest of the Lumbridge church of Saradomin wants you to find out how to get rid of it.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "None"
+    ],
+    "recommended": [
+      "The ability to kill or run away from a level 13 skeleton",
+      "Runes for 2x Teleport to Lumbridge"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Lumbridge Chapel",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "prayer": 1125
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 1,125 Prayer XP"
+    }
+  },
+  "romeojuliet": {
+    "name": "Romeo & Juliet",
+    "slug": "romeojuliet",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": false,
+    "description": "Romeo & Juliet are desperately in love, but Juliet's father doesn't approve. Help them to find a way to get married and live happily ever after.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Cadaver berries (can be obtained during quest)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "",
+    "rewards": {
+      "quest_points": 5,
+      "xp": {},
+      "unlocks": [],
+      "raw": "5 Quest points"
+    }
+  },
+  "runemysteries": {
+    "name": "Rune Mysteries Quest",
+    "slug": "runemysteries",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": false,
+    "description": "Recent research at the Wizards Tower has found a way to create Runes for the first time in centuries. Assist the head wizard Sedridor in his research and he too may teach you these secrets!",
+    "skill_requirements": {},
+    "item_requirements": [
+      "None"
+    ],
+    "recommended": [
+      "Runes for Teleport to Lumbridge",
+      "Runes for Teleport to Varrock"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "2nd floor [?] of Lumbridge Castle",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {},
+      "unlocks": [],
+      "raw": "1 Quest point, free teleport to the Rune Essence Mine by speaking to either Aubury or Sedridor"
+    }
+  },
+  "scorpioncatcher": {
+    "name": "Scorpion Catcher",
+    "slug": "scorpioncatcher",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "Thormac has lost his rare lesser kharid scorpions after leaving their cage door open. These scorpions have hidden in areas that are rather difficult to get into. You will have to overcome various challenges (and drink a lot of beer) to get all the scorpions back. If you manage to help him Thormac will improve your battle staffs.",
+    "skill_requirements": {
+      "prayer": 31
+    },
+    "item_requirements": [
+      "Completion of Alfred Grimhand's Barcrawl",
+      "Dusty key",
+      "The ability to go deep in to the Taverley Dungeon"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Thormac the wizard in the Wizard Tower south of Seers Village",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "strength": 6625
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 6,625 Strength XP, Thormac will enchant battlestaves into mystic staves for 40,000 coins"
+    }
+  },
+  "seaslug": {
+    "name": "Sea Slug Quest",
+    "slug": "seaslug",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Short",
+    "members": true,
+    "description": "Something strange is happening on the fishing platform. Missing fishermen and the presence of dozens of strange sea creatures gives cause for concern. Investigate the platform, discover the truth before it's too late.",
+    "skill_requirements": {
+      "firemaking": 30
+    },
+    "item_requirements": [
+      "Swamp paste"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "South of the Legends' Guild and southeast of Ardougne",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "fishing": 7175
+      },
+      "unlocks": [
+        "access to the Fishing Platform"
+      ],
+      "raw": "1 Quest point, 7,175 Fishing XP, Oyster Pearls, access to the Fishing Platform"
+    }
+  },
+  "sheepherder": {
+    "name": "Sheep Herder",
+    "slug": "sheepherder",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": true,
+    "description": "Some plague infected sheep have escaped into East Ardounge. They must be found and disposed off before the whole town is infected, time is of the essence.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "100 coins"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Just south of the Ardougne chapel, east of the bridge over the west/east Ardougne river",
+    "rewards": {
+      "quest_points": 4,
+      "xp": {},
+      "unlocks": [],
+      "raw": "4 Quest points, 3,100 coins"
+    }
+  },
+  "sheepshearer": {
+    "name": "Sheep Shearer",
+    "slug": "sheepshearer",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": false,
+    "description": "Farmer Fred's sheep are getting mighty woolly. He will pay you to shear them.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Shears (obtainable during quest)",
+      "20 Balls of wool (obtainable during quest)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "The house just west of the sheep, northwest of Lumbridge",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "crafting": 150
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 150 Crafting XP, 60 coins"
+    }
+  },
+  "shieldofarrav": {
+    "name": "Shield of Arrav",
+    "slug": "shieldofarrav",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "Varrockian literature tells of a valuable shield, stolen long ago from the museum of Varrock, by a gang of professional thieves. See if you can track down this shield and return it to the museum. You will need a friend to help you complete this quest.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "20 coins (Phoenix Gang)",
+      "Another player who has not done the quest"
+    ],
+    "recommended": [
+      "10 Combat & Food (Black Arm Gang)",
+      "Combat Gear"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Reldo in the palace library of Varrock",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {},
+      "unlocks": [],
+      "raw": "1 Quest point, 600 coins"
+    }
+  },
+  "shilovillage": {
+    "name": "Shilo Village",
+    "slug": "shilovillage",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "New areas in the Southern part of Karamja Island have been discovered with a mysterious village. Who knows what hidden treasures exist, and what dangers lurk to guard them?",
+    "skill_requirements": {
+      "agility": 32,
+      "crafting": 20
+    },
+    "item_requirements": [
+      "Spade",
+      "Rope",
+      "Bronze wire",
+      "Chisel",
+      "Torch or Lit candle",
+      "3 bones",
+      "The ability to kill a level 91, 68, and 93 monster in a row"
+    ],
+    "recommended": [
+      "Decent armour and a weapon",
+      "Good food",
+      "Antipoison(3)",
+      "Prayer potion(3)",
+      "Teleportation Runes"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Deep in the Karamja Jungle. When you see a village surrounded by walls, head east and you will find a man named Mosol",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "crafting": 3875
+      },
+      "unlocks": [
+        "ability to get into Shilo Village, ability to quick travel to Shilo Village using the cart near the Brimhaven docks, ability to mine the gem rocks in Shilo Village mine, up to 2,000 coins if you sell every item you obtained during the quest"
+      ],
+      "raw": "2 Quest points, 3,875 Crafting XP, ability to get into Shilo Village, ability to quick travel to Shilo Village using the cart near the Brimhaven docks, ability to mine the gem rocks in Shilo Village mine, up to 2,000 coins if you sell every item you obtained during the quest"
+    }
+  },
+  "templeofikov": {
+    "name": "Temple of Ikov",
+    "slug": "templeofikov",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "A mysterious stranger called Lucien asks you to go on a mission deep under the Temple of Ikov in central Kandarin. He wants you to retrieve an artifact known as the Staff of Armadyl. Towards the end of the quest you are presented with a choice on how to complete the quest.",
+    "skill_requirements": {
+      "thieving": 42,
+      "ranged": 40
+    },
+    "item_requirements": [
+      "Yew shortbow or better",
+      "20 limpwurt roots",
+      "A light source",
+      "Something to cut webs (knife/slash weapon)",
+      "The ability to defeat a level 84 enemy with Ranged"
+    ],
+    "recommended": [
+      "43 Prayer",
+      "Prayer potion(3)",
+      "Dragon leather ranged armour",
+      "Varrock and Ardougne teleports",
+      "A trustworthy friend to do the quest with"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "In the 'Flying Horse' bar west of the Ardougne River",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "ranged": 10500,
+        "fletching": 8000
+      },
+      "unlocks": [
+        "access to a door in the Temple of Ikov, Shiny key for a shortcut between the Temple of Ikov and McGrubor's Wood, Armadyl pendant (if you sided with Lucien)"
+      ],
+      "raw": "1 Quest point, 10,500 Ranged XP, 8,000 Fletching XP, Boots of lightness, Pendant of Lucien which grants access to a door in the Temple of Ikov, Shiny key for a shortcut between the Temple of Ikov and McGrubor's Wood, Armadyl pendant (if you sided with Lucien)"
+    }
+  },
+  "touristtrap": {
+    "name": "The Tourist Trap",
+    "slug": "touristtrap",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "members": true,
+    "description": "South of Al Kharid a new desert pass has opened up, leading to the dangers of the Kharid desert. Don your desert garb and make sure your waterskin is full before heading off into the trackless dunes in search of desert adventure.",
+    "skill_requirements": {
+      "fletching": 10,
+      "smithing": 20
+    },
+    "item_requirements": [
+      "Desert shirt",
+      "Desert robe",
+      "Desert boots",
+      "Shantay pass",
+      "Hammer",
+      "Bronze bar",
+      "10 feathers",
+      "The ability to defeat a level 47 enemy"
+    ],
+    "recommended": [
+      "Knife",
+      "Waterskin(4)",
+      "3 bronze bars",
+      "50 feathers",
+      "Any pickaxe",
+      "100 coins"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "South of Shantay Pass",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {},
+      "unlocks": [
+        "ability to smith dart tips, the wrought iron key - allows access to a special door inside the Desert Mining Camp which has several higher tier ores inside - including mithril ore and adamantite ore, full slave robes, 6 bronze darts"
+      ],
+      "raw": "2 Quest points, 4,650 XP in your choice of two skills (you may pick same skill twice): Agility, Fletching, Smithing, or Thieving, the ability to smith dart tips, the wrought iron key - allows access to a special door inside the Desert Mining Camp which has several higher tier ores inside - including mithril ore and adamantite ore, full slave robes, 6 bronze darts"
+    }
+  },
+  "treegnomevillage": {
+    "name": "Tree Gnome Village",
+    "slug": "treegnomevillage",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Long",
+    "members": true,
+    "description": "The tree gnomes are in trouble. General Khazard's forces are hunting them to extinction. Find you way through the hedge maze to the gnomes secret treetop village. Then help the gnomes fight Khazard and retrieve the orbs of protection.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "6 logs",
+      "The ability to defeat a level 112 Khazard Warlord"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "King Bolren, next to the huge spirit tree in the middle of the Tree Gnome Maze",
+    "rewards": {
+      "quest_points": 2,
+      "xp": {
+        "attack": 11500
+      },
+      "unlocks": [
+        "ability to use the spirit trees to travel"
+      ],
+      "raw": "2 Quest points, 11,500 Attack XP, a gnome amulet, the ability to use the spirit trees to travel"
+    }
+  },
+  "tribaltotem": {
+    "name": "Tribal Totem",
+    "slug": "tribaltotem",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "members": true,
+    "description": "Lord Handelmort of Ardougne is a collector of exotic artifacts. A recent addition to his private collection is a strange looking totem from Karamja. The Rantuki tribe are not happy about the recent disaperance of their totem.",
+    "skill_requirements": {
+      "thieving": 21
+    },
+    "item_requirements": [
+      "60 coins"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Brimhaven",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "thieving": 1250
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 1,250 Thieving XP, 5 cooked swordfish"
+    }
+  },
+  "trollstronghold": {
+    "name": "Troll Stronghold",
+    "slug": "trollstronghold",
+    "type": "members",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": true,
+    "description": "The Imperial Guards have had struggle with the troll army, The trolls have taken Hostages, Godric and Mad Eadgar, find your way into the stronghold and save them.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Able to hold your own against trolls (can have a max hit of 42), Protect from Missiles if you wish to fight the trolls"
+    ],
+    "recommended": [
+      "Prayer 43+ is helpful, Prayer potion, good armour/weapon"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Imperial Guard's Tent, Speak to Denulth",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {},
+      "unlocks": [],
+      "raw": "1 Quest point, a Law Talisman, and once you have freed the captured man you can trade him logs for stews up on the hill"
+    }
+  },
+  "undergroundpass": {
+    "name": "Underground Pass",
+    "slug": "undergroundpass",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "The Underground Pass, sealed for thousands of years, has now been reopened to reveal a complex labyrinth of tunnels and chasms. You must find a way through, and get one step closer to the evil King Tyras. But the road is long and it could be lonely. When fatigue starts to take it's toll, mental strength is what you'll need...",
+    "skill_requirements": {
+      "ranged": 25
+    },
+    "item_requirements": [
+      "2-6 ropes",
+      "Any bow",
+      "1-10 arrows of any type",
+      "Spade",
+      "The ability to defeat three level 91 demons (safespottable)"
+    ],
+    "recommended": [
+      "79 Combat",
+      "50 Agility to have a better success rate on agility checks",
+      "50 Thieving to access a shortcut",
+      "43 Prayer for Protect from Melee",
+      "Decent magic armor & spells",
+      "Lots of good food",
+      "Teleports to Ardougne",
+      "Telekinetic grab runes"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "East Ardougne, speak to King Lathas",
+    "rewards": {
+      "quest_points": 5,
+      "xp": {
+        "agility": 3000,
+        "attack": 3000
+      },
+      "unlocks": [
+        "ability to use Iban Blast"
+      ],
+      "raw": "5 Quest points, 3,000 Agility XP, 3,000 Attack XP, Staff of Iban, the ability to use Iban Blast"
+    }
+  },
+  "vampireslayer": {
+    "name": "Vampire Slayer",
+    "slug": "vampireslayer",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Medium",
+    "members": false,
+    "description": "The people of Draynor village live in constant terror. Their numbers are dwindling, all due to the foul creature lurking in the manor to the north known as a vampire.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Hammer",
+      "Beer (or 2 coins to buy during quest)",
+      "Decent armor and weapon to defeat a combat level 34 vampire"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Draynor Village",
+    "rewards": {
+      "quest_points": 3,
+      "xp": {
+        "attack": 4825
+      },
+      "unlocks": [],
+      "raw": "3 Quest points, 4,825 Attack XP\n<"
+    }
+  },
+  "watchtower": {
+    "name": "Watch Tower",
+    "slug": "watchtower",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "The Wizards of the Yanille Watch Tower have been reporting increased ogre sightings recently. Use a wide variety of your skills to help the wizards recover their stolen power crystals and stop the advance of the ogre hordes!",
+    "skill_requirements": {
+      "magic": 14,
+      "herblore": 14,
+      "thieving": 15,
+      "agility": 25,
+      "mining": 40
+    },
+    "item_requirements": [
+      "20+ coins",
+      "Gold bar",
+      "Tinderbox",
+      "Death rune",
+      "Lit candle",
+      "Bat bones",
+      "Dragon bones",
+      "Guam leaf",
+      "Vial of water",
+      "Jangerberries",
+      "Pestle and mortar",
+      "2 ropes",
+      "Any pickaxe",
+      "The ability to defeat a level 68 Ogre and run past level 111 Blue dragons"
+    ],
+    "recommended": [
+      "43 Prayer",
+      "Weapon, armour and some food",
+      "Dragonfire shield",
+      "Strange fruit"
+    ],
+    "quest_prerequisites": [],
+    "starting_location": "Watchtower, which is north of Yanille (just follow yanilles north wall to the west and you'll be there)",
+    "rewards": {
+      "quest_points": 4,
+      "xp": {
+        "magic": 12000
+      },
+      "unlocks": [],
+      "raw": "4 Quest points, 12,000 Magic XP, 5,000 coins, Watchtower Teleport (requires level 58 Magic)"
+    }
+  },
+  "waterfall": {
+    "name": "Waterfall Quest",
+    "slug": "waterfall",
+    "type": "members",
+    "difficulty": "Experienced",
+    "length": "Long",
+    "members": true,
+    "description": "Investigate the death of elven leaders of old. Search for the elf King Baxtorian's tomb and discover the mysterious hidden treasure of the waterfall.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Rope",
+      "6 air runes",
+      "6 earth runes",
+      "6 water runes"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "North of Baxtorian Falls, speak to Almera",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "attack": 13750,
+        "strength": 13750
+      },
+      "unlocks": [
+        "allows you to grow flowers)"
+      ],
+      "raw": "1 Quest point, 13,750 Attack XP, 13,750 Strength XP, 2 cut diamonds, 2 gold bars, 40 mithril seeds (allows you to grow flowers)"
+    }
+  },
+  "witchshouse": {
+    "name": "Witches House",
+    "slug": "witchshouse",
+    "type": "members",
+    "difficulty": "Intermediate",
+    "length": "Medium",
+    "members": true,
+    "description": "A young boy who lives in Taverley has kicked his ball into the garden of a scary old lady. He asks you to get it back for him. This proves more difficult than it first sounds.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Cheese",
+      "Leather gloves"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "",
+    "rewards": {
+      "quest_points": 4,
+      "xp": {
+        "hitpoints": 6325
+      },
+      "unlocks": [],
+      "raw": "4 Quest points, 6,325 Hitpoints XP"
+    }
+  },
+  "witchspotion": {
+    "name": "Witch's Potion",
+    "slug": "witchspotion",
+    "type": "free",
+    "difficulty": "Novice",
+    "length": "Short",
+    "members": false,
+    "description": "Become one with your darker side. Tap into your hidden depths of magical potential by making a potion with the help of Hetty the Rimmington witch.",
+    "skill_requirements": {},
+    "item_requirements": [
+      "Burnt meat (can be obtained during quest)",
+      "Eye of newt (or 3 coins to purchase)",
+      "Onion (can be obtained during quest)"
+    ],
+    "recommended": [],
+    "quest_prerequisites": [],
+    "starting_location": "Rimmington's local witch",
+    "rewards": {
+      "quest_points": 1,
+      "xp": {
+        "magic": 325
+      },
+      "unlocks": [],
+      "raw": "1 Quest point, 325 Magic XP"
+    }
+  }
+}

@@ -1,0 +1,8097 @@
+{
+  "duel_rottenfruitshop": {
+    "name": "Shop of Distate",
+    "npc": "duel_fadli",
+    "npc_name": "Fadli",
+    "location": "Unknown",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "rotten_tomato",
+        "quantity": 2000,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "ranging_guild_bowshop": {
+    "name": "Dargaud's Bow and Arrows.",
+    "npc": "ranging_guild_bow_salesman",
+    "npc_name": "Bow and Arrow salesman",
+    "location": "Unknown",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 500,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "arrow_shaft",
+        "quantity": 1000,
+        "restock_rate": 50,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_arrowheads",
+        "quantity": 500,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_arrowheads",
+        "quantity": 400,
+        "restock_rate": 20,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "steel_arrowheads",
+        "quantity": 300,
+        "restock_rate": 30,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "mithril_arrowheads",
+        "quantity": 200,
+        "restock_rate": 40,
+        "base_price": 16,
+        "buy_price": 16,
+        "sell_price": 8
+      },
+      {
+        "item": "adamant_arrowheads",
+        "quantity": 200,
+        "restock_rate": 50,
+        "base_price": 40,
+        "buy_price": 40,
+        "sell_price": 20
+      },
+      {
+        "item": "rune_arrowheads",
+        "quantity": 150,
+        "restock_rate": 60,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 100
+      },
+      {
+        "item": "bronze_arrow",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_arrow",
+        "quantity": 500,
+        "restock_rate": 20,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "steel_arrow",
+        "quantity": 500,
+        "restock_rate": 40,
+        "base_price": 12,
+        "buy_price": 12,
+        "sell_price": 6
+      },
+      {
+        "item": "mithril_arrow",
+        "quantity": 500,
+        "restock_rate": 60,
+        "base_price": 32,
+        "buy_price": 32,
+        "sell_price": 16
+      },
+      {
+        "item": "adamant_arrow",
+        "quantity": 450,
+        "restock_rate": 120,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 40
+      },
+      {
+        "item": "rune_arrow",
+        "quantity": 400,
+        "restock_rate": 130,
+        "base_price": 400,
+        "buy_price": 400,
+        "sell_price": 200
+      },
+      {
+        "item": "shortbow",
+        "quantity": 20,
+        "restock_rate": 50,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 25
+      },
+      {
+        "item": "oak_shortbow",
+        "quantity": 20,
+        "restock_rate": 60,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 50
+      },
+      {
+        "item": "willow_shortbow",
+        "quantity": 20,
+        "restock_rate": 70,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 100
+      },
+      {
+        "item": "longbow",
+        "quantity": 20,
+        "restock_rate": 50,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 40
+      },
+      {
+        "item": "oak_longbow",
+        "quantity": 20,
+        "restock_rate": 60,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 80
+      },
+      {
+        "item": "willow_longbow",
+        "quantity": 20,
+        "restock_rate": 70,
+        "base_price": 320,
+        "buy_price": 320,
+        "sell_price": 160
+      }
+    ]
+  },
+  "ranging_guild_armourshop": {
+    "name": "Aaron's Archery Appendages.",
+    "npc": "ranging_guild_armour_salesman",
+    "npc_name": "Armour salesman",
+    "location": "Unknown",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 500,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "leather_armour",
+        "quantity": 10,
+        "restock_rate": 50,
+        "base_price": 21,
+        "buy_price": 21,
+        "sell_price": 10
+      },
+      {
+        "item": "hardleather_body",
+        "quantity": 10,
+        "restock_rate": 60,
+        "base_price": 170,
+        "buy_price": 170,
+        "sell_price": 85
+      },
+      {
+        "item": "studded_body",
+        "quantity": 10,
+        "restock_rate": 70,
+        "base_price": 850,
+        "buy_price": 850,
+        "sell_price": 425
+      },
+      {
+        "item": "leather_chaps",
+        "quantity": 20,
+        "restock_rate": 50,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 10
+      },
+      {
+        "item": "studded_chaps",
+        "quantity": 15,
+        "restock_rate": 80,
+        "base_price": 750,
+        "buy_price": 750,
+        "sell_price": 375
+      },
+      {
+        "item": "coif",
+        "quantity": 10,
+        "restock_rate": 50,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 100
+      },
+      {
+        "item": "leather_cowl",
+        "quantity": 10,
+        "restock_rate": 70,
+        "base_price": 24,
+        "buy_price": 24,
+        "sell_price": 12
+      },
+      {
+        "item": "leather_vambraces",
+        "quantity": 10,
+        "restock_rate": 150,
+        "base_price": 18,
+        "buy_price": 18,
+        "sell_price": 9
+      }
+    ]
+  },
+  "ranging_guild_tribalshop": {
+    "name": "Authentic Throwing Weapons.",
+    "npc": "ranging_guild_tribal_salesman",
+    "npc_name": "Tribal Weapon Salesman",
+    "location": "Unknown",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 500,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_javelin",
+        "quantity": 900,
+        "restock_rate": 20,
+        "base_price": 4,
+        "buy_price": 5,
+        "sell_price": 2
+      },
+      {
+        "item": "iron_javelin",
+        "quantity": 800,
+        "restock_rate": 20,
+        "base_price": 6,
+        "buy_price": 7,
+        "sell_price": 3
+      },
+      {
+        "item": "steel_javelin",
+        "quantity": 700,
+        "restock_rate": 40,
+        "base_price": 24,
+        "buy_price": 31,
+        "sell_price": 12
+      },
+      {
+        "item": "mithril_javelin",
+        "quantity": 600,
+        "restock_rate": 60,
+        "base_price": 64,
+        "buy_price": 83,
+        "sell_price": 32
+      },
+      {
+        "item": "adamant_javelin",
+        "quantity": 500,
+        "restock_rate": 80,
+        "base_price": 160,
+        "buy_price": 208,
+        "sell_price": 80
+      },
+      {
+        "item": "rune_javelin",
+        "quantity": 400,
+        "restock_rate": 100,
+        "base_price": 400,
+        "buy_price": 520,
+        "sell_price": 200
+      },
+      {
+        "item": "bronze_thrownaxe",
+        "quantity": 900,
+        "restock_rate": 20,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_thrownaxe",
+        "quantity": 800,
+        "restock_rate": 20,
+        "base_price": 7,
+        "buy_price": 9,
+        "sell_price": 3
+      },
+      {
+        "item": "steel_thrownaxe",
+        "quantity": 700,
+        "restock_rate": 40,
+        "base_price": 26,
+        "buy_price": 33,
+        "sell_price": 13
+      },
+      {
+        "item": "mithril_thrownaxe",
+        "quantity": 600,
+        "restock_rate": 60,
+        "base_price": 70,
+        "buy_price": 91,
+        "sell_price": 35
+      },
+      {
+        "item": "adamnt_thrownaxe",
+        "quantity": 500,
+        "restock_rate": 80,
+        "base_price": 176,
+        "buy_price": 228,
+        "sell_price": 88
+      },
+      {
+        "item": "rune_thrownaxe",
+        "quantity": 400,
+        "restock_rate": 100,
+        "base_price": 440,
+        "buy_price": 572,
+        "sell_price": 220
+      }
+    ]
+  },
+  "taxfree": {
+    "name": "Bandit Duty Free",
+    "npc": "noterazzo",
+    "npc_name": "Noterazzo",
+    "location": "Wilderness",
+    "sell_multiplier": 900,
+    "buy_multiplier": 600,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_axe",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 16,
+        "buy_price": 14,
+        "sell_price": 9
+      }
+    ]
+  },
+  "pizzabaseshop": {
+    "name": "Tony's Pizza Bases",
+    "npc": "fat_tony",
+    "npc_name": "Fat tony",
+    "location": "Wilderness",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "pizza_base",
+        "quantity": 30,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      }
+    ]
+  },
+  "aprilfoolshorseshop": {
+    "name": "Diango's Toy Store",
+    "npc": "aprilfoolshorsesalesman",
+    "npc_name": "Diango",
+    "location": "Draynor",
+    "sell_multiplier": 1500,
+    "buy_multiplier": 500,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "horsey_brown",
+        "quantity": 5,
+        "restock_rate": 20,
+        "base_price": 100,
+        "buy_price": 150,
+        "sell_price": 50
+      },
+      {
+        "item": "horsey_white",
+        "quantity": 5,
+        "restock_rate": 20,
+        "base_price": 100,
+        "buy_price": 150,
+        "sell_price": 50
+      },
+      {
+        "item": "horsey_black",
+        "quantity": 5,
+        "restock_rate": 20,
+        "base_price": 100,
+        "buy_price": 150,
+        "sell_price": 50
+      },
+      {
+        "item": "horsey_grey",
+        "quantity": 5,
+        "restock_rate": 20,
+        "base_price": 100,
+        "buy_price": 150,
+        "sell_price": 50
+      }
+    ]
+  },
+  "boozeshop": {
+    "name": "Karamja Wines,Spirits,and Beers.",
+    "npc": "zambo",
+    "npc_name": "Zambo",
+    "location": "Karamja",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "beer",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "karamja_rum",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 21
+      },
+      {
+        "item": "jug_wine",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "generalshop7": {
+    "name": "Karamja General Store",
+    "npc": "generalshopkeeper7",
+    "npc_name": "Shop keeper",
+    "location": "Karamja",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "junglestore": {
+    "name": "Jiminua's Jungle Store.",
+    "npc": "jiminua",
+    "npc_name": "Jiminua",
+    "location": "Karamja",
+    "sell_multiplier": 1500,
+    "buy_multiplier": 500,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "unlit_candle",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 3,
+        "buy_price": 4,
+        "sell_price": 1
+      },
+      {
+        "item": "torch_unlit",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 4,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "rope",
+        "quantity": 10,
+        "restock_rate": 200,
+        "base_price": 18,
+        "buy_price": 27,
+        "sell_price": 9
+      },
+      {
+        "item": "leather_armour",
+        "quantity": 12,
+        "restock_rate": 500,
+        "base_price": 21,
+        "buy_price": 31,
+        "sell_price": 10
+      },
+      {
+        "item": "leather_gloves",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 6,
+        "buy_price": 9,
+        "sell_price": 3
+      },
+      {
+        "item": "leather_boots",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 6,
+        "buy_price": 9,
+        "sell_price": 3
+      },
+      {
+        "item": "cooked_meat",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 4,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "bread",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 12,
+        "buy_price": 18,
+        "sell_price": 6
+      },
+      {
+        "item": "vial_empty",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 2,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "vial_water",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 2,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "pestle_and_mortar",
+        "quantity": 3,
+        "restock_rate": 500,
+        "base_price": 4,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "3doseantipoison",
+        "quantity": 10,
+        "restock_rate": 150,
+        "base_price": 288,
+        "buy_price": 432,
+        "sell_price": 144
+      },
+      {
+        "item": "papyrus",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 10,
+        "buy_price": 15,
+        "sell_price": 5
+      },
+      {
+        "item": "charcoal",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 45,
+        "buy_price": 67,
+        "sell_price": 22
+      },
+      {
+        "item": "knife",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 9,
+        "sell_price": 3
+      },
+      {
+        "item": "hammer",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "machette",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 40,
+        "buy_price": 60,
+        "sell_price": 20
+      },
+      {
+        "item": "chisel",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "spade",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 3,
+        "buy_price": 4,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_axe",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 16,
+        "buy_price": 24,
+        "sell_price": 8
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_axe",
+        "quantity": 5,
+        "restock_rate": 700,
+        "base_price": 56,
+        "buy_price": 84,
+        "sell_price": 28
+      },
+      {
+        "item": "bronze_bar",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 8,
+        "buy_price": 12,
+        "sell_price": 4
+      }
+    ]
+  },
+  "cookeryshop": {
+    "name": "Frenita's Cookery Shop.",
+    "npc": "frenita",
+    "npc_name": "Frenita",
+    "location": "Yanille",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "piedish",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "cooking_apple",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "cake_tin",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 5
+      },
+      {
+        "item": "bowl_empty",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "potato",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "pot_empty",
+        "quantity": 8,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chocolate_bar",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 5
+      },
+      {
+        "item": "pot_flour",
+        "quantity": 8,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 5
+      }
+    ]
+  },
+  "generalshopogre": {
+    "name": "Dal's General Ogre Supplies",
+    "npc": "ogre_trader1",
+    "npc_name": "Ogre trader",
+    "location": "Yanille",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "knife",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 7,
+        "sell_price": 2
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "herbloreshopogre": {
+    "name": "Grud's Herblore Stall.",
+    "npc": "ogre_merchant",
+    "npc_name": "Ogre merchant",
+    "location": "Yanille",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "vial_empty",
+        "quantity": 50,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pestle_and_mortar",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 5,
+        "sell_price": 1
+      },
+      {
+        "item": "eye_of_newt",
+        "quantity": 50,
+        "restock_rate": 20,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      }
+    ]
+  },
+  "magicguildshop": {
+    "name": "Magic Guild Store",
+    "npc": "magic_store_owner",
+    "npc_name": "Magic Store owner",
+    "location": "Yanille",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "firerune",
+        "quantity": 3000,
+        "restock_rate": 18,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "waterrune",
+        "quantity": 3000,
+        "restock_rate": 18,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "airrune",
+        "quantity": 3000,
+        "restock_rate": 18,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "earthrune",
+        "quantity": 3000,
+        "restock_rate": 18,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "mindrune",
+        "quantity": 3000,
+        "restock_rate": 18,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "bodyrune",
+        "quantity": 3000,
+        "restock_rate": 18,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "soulrune",
+        "quantity": 50,
+        "restock_rate": 100,
+        "base_price": 1250,
+        "buy_price": 1250,
+        "sell_price": 750
+      },
+      {
+        "item": "battlestaff",
+        "quantity": 5,
+        "restock_rate": 90,
+        "base_price": 7000,
+        "buy_price": 7000,
+        "sell_price": 4200
+      },
+      {
+        "item": "staff_of_air",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1500,
+        "sell_price": 900
+      },
+      {
+        "item": "staff_of_water",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1500,
+        "sell_price": 900
+      },
+      {
+        "item": "staff_of_earth",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1500,
+        "sell_price": 900
+      },
+      {
+        "item": "staff_of_fire",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1500,
+        "sell_price": 900
+      },
+      {
+        "item": "naturerune",
+        "quantity": 1000,
+        "restock_rate": 300,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 12
+      },
+      {
+        "item": "chaosrune",
+        "quantity": 1000,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 9
+      },
+      {
+        "item": "bloodrune",
+        "quantity": 1000,
+        "restock_rate": 300,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 30
+      },
+      {
+        "item": "lawrune",
+        "quantity": 1000,
+        "restock_rate": 300,
+        "base_price": 40,
+        "buy_price": 40,
+        "sell_price": 24
+      },
+      {
+        "item": "deathrune",
+        "quantity": 1000,
+        "restock_rate": 150,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 18
+      }
+    ]
+  },
+  "lathastrainingstore": {
+    "name": "Armoury",
+    "npc": "lathas_shopkeeper",
+    "npc_name": "Shop keeper",
+    "location": "Combat Training",
+    "sell_multiplier": 1500,
+    "buy_multiplier": 500,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_arrow",
+        "quantity": 200,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bolt",
+        "quantity": 200,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 4,
+        "sell_price": 1
+      },
+      {
+        "item": "shortbow",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 75,
+        "sell_price": 25
+      },
+      {
+        "item": "longbow",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 80,
+        "buy_price": 120,
+        "sell_price": 40
+      },
+      {
+        "item": "crossbow",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 70,
+        "buy_price": 105,
+        "sell_price": 35
+      },
+      {
+        "item": "bronze_arrowheads",
+        "quantity": 800,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_arrowheads",
+        "quantity": 800,
+        "restock_rate": 20,
+        "base_price": 2,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "steel_arrowheads",
+        "quantity": 800,
+        "restock_rate": 40,
+        "base_price": 6,
+        "buy_price": 9,
+        "sell_price": 3
+      },
+      {
+        "item": "mithril_arrowheads",
+        "quantity": 800,
+        "restock_rate": 80,
+        "base_price": 16,
+        "buy_price": 24,
+        "sell_price": 8
+      },
+      {
+        "item": "iron_axe",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 56,
+        "buy_price": 84,
+        "sell_price": 28
+      },
+      {
+        "item": "steel_axe",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 200,
+        "buy_price": 300,
+        "sell_price": 100
+      },
+      {
+        "item": "iron_battleaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 182,
+        "buy_price": 273,
+        "sell_price": 91
+      },
+      {
+        "item": "steel_battleaxe",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 650,
+        "buy_price": 975,
+        "sell_price": 325
+      },
+      {
+        "item": "mithril_battleaxe",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 1690,
+        "buy_price": 2535,
+        "sell_price": 845
+      },
+      {
+        "item": "bronze_2h_sword",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 80,
+        "buy_price": 120,
+        "sell_price": 40
+      },
+      {
+        "item": "iron_2h_sword",
+        "quantity": 3,
+        "restock_rate": 300,
+        "base_price": 280,
+        "buy_price": 420,
+        "sell_price": 140
+      },
+      {
+        "item": "steel_2h_sword",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 1000,
+        "buy_price": 1500,
+        "sell_price": 500
+      },
+      {
+        "item": "black_2h_sword",
+        "quantity": 1,
+        "restock_rate": 700,
+        "base_price": 1920,
+        "buy_price": 2880,
+        "sell_price": 960
+      },
+      {
+        "item": "mithril_2h_sword",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 2600,
+        "buy_price": 3900,
+        "sell_price": 1300
+      },
+      {
+        "item": "adamant_2h_sword",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 6400,
+        "buy_price": 9600,
+        "sell_price": 3200
+      }
+    ]
+  },
+  "topshop": {
+    "name": "Zenesha's Plate Mail Body Shop.",
+    "npc": "zenesha",
+    "npc_name": "Zenesha",
+    "location": "Ardougne East",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_platebody",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 96
+      },
+      {
+        "item": "iron_platebody",
+        "quantity": 1,
+        "restock_rate": 200,
+        "base_price": 560,
+        "buy_price": 560,
+        "sell_price": 336
+      },
+      {
+        "item": "steel_platebody",
+        "quantity": 1,
+        "restock_rate": 400,
+        "base_price": 2000,
+        "buy_price": 2000,
+        "sell_price": 1200
+      },
+      {
+        "item": "black_platebody",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 3840,
+        "buy_price": 3840,
+        "sell_price": 2304
+      },
+      {
+        "item": "mithril_platebody",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 5200,
+        "buy_price": 5200,
+        "sell_price": 3120
+      }
+    ]
+  },
+  "bakery": {
+    "name": "Ardougne Baker's Stall.",
+    "npc": "baker_merchant",
+    "npc_name": "Baker",
+    "location": "Ardougne East",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 800,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bread",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 12,
+        "buy_price": 12,
+        "sell_price": 9
+      },
+      {
+        "item": "cake",
+        "quantity": 3,
+        "restock_rate": 800,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 40
+      },
+      {
+        "item": "chocolate_slice",
+        "quantity": 8,
+        "restock_rate": 200,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 24
+      }
+    ]
+  },
+  "silvershop": {
+    "name": "silvershop",
+    "npc": "",
+    "npc_name": "",
+    "location": "Ardougne East",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "nostringstar",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 200,
+        "buy_price": 260,
+        "sell_price": 80
+      },
+      {
+        "item": "silver_ore",
+        "quantity": 1,
+        "restock_rate": 2000,
+        "base_price": 75,
+        "buy_price": 97,
+        "sell_price": 30
+      },
+      {
+        "item": "silver_bar",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 150,
+        "buy_price": 195,
+        "sell_price": 60
+      }
+    ]
+  },
+  "adventurershop": {
+    "name": "Aemad's Adventuring Supplies.",
+    "npc": "kortan",
+    "npc_name": "Kortan",
+    "location": "Ardougne East",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "vial_empty",
+        "quantity": 500,
+        "restock_rate": 30,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_axe",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 56,
+        "buy_price": 72,
+        "sell_price": 22
+      },
+      {
+        "item": "cooked_meat",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 5,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "ball_of_wool",
+        "quantity": 30,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_arrow",
+        "quantity": 500,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "rope",
+        "quantity": 20,
+        "restock_rate": 100,
+        "base_price": 18,
+        "buy_price": 23,
+        "sell_price": 7
+      },
+      {
+        "item": "papyrus",
+        "quantity": 50,
+        "restock_rate": 1000,
+        "base_price": 10,
+        "buy_price": 13,
+        "sell_price": 4
+      }
+    ]
+  },
+  "spiceshop": {
+    "name": "spiceshop",
+    "npc": "",
+    "npc_name": "",
+    "location": "Ardougne East",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "spicespot",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 230,
+        "buy_price": 299,
+        "sell_price": 92
+      }
+    ]
+  },
+  "furshop": {
+    "name": "Ardougne Fur Stall.",
+    "npc": "fur_merchant",
+    "npc_name": "Fur trader",
+    "location": "Ardougne East",
+    "sell_multiplier": 1200,
+    "buy_multiplier": 950,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "fur",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 12,
+        "sell_price": 9
+      },
+      {
+        "item": "grey_wolf_fur",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 60,
+        "sell_price": 47
+      }
+    ]
+  },
+  "silverstall": {
+    "name": "Ardougne Silver Stall.",
+    "npc": "silver_merchant",
+    "npc_name": "Silver merchant",
+    "location": "Ardougne East",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "nostringstar",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 140
+      },
+      {
+        "item": "silver_ore",
+        "quantity": 1,
+        "restock_rate": 2000,
+        "base_price": 75,
+        "buy_price": 75,
+        "sell_price": 52
+      },
+      {
+        "item": "silver_bar",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 150,
+        "buy_price": 150,
+        "sell_price": 105
+      }
+    ]
+  },
+  "ardougnegemstall": {
+    "name": "Ardougne Gem Stall.",
+    "npc": "gem_merchant",
+    "npc_name": "Gem merchant",
+    "location": "Ardougne East",
+    "sell_multiplier": 1500,
+    "buy_multiplier": 800,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "sapphire",
+        "quantity": 2,
+        "restock_rate": 15000,
+        "base_price": 250,
+        "buy_price": 375,
+        "sell_price": 200
+      },
+      {
+        "item": "emerald",
+        "quantity": 1,
+        "restock_rate": 35000,
+        "base_price": 500,
+        "buy_price": 750,
+        "sell_price": 400
+      },
+      {
+        "item": "ruby",
+        "quantity": 1,
+        "restock_rate": 60000,
+        "base_price": 1000,
+        "buy_price": 1500,
+        "sell_price": 800
+      },
+      {
+        "item": "diamond",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 2000,
+        "buy_price": 3000,
+        "sell_price": 1600
+      }
+    ]
+  },
+  "spicestall": {
+    "name": "Ardougne Spice Stall.",
+    "npc": "spice_merchant",
+    "npc_name": "Spice seller",
+    "location": "Ardougne East",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "spicespot",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 230,
+        "buy_price": 230,
+        "sell_price": 138
+      }
+    ]
+  },
+  "furstall": {
+    "name": "furstall",
+    "npc": "",
+    "npc_name": "",
+    "location": "Ardougne East",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "fur",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 13,
+        "sell_price": 4
+      },
+      {
+        "item": "grey_wolf_fur",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 65,
+        "sell_price": 20
+      }
+    ]
+  },
+  "khazardshop": {
+    "name": "Khazard General Store",
+    "npc": "khazard_shopkeeper",
+    "npc_name": "Shop keeper",
+    "location": "Ardougne East",
+    "sell_multiplier": 1400,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "rope",
+        "quantity": 30,
+        "restock_rate": 20,
+        "base_price": 18,
+        "buy_price": 25,
+        "sell_price": 7
+      },
+      {
+        "item": "pot_flour",
+        "quantity": 30,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 14,
+        "sell_price": 4
+      },
+      {
+        "item": "bucket_bailing",
+        "quantity": 30,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 14,
+        "sell_price": 4
+      },
+      {
+        "item": "swamppaste",
+        "quantity": 500,
+        "restock_rate": 10,
+        "base_price": 30,
+        "buy_price": 42,
+        "sell_price": 12
+      },
+      {
+        "item": "knife",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 8,
+        "sell_price": 2
+      }
+    ]
+  },
+  "generallegends": {
+    "name": "Legends Guild General Store.",
+    "npc": "fionella",
+    "npc_name": "Fionella",
+    "location": "Ardougne East",
+    "sell_multiplier": 1550,
+    "buy_multiplier": 550,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "swordfish",
+        "quantity": 20,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 310,
+        "sell_price": 110
+      },
+      {
+        "item": "apple_pie",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 30,
+        "buy_price": 46,
+        "sell_price": 16
+      },
+      {
+        "item": "3dose1attack",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 12,
+        "buy_price": 18,
+        "sell_price": 6
+      },
+      {
+        "item": "steel_arrow",
+        "quantity": 500,
+        "restock_rate": 100,
+        "base_price": 12,
+        "buy_price": 18,
+        "sell_price": 6
+      }
+    ]
+  },
+  "legendsguildshop": {
+    "name": "Legends Guild Shop of Useful Items.",
+    "npc": "siegfried_erkle",
+    "npc_name": "Siegfried Erkle",
+    "location": "Ardougne East",
+    "sell_multiplier": 1500,
+    "buy_multiplier": 500,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "mithril_seed",
+        "quantity": 6,
+        "restock_rate": 50,
+        "base_price": 200,
+        "buy_price": 300,
+        "sell_price": 100
+      },
+      {
+        "item": "dusty_key",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "silverlight",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 75,
+        "sell_price": 25
+      },
+      {
+        "item": "melzarkey",
+        "quantity": 3,
+        "restock_rate": 300,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "dragonshield_b",
+        "quantity": 1,
+        "restock_rate": 500,
+        "base_price": 500000,
+        "buy_price": 750000,
+        "sell_price": 250000
+      },
+      {
+        "item": "cape_of_legends",
+        "quantity": 3,
+        "restock_rate": 500,
+        "base_price": 450,
+        "buy_price": 675,
+        "sell_price": 225
+      }
+    ]
+  },
+  "fishrestaurant": {
+    "name": "The Shrimp and Parrot",
+    "npc": "alfonse_the_waiter",
+    "npc_name": "Alfonse the waiter",
+    "location": "Brimhaven",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 750,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "herring",
+        "quantity": 5,
+        "restock_rate": 900,
+        "base_price": 15,
+        "buy_price": 19,
+        "sell_price": 11
+      },
+      {
+        "item": "cod",
+        "quantity": 5,
+        "restock_rate": 1100,
+        "base_price": 25,
+        "buy_price": 32,
+        "sell_price": 18
+      },
+      {
+        "item": "tuna",
+        "quantity": 5,
+        "restock_rate": 2300,
+        "base_price": 100,
+        "buy_price": 130,
+        "sell_price": 75
+      },
+      {
+        "item": "lobster",
+        "quantity": 3,
+        "restock_rate": 2600,
+        "base_price": 150,
+        "buy_price": 195,
+        "sell_price": 112
+      },
+      {
+        "item": "swordfish",
+        "quantity": 2,
+        "restock_rate": 2900,
+        "base_price": 200,
+        "buy_price": 260,
+        "sell_price": 150
+      }
+    ]
+  },
+  "amuletshop": {
+    "name": "Davon's Amulet Store",
+    "npc": "davon",
+    "npc_name": "Davon",
+    "location": "Brimhaven",
+    "sell_multiplier": 1200,
+    "buy_multiplier": 900,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "blessedstar",
+        "quantity": 0,
+        "restock_rate": 200,
+        "base_price": 300,
+        "buy_price": 360,
+        "sell_price": 270
+      },
+      {
+        "item": "amulet_of_magic",
+        "quantity": 0,
+        "restock_rate": 200,
+        "base_price": 900,
+        "buy_price": 1080,
+        "sell_price": 810
+      },
+      {
+        "item": "amulet_of_defence",
+        "quantity": 0,
+        "restock_rate": 200,
+        "base_price": 1275,
+        "buy_price": 1530,
+        "sell_price": 1147
+      },
+      {
+        "item": "amulet_of_strength",
+        "quantity": 0,
+        "restock_rate": 200,
+        "base_price": 2025,
+        "buy_price": 2430,
+        "sell_price": 1822
+      },
+      {
+        "item": "amulet_of_power",
+        "quantity": 0,
+        "restock_rate": 200,
+        "base_price": 3525,
+        "buy_price": 4230,
+        "sell_price": 3172
+      }
+    ]
+  },
+  "upassgeneralshop": {
+    "name": "West Ardougne General Store",
+    "npc": "chadwell",
+    "npc_name": "chadwell",
+    "location": "Ardougne West",
+    "sell_multiplier": 1200,
+    "buy_multiplier": 550,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "rope",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 18,
+        "buy_price": 21,
+        "sell_price": 9
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "leather_boots",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 7,
+        "sell_price": 3
+      },
+      {
+        "item": "longbow",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 80,
+        "buy_price": 96,
+        "sell_price": 44
+      },
+      {
+        "item": "bronze_arrow",
+        "quantity": 20,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "salmon",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 60,
+        "sell_price": 27
+      },
+      {
+        "item": "meat_pie",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 18,
+        "sell_price": 8
+      },
+      {
+        "item": "bread",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 12,
+        "buy_price": 14,
+        "sell_price": 6
+      },
+      {
+        "item": "cooked_meat",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      }
+    ]
+  },
+  "armourshop": {
+    "name": "Horvik's Armour Shop.",
+    "npc": "horvik_the_armourer",
+    "npc_name": "Horvik",
+    "location": "Varrock",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_chainbody",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 60,
+        "buy_price": 60,
+        "sell_price": 36
+      },
+      {
+        "item": "iron_chainbody",
+        "quantity": 3,
+        "restock_rate": 200,
+        "base_price": 210,
+        "buy_price": 210,
+        "sell_price": 126
+      },
+      {
+        "item": "steel_chainbody",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 750,
+        "buy_price": 750,
+        "sell_price": 450
+      },
+      {
+        "item": "mithril_chainbody",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 1950,
+        "buy_price": 1950,
+        "sell_price": 1170
+      },
+      {
+        "item": "bronze_platebody",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 96
+      },
+      {
+        "item": "iron_platebody",
+        "quantity": 1,
+        "restock_rate": 200,
+        "base_price": 560,
+        "buy_price": 560,
+        "sell_price": 336
+      },
+      {
+        "item": "steel_platebody",
+        "quantity": 1,
+        "restock_rate": 400,
+        "base_price": 2000,
+        "buy_price": 2000,
+        "sell_price": 1200
+      },
+      {
+        "item": "mithril_platebody",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 5200,
+        "buy_price": 5200,
+        "sell_price": 3120
+      },
+      {
+        "item": "black_platebody",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 3840,
+        "buy_price": 3840,
+        "sell_price": 2304
+      },
+      {
+        "item": "iron_platelegs",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 280,
+        "buy_price": 280,
+        "sell_price": 168
+      },
+      {
+        "item": "studded_body",
+        "quantity": 1,
+        "restock_rate": 700,
+        "base_price": 850,
+        "buy_price": 850,
+        "sell_price": 510
+      },
+      {
+        "item": "studded_chaps",
+        "quantity": 1,
+        "restock_rate": 700,
+        "base_price": 750,
+        "buy_price": 750,
+        "sell_price": 450
+      }
+    ]
+  },
+  "generalshop2": {
+    "name": "Varrock General Store",
+    "npc": "generalshopkeeper2",
+    "npc_name": "Shop keeper",
+    "location": "Varrock",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "runeshop": {
+    "name": "Aubury's Rune Shop.",
+    "npc": "aubury",
+    "npc_name": "Aubury",
+    "location": "Varrock",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "firerune",
+        "quantity": 2000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "waterrune",
+        "quantity": 2000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "airrune",
+        "quantity": 2000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "earthrune",
+        "quantity": 2000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "mindrune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "bodyrune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "chaosrune",
+        "quantity": 500,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 8
+      },
+      {
+        "item": "deathrune",
+        "quantity": 500,
+        "restock_rate": 150,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 16
+      }
+    ]
+  },
+  "swordshop": {
+    "name": "Varrock Swordshop.",
+    "npc": "swordshop2",
+    "npc_name": "Shop assistant",
+    "location": "Varrock",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_sword",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 26,
+        "buy_price": 26,
+        "sell_price": 15
+      },
+      {
+        "item": "iron_sword",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 91,
+        "buy_price": 91,
+        "sell_price": 54
+      },
+      {
+        "item": "steel_sword",
+        "quantity": 4,
+        "restock_rate": 400,
+        "base_price": 325,
+        "buy_price": 325,
+        "sell_price": 195
+      },
+      {
+        "item": "black_sword",
+        "quantity": 3,
+        "restock_rate": 1000,
+        "base_price": 624,
+        "buy_price": 624,
+        "sell_price": 374
+      },
+      {
+        "item": "mithril_sword",
+        "quantity": 3,
+        "restock_rate": 3000,
+        "base_price": 845,
+        "buy_price": 845,
+        "sell_price": 507
+      },
+      {
+        "item": "adamant_sword",
+        "quantity": 2,
+        "restock_rate": 12000,
+        "base_price": 2080,
+        "buy_price": 2080,
+        "sell_price": 1248
+      },
+      {
+        "item": "bronze_longsword",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 40,
+        "buy_price": 40,
+        "sell_price": 24
+      },
+      {
+        "item": "iron_longsword",
+        "quantity": 3,
+        "restock_rate": 200,
+        "base_price": 140,
+        "buy_price": 140,
+        "sell_price": 84
+      },
+      {
+        "item": "steel_longsword",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 500,
+        "buy_price": 500,
+        "sell_price": 300
+      },
+      {
+        "item": "black_longsword",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 960,
+        "buy_price": 960,
+        "sell_price": 576
+      },
+      {
+        "item": "mithril_longsword",
+        "quantity": 2,
+        "restock_rate": 3000,
+        "base_price": 1300,
+        "buy_price": 1300,
+        "sell_price": 780
+      },
+      {
+        "item": "adamant_longsword",
+        "quantity": 1,
+        "restock_rate": 12000,
+        "base_price": 3200,
+        "buy_price": 3200,
+        "sell_price": 1920
+      },
+      {
+        "item": "bronze_dagger",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 6
+      },
+      {
+        "item": "iron_dagger",
+        "quantity": 6,
+        "restock_rate": 200,
+        "base_price": 35,
+        "buy_price": 35,
+        "sell_price": 21
+      },
+      {
+        "item": "steel_dagger",
+        "quantity": 5,
+        "restock_rate": 400,
+        "base_price": 125,
+        "buy_price": 125,
+        "sell_price": 75
+      },
+      {
+        "item": "black_dagger",
+        "quantity": 4,
+        "restock_rate": 1000,
+        "base_price": 240,
+        "buy_price": 240,
+        "sell_price": 144
+      },
+      {
+        "item": "mithril_dagger",
+        "quantity": 3,
+        "restock_rate": 3000,
+        "base_price": 325,
+        "buy_price": 325,
+        "sell_price": 195
+      },
+      {
+        "item": "adamant_dagger",
+        "quantity": 2,
+        "restock_rate": 12000,
+        "base_price": 800,
+        "buy_price": 800,
+        "sell_price": 480
+      }
+    ]
+  },
+  "archeryshop": {
+    "name": "Lowe's Archery Emporium",
+    "npc": "lowe",
+    "npc_name": "Lowe",
+    "location": "Varrock",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_arrow",
+        "quantity": 2000,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_arrow",
+        "quantity": 1500,
+        "restock_rate": 15,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "steel_arrow",
+        "quantity": 1000,
+        "restock_rate": 20,
+        "base_price": 12,
+        "buy_price": 12,
+        "sell_price": 6
+      },
+      {
+        "item": "bolt",
+        "quantity": 1500,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "shortbow",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 27
+      },
+      {
+        "item": "longbow",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 44
+      },
+      {
+        "item": "oak_shortbow",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 55
+      },
+      {
+        "item": "oak_longbow",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 88
+      },
+      {
+        "item": "crossbow",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 70,
+        "buy_price": 70,
+        "sell_price": 38
+      }
+    ]
+  },
+  "fancyclothesstore": {
+    "name": "Fancy Clothes Store",
+    "npc": "tailorp",
+    "npc_name": "Fancy dress shop owner",
+    "location": "Varrock",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "chefs_hat",
+        "quantity": 0,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bluewizhat",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "yellow_cape",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 32,
+        "buy_price": 41,
+        "sell_price": 12
+      },
+      {
+        "item": "grey_wolf_fur",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 65,
+        "sell_price": 20
+      },
+      {
+        "item": "fur",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 13,
+        "sell_price": 4
+      },
+      {
+        "item": "needle",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "thread",
+        "quantity": 100,
+        "restock_rate": 5,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "leather_gloves",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 7,
+        "sell_price": 2
+      },
+      {
+        "item": "leather_boots",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 7,
+        "sell_price": 2
+      },
+      {
+        "item": "priest_robe",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "priest_gown",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "brown_apron",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pink_skirt",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "black_skirt",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "blue_skirt",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "red_cape",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "eye_patch",
+        "quantity": 3,
+        "restock_rate": 2000,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      }
+    ]
+  },
+  "staffshop": {
+    "name": "staffshop",
+    "npc": "",
+    "npc_name": "",
+    "location": "Varrock",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "plainstaff",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 19,
+        "sell_price": 6
+      },
+      {
+        "item": "magic_staff",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 260,
+        "sell_price": 80
+      },
+      {
+        "item": "staff_of_air",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      },
+      {
+        "item": "staff_of_water",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      },
+      {
+        "item": "staff_of_earth",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      },
+      {
+        "item": "staff_of_fire",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      }
+    ]
+  },
+  "memberstaffshop": {
+    "name": "memberstaffshop",
+    "npc": "",
+    "npc_name": "",
+    "location": "Varrock",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "battlestaff",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 7000,
+        "buy_price": 9100,
+        "sell_price": 2800
+      },
+      {
+        "item": "plainstaff",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 19,
+        "sell_price": 6
+      },
+      {
+        "item": "magic_staff",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 260,
+        "sell_price": 80
+      },
+      {
+        "item": "staff_of_air",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      },
+      {
+        "item": "staff_of_water",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      },
+      {
+        "item": "staff_of_earth",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      },
+      {
+        "item": "staff_of_fire",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 1500,
+        "buy_price": 1950,
+        "sell_price": 600
+      }
+    ]
+  },
+  "clotheshop": {
+    "name": "Thessalia Fine Clothes.",
+    "npc": "thessalia",
+    "npc_name": "Thessalia",
+    "location": "Varrock",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "white_apron",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "leather_armour",
+        "quantity": 12,
+        "restock_rate": 100,
+        "base_price": 21,
+        "buy_price": 21,
+        "sell_price": 11
+      },
+      {
+        "item": "leather_gloves",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "leather_boots",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "brown_apron",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pink_skirt",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "black_skirt",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "blue_skirt",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "red_cape",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "silk",
+        "quantity": 5,
+        "restock_rate": 500,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 16
+      },
+      {
+        "item": "priest_robe",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 2
+      },
+      {
+        "item": "priest_gown",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 2
+      }
+    ]
+  },
+  "teashop": {
+    "name": "Ye Olde Tea Shoppe",
+    "npc": "tea_seller",
+    "npc_name": "Tea seller",
+    "location": "Varrock",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "cup_of_tea",
+        "quantity": 20,
+        "restock_rate": 50,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 6
+      }
+    ]
+  },
+  "championshop": {
+    "name": "Valaine's Shop of Champions.",
+    "npc": "valaine",
+    "npc_name": "Valaine",
+    "location": "Varrock",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "blue_cape",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 32,
+        "buy_price": 41,
+        "sell_price": 12
+      },
+      {
+        "item": "black_full_helm",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 1056,
+        "buy_price": 1372,
+        "sell_price": 422
+      },
+      {
+        "item": "black_platelegs",
+        "quantity": 1,
+        "restock_rate": 20000,
+        "base_price": 1920,
+        "buy_price": 2496,
+        "sell_price": 768
+      },
+      {
+        "item": "adamant_platebody",
+        "quantity": 1,
+        "restock_rate": 8000,
+        "base_price": 12800,
+        "buy_price": 16640,
+        "sell_price": 5120
+      }
+    ]
+  },
+  "runiteshop": {
+    "name": "Scavvo's Rune Store.",
+    "npc": "scavvo",
+    "npc_name": "Scavvo",
+    "location": "Varrock",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "rune_plateskirt",
+        "quantity": 1,
+        "restock_rate": 12000,
+        "base_price": 64000,
+        "buy_price": 64000,
+        "sell_price": 38400
+      },
+      {
+        "item": "rune_platelegs",
+        "quantity": 1,
+        "restock_rate": 11500,
+        "base_price": 64000,
+        "buy_price": 64000,
+        "sell_price": 38400
+      },
+      {
+        "item": "rune_mace",
+        "quantity": 1,
+        "restock_rate": 7000,
+        "base_price": 14400,
+        "buy_price": 14400,
+        "sell_price": 8640
+      },
+      {
+        "item": "rune_chainbody",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 50000,
+        "buy_price": 50000,
+        "sell_price": 30000
+      },
+      {
+        "item": "rune_longsword",
+        "quantity": 1,
+        "restock_rate": 14000,
+        "base_price": 32000,
+        "buy_price": 32000,
+        "sell_price": 19200
+      },
+      {
+        "item": "rune_sword",
+        "quantity": 1,
+        "restock_rate": 10000,
+        "base_price": 20800,
+        "buy_price": 20800,
+        "sell_price": 12480
+      },
+      {
+        "item": "dragonhide_chaps",
+        "quantity": 1,
+        "restock_rate": 500,
+        "base_price": 3900,
+        "buy_price": 3900,
+        "sell_price": 2340
+      },
+      {
+        "item": "dragon_vambraces",
+        "quantity": 1,
+        "restock_rate": 500,
+        "base_price": 2500,
+        "buy_price": 2500,
+        "sell_price": 1500
+      },
+      {
+        "item": "coif",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 120
+      }
+    ]
+  },
+  "werewolfstore1": {
+    "name": "Rufus' Meat Emporium",
+    "npc": "werewolfshopkeeper1",
+    "npc_name": "Rufus",
+    "location": "Canifis",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "raw_beef",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_chicken",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_rat_meat",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_bear_meat",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_trout",
+        "quantity": 5,
+        "restock_rate": 500,
+        "base_price": 20,
+        "buy_price": 26,
+        "sell_price": 14
+      },
+      {
+        "item": "raw_pike",
+        "quantity": 5,
+        "restock_rate": 500,
+        "base_price": 25,
+        "buy_price": 32,
+        "sell_price": 17
+      },
+      {
+        "item": "raw_salmon",
+        "quantity": 5,
+        "restock_rate": 500,
+        "base_price": 50,
+        "buy_price": 65,
+        "sell_price": 35
+      },
+      {
+        "item": "raw_shark",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 300,
+        "buy_price": 390,
+        "sell_price": 210
+      }
+    ]
+  },
+  "werewolfstore2": {
+    "name": "Barkers' Habidashery",
+    "npc": "werewolfshopkeeper2",
+    "npc_name": "Barker",
+    "location": "Canifis",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "wolfenboots_grey",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobetop_grey",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobebottom_grey",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenhat_grey",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfengloves_grey",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenboots_crimson",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobetop_crimson",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobebottom_crimson",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenhat_crimson",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfengloves_crimson",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenboots_tangerine",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobetop_tangerine",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobebottom_tangerine",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenhat_tangerine",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfengloves_tangerine",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenboots_ocean",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobetop_ocean",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobebottom_ocean",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenhat_ocean",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfengloves_ocean",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenboots_purple",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobetop_purple",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenrobebottom_purple",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfenhat_purple",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "wolfengloves_purple",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 500,
+        "buy_price": 650,
+        "sell_price": 200
+      },
+      {
+        "item": "red_cape",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "black_cape",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 7,
+        "buy_price": 9,
+        "sell_price": 2
+      },
+      {
+        "item": "blue_cape",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 32,
+        "buy_price": 41,
+        "sell_price": 12
+      },
+      {
+        "item": "yellow_cape",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 32,
+        "buy_price": 41,
+        "sell_price": 12
+      },
+      {
+        "item": "green_cape",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 32,
+        "buy_price": 41,
+        "sell_price": 12
+      }
+    ]
+  },
+  "werewolfgeneralstore": {
+    "name": "General Store",
+    "npc": "werewolfshopkeeper3",
+    "npc_name": "Fidelio",
+    "location": "Canifis",
+    "sell_multiplier": 2000,
+    "buy_multiplier": 100,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "needle",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "thread",
+        "quantity": 50,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 4,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 2,
+        "sell_price": 1
+      }
+    ]
+  },
+  "dragonaxeshop": {
+    "name": "Happy Heroes' Hemporium.",
+    "npc": "helemos",
+    "npc_name": "Helemos",
+    "location": "Unknown",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "dragon_battleaxe",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 200000,
+        "buy_price": 200000,
+        "sell_price": 110000
+      },
+      {
+        "item": "dragon_mace",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 50000,
+        "buy_price": 50000,
+        "sell_price": 27500
+      }
+    ]
+  },
+  "2handedshop": {
+    "name": "Gaius' Two Handed Shop.",
+    "npc": "gaius",
+    "npc_name": "Gaius",
+    "location": "Taverly",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_2h_sword",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 48
+      },
+      {
+        "item": "iron_2h_sword",
+        "quantity": 3,
+        "restock_rate": 300,
+        "base_price": 280,
+        "buy_price": 280,
+        "sell_price": 168
+      },
+      {
+        "item": "steel_2h_sword",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 1000,
+        "buy_price": 1000,
+        "sell_price": 600
+      },
+      {
+        "item": "black_2h_sword",
+        "quantity": 1,
+        "restock_rate": 700,
+        "base_price": 1920,
+        "buy_price": 1920,
+        "sell_price": 1152
+      },
+      {
+        "item": "mithril_2h_sword",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 2600,
+        "buy_price": 2600,
+        "sell_price": 1560
+      },
+      {
+        "item": "adamant_2h_sword",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 6400,
+        "buy_price": 6400,
+        "sell_price": 3840
+      }
+    ]
+  },
+  "herbloreshop": {
+    "name": "Jatix's Herblore Shop.",
+    "npc": "jatix",
+    "npc_name": "Jatix",
+    "location": "Taverly",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "vial_empty",
+        "quantity": 800,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pestle_and_mortar",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "eye_of_newt",
+        "quantity": 800,
+        "restock_rate": 20,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      }
+    ]
+  },
+  "craftingshop": {
+    "name": "Rommiks Crafty Supplies.",
+    "npc": "rommik",
+    "npc_name": "Rommik",
+    "location": "Rimmington",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 650,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "ring_mould",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "necklace_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "amulet_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "needle",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "thread",
+        "quantity": 100,
+        "restock_rate": 5,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "holy_symbol_mould",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "sickle_mould",
+        "quantity": 6,
+        "restock_rate": 15,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 6
+      }
+    ]
+  },
+  "generalshop6": {
+    "name": "Rimmington General Store",
+    "npc": "generalshopkeeper6",
+    "npc_name": "Shop keeper",
+    "location": "Rimmington",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "craftingshop_free": {
+    "name": "craftingshop_free",
+    "npc": "",
+    "npc_name": "",
+    "location": "Rimmington",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "ring_mould",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "necklace_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "amulet_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "needle",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "thread",
+        "quantity": 100,
+        "restock_rate": 5,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "holy_symbol_mould",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      }
+    ]
+  },
+  "generalshop5": {
+    "name": "Edgeville General Store",
+    "npc": "generalshopkeeper5",
+    "npc_name": "Shop keeper",
+    "location": "Edgeville",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "runeplateshop": {
+    "name": "oziach",
+    "npc": "oziach",
+    "npc_name": "Oziach",
+    "location": "Edgeville",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "rune_platebody",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 65000,
+        "buy_price": 84500,
+        "sell_price": 26000
+      },
+      {
+        "item": "dragonhide_body",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 7800,
+        "buy_price": 10140,
+        "sell_price": 3120
+      }
+    ]
+  },
+  "axeshop": {
+    "name": "Bob's Brilliant Axes.",
+    "npc": "bob",
+    "npc_name": "Bob",
+    "location": "Lumbridge",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_axe",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 16,
+        "buy_price": 16,
+        "sell_price": 9
+      },
+      {
+        "item": "iron_axe",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 56,
+        "buy_price": 56,
+        "sell_price": 33
+      },
+      {
+        "item": "steel_axe",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 120
+      },
+      {
+        "item": "iron_battleaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 182,
+        "buy_price": 182,
+        "sell_price": 109
+      },
+      {
+        "item": "steel_battleaxe",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 650,
+        "buy_price": 650,
+        "sell_price": 390
+      },
+      {
+        "item": "mithril_battleaxe",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 1690,
+        "buy_price": 1690,
+        "sell_price": 1014
+      }
+    ]
+  },
+  "generalshop1": {
+    "name": "Lumbridge General Store",
+    "npc": "generalshopkeeper1",
+    "npc_name": "Shop keeper",
+    "location": "Lumbridge",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "newcomer_map",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "scimitarshop": {
+    "name": "Zeke's Superior Scimitars.",
+    "npc": "zeke",
+    "npc_name": "Zeke",
+    "location": "Alkharid",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_scimitar",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 32,
+        "buy_price": 32,
+        "sell_price": 17
+      },
+      {
+        "item": "iron_scimitar",
+        "quantity": 3,
+        "restock_rate": 200,
+        "base_price": 112,
+        "buy_price": 112,
+        "sell_price": 61
+      },
+      {
+        "item": "steel_scimitar",
+        "quantity": 2,
+        "restock_rate": 600,
+        "base_price": 400,
+        "buy_price": 400,
+        "sell_price": 220
+      },
+      {
+        "item": "mithril_scimitar",
+        "quantity": 1,
+        "restock_rate": 4000,
+        "base_price": 1040,
+        "buy_price": 1040,
+        "sell_price": 572
+      }
+    ]
+  },
+  "legsshop": {
+    "name": "Louie's Armoured Legs Bazaar.",
+    "npc": "louie_legs",
+    "npc_name": "Louie legs",
+    "location": "Alkharid",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 650,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_platelegs",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 52
+      },
+      {
+        "item": "iron_platelegs",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 280,
+        "buy_price": 280,
+        "sell_price": 182
+      },
+      {
+        "item": "steel_platelegs",
+        "quantity": 2,
+        "restock_rate": 900,
+        "base_price": 1000,
+        "buy_price": 1000,
+        "sell_price": 650
+      },
+      {
+        "item": "black_platelegs",
+        "quantity": 1,
+        "restock_rate": 1200,
+        "base_price": 1920,
+        "buy_price": 1920,
+        "sell_price": 1248
+      },
+      {
+        "item": "mithril_platelegs",
+        "quantity": 1,
+        "restock_rate": 2000,
+        "base_price": 2600,
+        "buy_price": 2600,
+        "sell_price": 1690
+      },
+      {
+        "item": "adamant_platelegs",
+        "quantity": 1,
+        "restock_rate": 13000,
+        "base_price": 6400,
+        "buy_price": 6400,
+        "sell_price": 4160
+      }
+    ]
+  },
+  "generalshop3": {
+    "name": "Al-Kharid General Store",
+    "npc": "generalshopkeeper3",
+    "npc_name": "Shop keeper",
+    "location": "Alkharid",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "skirtshop": {
+    "name": "Ranael's Super Skirt Store.",
+    "npc": "ranael",
+    "npc_name": "Ranael",
+    "location": "Alkharid",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 650,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_plateskirt",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 52
+      },
+      {
+        "item": "iron_plateskirt",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 280,
+        "buy_price": 280,
+        "sell_price": 182
+      },
+      {
+        "item": "steel_plateskirt",
+        "quantity": 2,
+        "restock_rate": 900,
+        "base_price": 1000,
+        "buy_price": 1000,
+        "sell_price": 650
+      },
+      {
+        "item": "black_plateskirt",
+        "quantity": 1,
+        "restock_rate": 1200,
+        "base_price": 1920,
+        "buy_price": 1920,
+        "sell_price": 1248
+      },
+      {
+        "item": "mithril_plateskirt",
+        "quantity": 1,
+        "restock_rate": 2000,
+        "base_price": 2600,
+        "buy_price": 2600,
+        "sell_price": 1690
+      },
+      {
+        "item": "adamant_plateskirt",
+        "quantity": 1,
+        "restock_rate": 13000,
+        "base_price": 6400,
+        "buy_price": 6400,
+        "sell_price": 4160
+      }
+    ]
+  },
+  "gemshop2": {
+    "name": "Gem Trader.",
+    "npc": "gem_trader",
+    "npc_name": "Gem trader",
+    "location": "Alkharid",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "uncut_sapphire",
+        "quantity": 1,
+        "restock_rate": 25000,
+        "base_price": 25,
+        "buy_price": 25,
+        "sell_price": 17
+      },
+      {
+        "item": "uncut_emerald",
+        "quantity": 1,
+        "restock_rate": 40000,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 35
+      },
+      {
+        "item": "uncut_ruby",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 70
+      },
+      {
+        "item": "uncut_diamond",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 140
+      },
+      {
+        "item": "sapphire",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 250,
+        "buy_price": 250,
+        "sell_price": 175
+      },
+      {
+        "item": "emerald",
+        "quantity": 1,
+        "restock_rate": 35000,
+        "base_price": 500,
+        "buy_price": 500,
+        "sell_price": 350
+      },
+      {
+        "item": "ruby",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 1000,
+        "buy_price": 1000,
+        "sell_price": 700
+      },
+      {
+        "item": "diamond",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 2000,
+        "buy_price": 2000,
+        "sell_price": 1400
+      }
+    ]
+  },
+  "craftingshop2": {
+    "name": "Dommiks Crafting Store.",
+    "npc": "dommik",
+    "npc_name": "Dommik",
+    "location": "Alkharid",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 650,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "ring_mould",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "necklace_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "amulet_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "needle",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "thread",
+        "quantity": 100,
+        "restock_rate": 5,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "holy_symbol_mould",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "sickle_mould",
+        "quantity": 6,
+        "restock_rate": 15,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 6
+      }
+    ]
+  },
+  "craftingshop2_free": {
+    "name": "craftingshop2_free",
+    "npc": "",
+    "npc_name": "",
+    "location": "Alkharid",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "ring_mould",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "necklace_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "amulet_mould",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "needle",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "thread",
+        "quantity": 100,
+        "restock_rate": 5,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "holy_symbol_mould",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 6,
+        "sell_price": 2
+      }
+    ]
+  },
+  "dragonswordshop": {
+    "name": "jakut",
+    "npc": "jakut",
+    "npc_name": "Jakut",
+    "location": "Lostcity",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "dragon_longsword",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 100000,
+        "buy_price": 100000,
+        "sell_price": 60000
+      },
+      {
+        "item": "dragon_dagger",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 30000,
+        "buy_price": 30000,
+        "sell_price": 18000
+      }
+    ]
+  },
+  "cheapringshop": {
+    "name": "irksol",
+    "npc": "irksol",
+    "npc_name": "Irksol",
+    "location": "Lostcity",
+    "sell_multiplier": 500,
+    "buy_multiplier": 300,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "ruby_ring",
+        "quantity": 5,
+        "restock_rate": 500,
+        "base_price": 2025,
+        "buy_price": 1012,
+        "sell_price": 607
+      }
+    ]
+  },
+  "generalshop8": {
+    "name": "Zanaris General Store",
+    "npc": "generalshopkeeper8",
+    "npc_name": "Fairy shop keeper",
+    "location": "Lostcity",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "herbloreshop2": {
+    "name": "Frincos Fabulous Herb Store.",
+    "npc": "frincos",
+    "npc_name": "Frincos",
+    "location": "Entrana",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "vial_empty",
+        "quantity": 50,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pestle_and_mortar",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "eye_of_newt",
+        "quantity": 50,
+        "restock_rate": 20,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      }
+    ]
+  },
+  "mcannonshop": {
+    "name": "Multi cannon parts for sale:",
+    "npc": "nulodion",
+    "npc_name": "Nulodion",
+    "location": "Falador",
+    "sell_multiplier": 1070,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "twpart1",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 187500,
+        "buy_price": 200625,
+        "sell_price": 75000
+      },
+      {
+        "item": "twpart2",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 187500,
+        "buy_price": 200625,
+        "sell_price": 75000
+      },
+      {
+        "item": "twpart3",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 187500,
+        "buy_price": 200625,
+        "sell_price": 75000
+      },
+      {
+        "item": "twpart4",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 187500,
+        "buy_price": 200625,
+        "sell_price": 75000
+      },
+      {
+        "item": "mcannonbook",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 4
+      },
+      {
+        "item": "ammo_mould",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 2
+      }
+    ]
+  },
+  "miningstore": {
+    "name": "Drogo's Mining Emporium.",
+    "npc": "drogo",
+    "npc_name": "Drogo dwarf",
+    "location": "Falador",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "hammer",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "copper_ore",
+        "quantity": 0,
+        "restock_rate": 15000,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      },
+      {
+        "item": "tin_ore",
+        "quantity": 0,
+        "restock_rate": 15000,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      },
+      {
+        "item": "iron_ore",
+        "quantity": 0,
+        "restock_rate": 5000,
+        "base_price": 17,
+        "buy_price": 17,
+        "sell_price": 11
+      },
+      {
+        "item": "coal",
+        "quantity": 0,
+        "restock_rate": 5000,
+        "base_price": 45,
+        "buy_price": 45,
+        "sell_price": 31
+      },
+      {
+        "item": "bronze_bar",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 8,
+        "buy_price": 8,
+        "sell_price": 5
+      },
+      {
+        "item": "iron_bar",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 28,
+        "buy_price": 28,
+        "sell_price": 19
+      },
+      {
+        "item": "gold_bar",
+        "quantity": 0,
+        "restock_rate": 3000,
+        "base_price": 300,
+        "buy_price": 300,
+        "sell_price": 210
+      }
+    ]
+  },
+  "generaldwarf": {
+    "name": "Dwarven shopping store",
+    "npc": "dwarven_shopkeeper",
+    "npc_name": "Dwarf",
+    "location": "Falador",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 300,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "pickaxeshop": {
+    "name": "Nurmof's Pickaxe Shop.",
+    "npc": "nurmof",
+    "npc_name": "Nurmof",
+    "location": "Falador",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 6,
+        "restock_rate": 50,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_pickaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 140,
+        "buy_price": 140,
+        "sell_price": 84
+      },
+      {
+        "item": "steel_pickaxe",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 500,
+        "buy_price": 500,
+        "sell_price": 300
+      },
+      {
+        "item": "mithril_pickaxe",
+        "quantity": 3,
+        "restock_rate": 300,
+        "base_price": 1300,
+        "buy_price": 1300,
+        "sell_price": 780
+      },
+      {
+        "item": "adamant_pickaxe",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 3200,
+        "buy_price": 3200,
+        "sell_price": 1920
+      },
+      {
+        "item": "rune_pickaxe",
+        "quantity": 1,
+        "restock_rate": 700,
+        "base_price": 32000,
+        "buy_price": 32000,
+        "sell_price": 19200
+      }
+    ]
+  },
+  "gemshop": {
+    "name": "Herquin's Gems.",
+    "npc": "herquin",
+    "npc_name": "Herquin",
+    "location": "Falador",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "uncut_sapphire",
+        "quantity": 1,
+        "restock_rate": 25000,
+        "base_price": 25,
+        "buy_price": 25,
+        "sell_price": 17
+      },
+      {
+        "item": "uncut_emerald",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 35
+      },
+      {
+        "item": "uncut_ruby",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 70
+      },
+      {
+        "item": "uncut_diamond",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 140
+      },
+      {
+        "item": "sapphire",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 250,
+        "buy_price": 250,
+        "sell_price": 175
+      },
+      {
+        "item": "emerald",
+        "quantity": 0,
+        "restock_rate": 1000,
+        "base_price": 500,
+        "buy_price": 500,
+        "sell_price": 350
+      },
+      {
+        "item": "ruby",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 1000,
+        "buy_price": 1000,
+        "sell_price": 700
+      },
+      {
+        "item": "diamond",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 2000,
+        "buy_price": 2000,
+        "sell_price": 1400
+      }
+    ]
+  },
+  "shieldshop": {
+    "name": "Cassies' Shield Shop.",
+    "npc": "cassie",
+    "npc_name": "Cassie",
+    "location": "Falador",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "wooden_shield",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 12
+      },
+      {
+        "item": "bronze_sq_shield",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 48,
+        "buy_price": 48,
+        "sell_price": 28
+      },
+      {
+        "item": "bronze_kiteshield",
+        "quantity": 3,
+        "restock_rate": 300,
+        "base_price": 68,
+        "buy_price": 68,
+        "sell_price": 40
+      },
+      {
+        "item": "iron_sq_shield",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 168,
+        "buy_price": 168,
+        "sell_price": 100
+      },
+      {
+        "item": "iron_kiteshield",
+        "quantity": 0,
+        "restock_rate": 1500,
+        "base_price": 238,
+        "buy_price": 238,
+        "sell_price": 142
+      },
+      {
+        "item": "steel_sq_shield",
+        "quantity": 0,
+        "restock_rate": 1500,
+        "base_price": 600,
+        "buy_price": 600,
+        "sell_price": 360
+      },
+      {
+        "item": "steel_kiteshield",
+        "quantity": 0,
+        "restock_rate": 1500,
+        "base_price": 850,
+        "buy_price": 850,
+        "sell_price": 510
+      },
+      {
+        "item": "mithril_sq_shield",
+        "quantity": 0,
+        "restock_rate": 1500,
+        "base_price": 1560,
+        "buy_price": 1560,
+        "sell_price": 936
+      }
+    ]
+  },
+  "chainmailshop": {
+    "name": "Wayne's Chains! - Chainmail specialist.",
+    "npc": "wayne",
+    "npc_name": "Wayne",
+    "location": "Falador",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 650,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_chainbody",
+        "quantity": 3,
+        "restock_rate": 200,
+        "base_price": 60,
+        "buy_price": 60,
+        "sell_price": 39
+      },
+      {
+        "item": "iron_chainbody",
+        "quantity": 2,
+        "restock_rate": 300,
+        "base_price": 210,
+        "buy_price": 210,
+        "sell_price": 136
+      },
+      {
+        "item": "steel_chainbody",
+        "quantity": 1,
+        "restock_rate": 2000,
+        "base_price": 750,
+        "buy_price": 750,
+        "sell_price": 487
+      },
+      {
+        "item": "black_chainbody",
+        "quantity": 1,
+        "restock_rate": 2500,
+        "base_price": 1440,
+        "buy_price": 1440,
+        "sell_price": 936
+      },
+      {
+        "item": "mithril_chainbody",
+        "quantity": 1,
+        "restock_rate": 3500,
+        "base_price": 1950,
+        "buy_price": 1950,
+        "sell_price": 1267
+      },
+      {
+        "item": "adamant_chainbody",
+        "quantity": 1,
+        "restock_rate": 9000,
+        "base_price": 4800,
+        "buy_price": 4800,
+        "sell_price": 3120
+      }
+    ]
+  },
+  "maceshop": {
+    "name": "Flynn's Mace Market.",
+    "npc": "flynn",
+    "npc_name": "Flynn",
+    "location": "Falador",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_mace",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 18,
+        "buy_price": 18,
+        "sell_price": 10
+      },
+      {
+        "item": "iron_mace",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 63,
+        "buy_price": 63,
+        "sell_price": 37
+      },
+      {
+        "item": "steel_mace",
+        "quantity": 4,
+        "restock_rate": 400,
+        "base_price": 225,
+        "buy_price": 225,
+        "sell_price": 135
+      },
+      {
+        "item": "mithril_mace",
+        "quantity": 3,
+        "restock_rate": 3000,
+        "base_price": 585,
+        "buy_price": 585,
+        "sell_price": 351
+      },
+      {
+        "item": "adamant_mace",
+        "quantity": 2,
+        "restock_rate": 12000,
+        "base_price": 1440,
+        "buy_price": 1440,
+        "sell_price": 864
+      }
+    ]
+  },
+  "generalshop4": {
+    "name": "Falador General Store",
+    "npc": "generalshopkeeper4",
+    "npc_name": "Shop keeper",
+    "location": "Falador",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "fishingshop2": {
+    "name": "Harrys Fishing Shop.",
+    "npc": "harry",
+    "npc_name": "Harry",
+    "location": "Catherby",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "net",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "fishing_rod",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "harpoon",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "lobster_pot",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 14
+      },
+      {
+        "item": "fishing_bait",
+        "quantity": 1200,
+        "restock_rate": 1,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      },
+      {
+        "item": "big_net",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 14
+      },
+      {
+        "item": "raw_shrimp",
+        "quantity": 0,
+        "restock_rate": 300,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "raw_sardine",
+        "quantity": 0,
+        "restock_rate": 600,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 7
+      },
+      {
+        "item": "raw_herring",
+        "quantity": 0,
+        "restock_rate": 900,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 10
+      },
+      {
+        "item": "raw_mackerel",
+        "quantity": 0,
+        "restock_rate": 1000,
+        "base_price": 17,
+        "buy_price": 17,
+        "sell_price": 11
+      },
+      {
+        "item": "raw_cod",
+        "quantity": 0,
+        "restock_rate": 1100,
+        "base_price": 25,
+        "buy_price": 25,
+        "sell_price": 17
+      },
+      {
+        "item": "raw_anchovies",
+        "quantity": 0,
+        "restock_rate": 1200,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 10
+      },
+      {
+        "item": "raw_tuna",
+        "quantity": 0,
+        "restock_rate": 2300,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 70
+      },
+      {
+        "item": "raw_lobster",
+        "quantity": 0,
+        "restock_rate": 2600,
+        "base_price": 150,
+        "buy_price": 150,
+        "sell_price": 105
+      },
+      {
+        "item": "raw_bass",
+        "quantity": 0,
+        "restock_rate": 2700,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 84
+      },
+      {
+        "item": "raw_swordfish",
+        "quantity": 0,
+        "restock_rate": 2900,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 140
+      },
+      {
+        "item": "raw_shark",
+        "quantity": 0,
+        "restock_rate": 3500,
+        "base_price": 300,
+        "buy_price": 300,
+        "sell_price": 210
+      }
+    ]
+  },
+  "archeryshop2": {
+    "name": "Hicktons Archery Emporium.",
+    "npc": "hickton",
+    "npc_name": "Hickton",
+    "location": "Catherby",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 500,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bolt",
+        "quantity": 200,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_arrow",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_arrow",
+        "quantity": 800,
+        "restock_rate": 20,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "steel_arrow",
+        "quantity": 0,
+        "restock_rate": 1000,
+        "base_price": 12,
+        "buy_price": 12,
+        "sell_price": 6
+      },
+      {
+        "item": "mithril_arrow",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 32,
+        "buy_price": 32,
+        "sell_price": 16
+      },
+      {
+        "item": "adamant_arrow",
+        "quantity": 0,
+        "restock_rate": 3000,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 40
+      },
+      {
+        "item": "rune_arrow",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 400,
+        "buy_price": 400,
+        "sell_price": 200
+      },
+      {
+        "item": "bronze_arrowheads",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_arrowheads",
+        "quantity": 800,
+        "restock_rate": 20,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "steel_arrowheads",
+        "quantity": 600,
+        "restock_rate": 40,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "mithril_arrowheads",
+        "quantity": 400,
+        "restock_rate": 40,
+        "base_price": 16,
+        "buy_price": 16,
+        "sell_price": 8
+      },
+      {
+        "item": "adamant_arrowheads",
+        "quantity": 200,
+        "restock_rate": 40,
+        "base_price": 40,
+        "buy_price": 40,
+        "sell_price": 20
+      },
+      {
+        "item": "rune_arrowheads",
+        "quantity": 100,
+        "restock_rate": 40,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 100
+      },
+      {
+        "item": "shortbow",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 25
+      },
+      {
+        "item": "longbow",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 40
+      },
+      {
+        "item": "crossbow",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 70,
+        "buy_price": 70,
+        "sell_price": 35
+      },
+      {
+        "item": "oak_shortbow",
+        "quantity": 4,
+        "restock_rate": 800,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 50
+      },
+      {
+        "item": "oak_longbow",
+        "quantity": 4,
+        "restock_rate": 1600,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 80
+      },
+      {
+        "item": "studded_body",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 850,
+        "buy_price": 850,
+        "sell_price": 425
+      },
+      {
+        "item": "studded_chaps",
+        "quantity": 2,
+        "restock_rate": 1000,
+        "base_price": 750,
+        "buy_price": 750,
+        "sell_price": 375
+      }
+    ]
+  },
+  "candleshop": {
+    "name": "Candle Shop",
+    "npc": "candle_maker",
+    "npc_name": "Candle maker",
+    "location": "Catherby",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "unlit_candle",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      }
+    ]
+  },
+  "arheinstore": {
+    "name": "Arhein Store",
+    "npc": "arhein",
+    "npc_name": "Arhein",
+    "location": "Catherby",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "bucket_empty",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bowl_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 5,
+        "sell_price": 1
+      },
+      {
+        "item": "cake_tin",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 13,
+        "sell_price": 4
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "rope",
+        "quantity": 2,
+        "restock_rate": 300,
+        "base_price": 18,
+        "buy_price": 23,
+        "sell_price": 7
+      },
+      {
+        "item": "pot_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "magearena_runeshop": {
+    "name": "Lundail's Arena-side Rune Shop.",
+    "npc": "magearena_runeshop",
+    "npc_name": "Lundail",
+    "location": "Mage Arena",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "firerune",
+        "quantity": 200,
+        "restock_rate": 50,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "waterrune",
+        "quantity": 200,
+        "restock_rate": 50,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "airrune",
+        "quantity": 200,
+        "restock_rate": 50,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "earthrune",
+        "quantity": 200,
+        "restock_rate": 50,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "mindrune",
+        "quantity": 140,
+        "restock_rate": 50,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "bodyrune",
+        "quantity": 140,
+        "restock_rate": 50,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "naturerune",
+        "quantity": 250,
+        "restock_rate": 300,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 12
+      },
+      {
+        "item": "chaosrune",
+        "quantity": 250,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 9
+      },
+      {
+        "item": "lawrune",
+        "quantity": 250,
+        "restock_rate": 300,
+        "base_price": 40,
+        "buy_price": 40,
+        "sell_price": 24
+      },
+      {
+        "item": "cosmicrune",
+        "quantity": 20,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 9
+      },
+      {
+        "item": "deathrune",
+        "quantity": 250,
+        "restock_rate": 150,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 18
+      }
+    ]
+  },
+  "magearena_staffshop": {
+    "name": "Mage Arena Staffs.",
+    "npc": "magearena_guardian",
+    "npc_name": "Chamber guardian",
+    "location": "Mage Arena",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 0,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "saradomin_staff",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 80000,
+        "buy_price": 80000,
+        "sell_price": 1
+      },
+      {
+        "item": "guthix_staff",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 80000,
+        "buy_price": 80000,
+        "sell_price": 1
+      },
+      {
+        "item": "zamorak_staff",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 80000,
+        "buy_price": 80000,
+        "sell_price": 1
+      }
+    ]
+  },
+  "bedabincampshop": {
+    "name": "Bedabin Village Bartering",
+    "npc": "bedabin",
+    "npc_name": "Bedabin Nomad",
+    "location": "Desert",
+    "sell_multiplier": 1200,
+    "buy_multiplier": 800,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "water_skin4",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 36,
+        "sell_price": 24
+      },
+      {
+        "item": "water_skin0",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 18,
+        "sell_price": 12
+      },
+      {
+        "item": "jug_water",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bowl_water",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 3
+      },
+      {
+        "item": "bucket_water",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 7,
+        "sell_price": 4
+      },
+      {
+        "item": "knife",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 7,
+        "sell_price": 4
+      }
+    ]
+  },
+  "shantayshop": {
+    "name": "Shantay Pass Shop",
+    "npc": "shantay",
+    "npc_name": "Shantay",
+    "location": "Desert",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "water_skin4",
+        "quantity": 100,
+        "restock_rate": 10,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 21
+      },
+      {
+        "item": "water_skin0",
+        "quantity": 100,
+        "restock_rate": 10,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 10
+      },
+      {
+        "item": "jug_water",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bowl_water",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "bucket_water",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 4
+      },
+      {
+        "item": "knife",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 4
+      },
+      {
+        "item": "desert_shirt",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 40,
+        "buy_price": 40,
+        "sell_price": 28
+      },
+      {
+        "item": "desert_robe",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 40,
+        "buy_price": 40,
+        "sell_price": 28
+      },
+      {
+        "item": "desert_boots",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 14
+      },
+      {
+        "item": "bronze_bar",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 8,
+        "buy_price": 8,
+        "sell_price": 5
+      },
+      {
+        "item": "feather",
+        "quantity": 500,
+        "restock_rate": 50,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 0,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bowl_empty",
+        "quantity": 0,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 0,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shantay_pass",
+        "quantity": 500,
+        "restock_rate": 1,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      }
+    ]
+  },
+  "foodshop": {
+    "name": "foodshop",
+    "npc": "",
+    "npc_name": "",
+    "location": "Port Sarim",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "pot_flour",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 13,
+        "sell_price": 4
+      },
+      {
+        "item": "raw_beef",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "cabbage",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "banana",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "redberries",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "bread",
+        "quantity": 0,
+        "restock_rate": 100,
+        "base_price": 12,
+        "buy_price": 15,
+        "sell_price": 4
+      },
+      {
+        "item": "chocolate_bar",
+        "quantity": 1,
+        "restock_rate": 95,
+        "base_price": 10,
+        "buy_price": 13,
+        "sell_price": 4
+      },
+      {
+        "item": "cheese",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 5,
+        "sell_price": 1
+      },
+      {
+        "item": "tomato",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 5,
+        "sell_price": 1
+      },
+      {
+        "item": "potato",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "battleaxeshop": {
+    "name": "Brian's Battleaxe Bazaar.",
+    "npc": "brian",
+    "npc_name": "Brian",
+    "location": "Port Sarim",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_battleaxe",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 52,
+        "buy_price": 52,
+        "sell_price": 28
+      },
+      {
+        "item": "iron_battleaxe",
+        "quantity": 3,
+        "restock_rate": 300,
+        "base_price": 182,
+        "buy_price": 182,
+        "sell_price": 100
+      },
+      {
+        "item": "steel_battleaxe",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 650,
+        "buy_price": 650,
+        "sell_price": 357
+      },
+      {
+        "item": "black_battleaxe",
+        "quantity": 1,
+        "restock_rate": 700,
+        "base_price": 1248,
+        "buy_price": 1248,
+        "sell_price": 686
+      },
+      {
+        "item": "mithril_battleaxe",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 1690,
+        "buy_price": 1690,
+        "sell_price": 929
+      },
+      {
+        "item": "adamant_battleaxe",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 4160,
+        "buy_price": 4160,
+        "sell_price": 2288
+      }
+    ]
+  },
+  "magicshop": {
+    "name": "Betty's Magic Emporium.",
+    "npc": "betty",
+    "npc_name": "Betty",
+    "location": "Port Sarim",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "firerune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "waterrune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "airrune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "earthrune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "mindrune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "bodyrune",
+        "quantity": 1000,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "chaosrune",
+        "quantity": 500,
+        "restock_rate": 100,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 9
+      },
+      {
+        "item": "deathrune",
+        "quantity": 500,
+        "restock_rate": 150,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 18
+      },
+      {
+        "item": "eye_of_newt",
+        "quantity": 300,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "bluewizhat",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "blackwizhat",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      }
+    ]
+  },
+  "goldshop": {
+    "name": "Grum's Gold Exchange.",
+    "npc": "grum",
+    "npc_name": "Grum",
+    "location": "Port Sarim",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "gold_ring",
+        "quantity": 0,
+        "restock_rate": 1000,
+        "base_price": 350,
+        "buy_price": 350,
+        "sell_price": 245
+      },
+      {
+        "item": "sapphire_ring",
+        "quantity": 0,
+        "restock_rate": 1000,
+        "base_price": 900,
+        "buy_price": 900,
+        "sell_price": 630
+      },
+      {
+        "item": "emerald_ring",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 1275,
+        "buy_price": 1275,
+        "sell_price": 892
+      },
+      {
+        "item": "ruby_ring",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 2025,
+        "buy_price": 2025,
+        "sell_price": 1417
+      },
+      {
+        "item": "diamond_ring",
+        "quantity": 0,
+        "restock_rate": 3000,
+        "base_price": 3525,
+        "buy_price": 3525,
+        "sell_price": 2467
+      },
+      {
+        "item": "gold_necklace",
+        "quantity": 0,
+        "restock_rate": 1000,
+        "base_price": 450,
+        "buy_price": 450,
+        "sell_price": 315
+      },
+      {
+        "item": "sapphire_necklace",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 1050,
+        "buy_price": 1050,
+        "sell_price": 735
+      },
+      {
+        "item": "emerald_necklace",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 1425,
+        "buy_price": 1425,
+        "sell_price": 997
+      },
+      {
+        "item": "ruby_necklace",
+        "quantity": 0,
+        "restock_rate": 3000,
+        "base_price": 2175,
+        "buy_price": 2175,
+        "sell_price": 1522
+      },
+      {
+        "item": "diamond_necklace",
+        "quantity": 0,
+        "restock_rate": 3000,
+        "base_price": 3675,
+        "buy_price": 3675,
+        "sell_price": 2572
+      },
+      {
+        "item": "strung_gold_amulet",
+        "quantity": 0,
+        "restock_rate": 1000,
+        "base_price": 350,
+        "buy_price": 350,
+        "sell_price": 245
+      },
+      {
+        "item": "strung_sapphire_amulet",
+        "quantity": 0,
+        "restock_rate": 2000,
+        "base_price": 900,
+        "buy_price": 900,
+        "sell_price": 630
+      },
+      {
+        "item": "strung_emerald_amulet",
+        "quantity": 0,
+        "restock_rate": 3000,
+        "base_price": 1275,
+        "buy_price": 1275,
+        "sell_price": 892
+      },
+      {
+        "item": "strung_ruby_amulet",
+        "quantity": 0,
+        "restock_rate": 4000,
+        "base_price": 2025,
+        "buy_price": 2025,
+        "sell_price": 1417
+      },
+      {
+        "item": "strung_diamond_amulet",
+        "quantity": 0,
+        "restock_rate": 5000,
+        "base_price": 3525,
+        "buy_price": 3525,
+        "sell_price": 2467
+      }
+    ]
+  },
+  "fishingshop": {
+    "name": "Gerrant's Fishy Business.",
+    "npc": "gerrant",
+    "npc_name": "Gerrant",
+    "location": "Port Sarim",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "net",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "fishing_rod",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "fly_fishing_rod",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "harpoon",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "lobster_pot",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 14
+      },
+      {
+        "item": "fishing_bait",
+        "quantity": 1500,
+        "restock_rate": 1,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      },
+      {
+        "item": "feather",
+        "quantity": 1000,
+        "restock_rate": 1,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_shrimp",
+        "quantity": 0,
+        "restock_rate": 300,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "raw_sardine",
+        "quantity": 200,
+        "restock_rate": 1,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 7
+      },
+      {
+        "item": "raw_herring",
+        "quantity": 0,
+        "restock_rate": 900,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 10
+      },
+      {
+        "item": "raw_anchovies",
+        "quantity": 0,
+        "restock_rate": 1200,
+        "base_price": 15,
+        "buy_price": 15,
+        "sell_price": 10
+      },
+      {
+        "item": "raw_trout",
+        "quantity": 0,
+        "restock_rate": 1500,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 14
+      },
+      {
+        "item": "raw_pike",
+        "quantity": 0,
+        "restock_rate": 1800,
+        "base_price": 25,
+        "buy_price": 25,
+        "sell_price": 17
+      },
+      {
+        "item": "raw_salmon",
+        "quantity": 0,
+        "restock_rate": 2100,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 35
+      },
+      {
+        "item": "raw_tuna",
+        "quantity": 0,
+        "restock_rate": 2300,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 70
+      },
+      {
+        "item": "raw_lobster",
+        "quantity": 0,
+        "restock_rate": 2600,
+        "base_price": 150,
+        "buy_price": 150,
+        "sell_price": 105
+      },
+      {
+        "item": "raw_swordfish",
+        "quantity": 0,
+        "restock_rate": 2900,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 140
+      }
+    ]
+  },
+  "wydinstore": {
+    "name": "Food Store",
+    "npc": "wydin",
+    "npc_name": "Wydin",
+    "location": "Port Sarim",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "pot_flour",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 7
+      },
+      {
+        "item": "raw_beef",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_chicken",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "cabbage",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "banana",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "redberries",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      },
+      {
+        "item": "bread",
+        "quantity": 0,
+        "restock_rate": 100,
+        "base_price": 12,
+        "buy_price": 12,
+        "sell_price": 8
+      },
+      {
+        "item": "chocolate_bar",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 7
+      },
+      {
+        "item": "cheese",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "tomato",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "potato",
+        "quantity": 1,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      }
+    ]
+  },
+  "helmetshop": {
+    "name": "Helmet Shop.",
+    "npc": "peksa",
+    "npc_name": "Peksa",
+    "location": "Barbarian Village",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 600,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_med_helm",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 24,
+        "buy_price": 24,
+        "sell_price": 14
+      },
+      {
+        "item": "iron_med_helm",
+        "quantity": 3,
+        "restock_rate": 200,
+        "base_price": 84,
+        "buy_price": 84,
+        "sell_price": 50
+      },
+      {
+        "item": "steel_med_helm",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 300,
+        "buy_price": 300,
+        "sell_price": 180
+      },
+      {
+        "item": "mithril_med_helm",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 780,
+        "buy_price": 780,
+        "sell_price": 468
+      },
+      {
+        "item": "adamant_med_helm",
+        "quantity": 1,
+        "restock_rate": 12000,
+        "base_price": 1920,
+        "buy_price": 1920,
+        "sell_price": 1152
+      },
+      {
+        "item": "bronze_full_helm",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 44,
+        "buy_price": 44,
+        "sell_price": 26
+      },
+      {
+        "item": "iron_full_helm",
+        "quantity": 3,
+        "restock_rate": 200,
+        "base_price": 154,
+        "buy_price": 154,
+        "sell_price": 92
+      },
+      {
+        "item": "steel_full_helm",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 550,
+        "buy_price": 550,
+        "sell_price": 330
+      },
+      {
+        "item": "mithril_full_helm",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 1430,
+        "buy_price": 1430,
+        "sell_price": 858
+      },
+      {
+        "item": "adamant_full_helm",
+        "quantity": 1,
+        "restock_rate": 12000,
+        "base_price": 3520,
+        "buy_price": 3520,
+        "sell_price": 2112
+      }
+    ]
+  },
+  "gnomeshop": {
+    "name": "Bolkoy's Village Shop",
+    "npc": "treevillage_shopkeeper1",
+    "npc_name": "Bolkoy",
+    "location": "Gnome",
+    "sell_multiplier": 1300,
+    "buy_multiplier": 400,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "jug_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "shears",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_empty",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "chisel",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_arrow",
+        "quantity": 30,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "cooked_meat",
+        "quantity": 2,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 5,
+        "sell_price": 1
+      }
+    ]
+  },
+  "gnomeshop_rometti": {
+    "name": "Fine Fashions",
+    "npc": "gnome_rometti",
+    "npc_name": "Rometti",
+    "location": "Gnome",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "gnome_robebottoms_pink",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robebottoms_green",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robebottoms_blue",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robebottoms_cream",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robebottoms_turquoise",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_hat_pink",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 88
+      },
+      {
+        "item": "gnome_hat_green",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 88
+      },
+      {
+        "item": "gnome_hat_blue",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 88
+      },
+      {
+        "item": "gnome_hat_cream",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 88
+      },
+      {
+        "item": "gnome_hat_turquoise",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 88
+      },
+      {
+        "item": "gnome_robetop_pink",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robetop_green",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robetop_blue",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robetop_cream",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_robetop_turquoise",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 180,
+        "buy_price": 180,
+        "sell_price": 99
+      },
+      {
+        "item": "gnome_boots_pink",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 110
+      },
+      {
+        "item": "gnome_boots_green",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 110
+      },
+      {
+        "item": "gnome_boots_blue",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 110
+      },
+      {
+        "item": "gnome_boots_cream",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 110
+      },
+      {
+        "item": "gnome_boots_turquoise",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 110
+      }
+    ]
+  },
+  "gnomeshop_gulluck": {
+    "name": "Gulluck and Sons",
+    "npc": "gnome_gulluck",
+    "npc_name": "Gulluck",
+    "location": "Gnome",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 250,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "bronze_arrow",
+        "quantity": 200,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bolt",
+        "quantity": 150,
+        "restock_rate": 10,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "pearl_bolt",
+        "quantity": 1,
+        "restock_rate": 1500,
+        "base_price": 110,
+        "buy_price": 110,
+        "sell_price": 27
+      },
+      {
+        "item": "shortbow",
+        "quantity": 4,
+        "restock_rate": 100,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 12
+      },
+      {
+        "item": "longbow",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 20
+      },
+      {
+        "item": "crossbow",
+        "quantity": 2,
+        "restock_rate": 400,
+        "base_price": 70,
+        "buy_price": 70,
+        "sell_price": 17
+      },
+      {
+        "item": "bronze_arrowheads",
+        "quantity": 200,
+        "restock_rate": 10,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_arrowheads",
+        "quantity": 180,
+        "restock_rate": 20,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "steel_arrowheads",
+        "quantity": 160,
+        "restock_rate": 40,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 1
+      },
+      {
+        "item": "mithril_arrowheads",
+        "quantity": 140,
+        "restock_rate": 80,
+        "base_price": 16,
+        "buy_price": 16,
+        "sell_price": 4
+      },
+      {
+        "item": "iron_axe",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 56,
+        "buy_price": 56,
+        "sell_price": 14
+      },
+      {
+        "item": "steel_axe",
+        "quantity": 3,
+        "restock_rate": 400,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 50
+      },
+      {
+        "item": "iron_battleaxe",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 182,
+        "buy_price": 182,
+        "sell_price": 45
+      },
+      {
+        "item": "steel_battleaxe",
+        "quantity": 2,
+        "restock_rate": 200,
+        "base_price": 650,
+        "buy_price": 650,
+        "sell_price": 162
+      },
+      {
+        "item": "mithril_battleaxe",
+        "quantity": 1,
+        "restock_rate": 3000,
+        "base_price": 1690,
+        "buy_price": 1690,
+        "sell_price": 422
+      },
+      {
+        "item": "bronze_2h_sword",
+        "quantity": 4,
+        "restock_rate": 200,
+        "base_price": 80,
+        "buy_price": 80,
+        "sell_price": 20
+      },
+      {
+        "item": "iron_2h_sword",
+        "quantity": 3,
+        "restock_rate": 300,
+        "base_price": 280,
+        "buy_price": 280,
+        "sell_price": 70
+      },
+      {
+        "item": "steel_2h_sword",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 1000,
+        "buy_price": 1000,
+        "sell_price": 250
+      },
+      {
+        "item": "black_2h_sword",
+        "quantity": 1,
+        "restock_rate": 700,
+        "base_price": 1920,
+        "buy_price": 1920,
+        "sell_price": 480
+      },
+      {
+        "item": "mithril_2h_sword",
+        "quantity": 1,
+        "restock_rate": 1000,
+        "base_price": 2600,
+        "buy_price": 2600,
+        "sell_price": 650
+      },
+      {
+        "item": "adamant_2h_sword",
+        "quantity": 1,
+        "restock_rate": 15000,
+        "base_price": 6400,
+        "buy_price": 6400,
+        "sell_price": 1600
+      }
+    ]
+  },
+  "gnomeshop_heck": {
+    "name": "Funch's Fine Groceries",
+    "npc": "gnome_heckelfunch",
+    "npc_name": "Heckel Funch",
+    "location": "Gnome",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "brandy",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 2
+      },
+      {
+        "item": "gin",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 2
+      },
+      {
+        "item": "vodka",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 2
+      },
+      {
+        "item": "whisky",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 2
+      },
+      {
+        "item": "pineapple",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "equa_leaves",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "orange",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "lemon",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "lime",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "dwellberries",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "cocktail_shaker",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "chocolate_bar",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 5
+      },
+      {
+        "item": "chocolate_dust",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pot_of_cream",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_milk",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "knife",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "cocktail_guide",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      }
+    ]
+  },
+  "gnomeshop_hudo": {
+    "name": "Grand Tree Groceries",
+    "npc": "gnome_hudo",
+    "npc_name": "Hudo",
+    "location": "Gnome",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 550,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "gianne_dough",
+        "quantity": 8,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "equa_leaves",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pot_flour",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 5
+      },
+      {
+        "item": "gnome_spice",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "onion",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "potato",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "cabbage",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "tomato",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "cheese",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "lime",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "orange",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "lemon",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pineapple",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "dwellberries",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 4,
+        "buy_price": 4,
+        "sell_price": 2
+      },
+      {
+        "item": "cocktail_shaker",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "chocolate_bar",
+        "quantity": 8,
+        "restock_rate": 100,
+        "base_price": 10,
+        "buy_price": 10,
+        "sell_price": 5
+      },
+      {
+        "item": "chocolate_dust",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "pot_of_cream",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "bucket_milk",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "knife",
+        "quantity": 5,
+        "restock_rate": 200,
+        "base_price": 6,
+        "buy_price": 6,
+        "sell_price": 3
+      },
+      {
+        "item": "giannes_cook_book",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      }
+    ]
+  },
+  "blurberrybar": {
+    "name": "Blurberry Bar",
+    "npc": "blurberrybarmen",
+    "npc_name": "Barman",
+    "location": "Gnome",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 250,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "premade_blurberry_special",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 7
+      },
+      {
+        "item": "premade_choc_saturday",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 7
+      },
+      {
+        "item": "premade_drunk_dragon",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 7
+      },
+      {
+        "item": "premade_fruit_blast",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 7
+      },
+      {
+        "item": "premade_pineapple_punch",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 7
+      },
+      {
+        "item": "premade_sgg",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 7
+      },
+      {
+        "item": "premade_wizard_blizzard",
+        "quantity": 10,
+        "restock_rate": 100,
+        "base_price": 30,
+        "buy_price": 30,
+        "sell_price": 7
+      }
+    ]
+  },
+  "giannerestaurant": {
+    "name": "Gianne's Restaurant",
+    "npc": "gnome_waiter",
+    "npc_name": "Gnome Waiter",
+    "location": "Gnome",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 250,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "premade_vegetable_batta",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 30
+      },
+      {
+        "item": "premade_worm_batta",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 30
+      },
+      {
+        "item": "premade_toad_batta",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 30
+      },
+      {
+        "item": "premade_fruit_batta",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 30
+      },
+      {
+        "item": "premade_cheese_tom_batta",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 30
+      },
+      {
+        "item": "premade_worm_hole",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 150,
+        "buy_price": 150,
+        "sell_price": 37
+      },
+      {
+        "item": "premade_tangled_toads_legs",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 40
+      },
+      {
+        "item": "premade_veg_ball",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 150,
+        "buy_price": 150,
+        "sell_price": 37
+      },
+      {
+        "item": "premade_chocolate_bomb",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 160,
+        "buy_price": 160,
+        "sell_price": 40
+      },
+      {
+        "item": "premade_worm_crunchies",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 85,
+        "buy_price": 85,
+        "sell_price": 21
+      },
+      {
+        "item": "premade_toad_crunchies",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 85,
+        "buy_price": 85,
+        "sell_price": 21
+      },
+      {
+        "item": "premade_chocchip_crunchies",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 85,
+        "buy_price": 85,
+        "sell_price": 21
+      },
+      {
+        "item": "premade_spicy_crunchies",
+        "quantity": 3,
+        "restock_rate": 100,
+        "base_price": 85,
+        "buy_price": 85,
+        "sell_price": 21
+      }
+    ]
+  },
+  "shilofishingshop": {
+    "name": "Fernahei's Fishing Hut.",
+    "npc": "shilofishowner",
+    "npc_name": "Fernahei",
+    "location": "Shilo",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "fishing_rod",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "fly_fishing_rod",
+        "quantity": 5,
+        "restock_rate": 100,
+        "base_price": 5,
+        "buy_price": 5,
+        "sell_price": 3
+      },
+      {
+        "item": "fishing_bait",
+        "quantity": 200,
+        "restock_rate": 1,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      },
+      {
+        "item": "feather",
+        "quantity": 800,
+        "restock_rate": 1,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_trout",
+        "quantity": 0,
+        "restock_rate": 1500,
+        "base_price": 20,
+        "buy_price": 20,
+        "sell_price": 14
+      },
+      {
+        "item": "raw_pike",
+        "quantity": 0,
+        "restock_rate": 1800,
+        "base_price": 25,
+        "buy_price": 25,
+        "sell_price": 17
+      },
+      {
+        "item": "raw_salmon",
+        "quantity": 0,
+        "restock_rate": 2100,
+        "base_price": 50,
+        "buy_price": 50,
+        "sell_price": 35
+      }
+    ]
+  },
+  "shilojunglestore": {
+    "name": "Obli's General Store.",
+    "npc": "shilogeneralstore",
+    "npc_name": "Obli",
+    "location": "Shilo",
+    "sell_multiplier": 1500,
+    "buy_multiplier": 500,
+    "allstock": true,
+    "stock": [
+      {
+        "item": "tinderbox",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "vial_empty",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 2,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "pestle_and_mortar",
+        "quantity": 3,
+        "restock_rate": 500,
+        "base_price": 4,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "pot_empty",
+        "quantity": 3,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "bronze_axe",
+        "quantity": 3,
+        "restock_rate": 500,
+        "base_price": 16,
+        "buy_price": 24,
+        "sell_price": 8
+      },
+      {
+        "item": "bronze_pickaxe",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "iron_axe",
+        "quantity": 5,
+        "restock_rate": 700,
+        "base_price": 56,
+        "buy_price": 84,
+        "sell_price": 28
+      },
+      {
+        "item": "leather_armour",
+        "quantity": 12,
+        "restock_rate": 500,
+        "base_price": 21,
+        "buy_price": 31,
+        "sell_price": 10
+      },
+      {
+        "item": "leather_gloves",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 6,
+        "buy_price": 9,
+        "sell_price": 3
+      },
+      {
+        "item": "leather_boots",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 6,
+        "buy_price": 9,
+        "sell_price": 3
+      },
+      {
+        "item": "cooked_meat",
+        "quantity": 2,
+        "restock_rate": 500,
+        "base_price": 4,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "bread",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 12,
+        "buy_price": 18,
+        "sell_price": 6
+      },
+      {
+        "item": "bronze_bar",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 8,
+        "buy_price": 12,
+        "sell_price": 4
+      },
+      {
+        "item": "spade",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 3,
+        "buy_price": 4,
+        "sell_price": 1
+      },
+      {
+        "item": "unlit_candle",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 3,
+        "buy_price": 4,
+        "sell_price": 1
+      },
+      {
+        "item": "torch_unlit",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 4,
+        "buy_price": 6,
+        "sell_price": 2
+      },
+      {
+        "item": "chisel",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "hammer",
+        "quantity": 10,
+        "restock_rate": 500,
+        "base_price": 1,
+        "buy_price": 1,
+        "sell_price": 1
+      },
+      {
+        "item": "papyrus",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 10,
+        "buy_price": 15,
+        "sell_price": 5
+      },
+      {
+        "item": "charcoal",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 45,
+        "buy_price": 67,
+        "sell_price": 22
+      },
+      {
+        "item": "vial_water",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 2,
+        "buy_price": 3,
+        "sell_price": 1
+      },
+      {
+        "item": "machette",
+        "quantity": 50,
+        "restock_rate": 200,
+        "base_price": 40,
+        "buy_price": 60,
+        "sell_price": 20
+      },
+      {
+        "item": "rope",
+        "quantity": 10,
+        "restock_rate": 200,
+        "base_price": 18,
+        "buy_price": 27,
+        "sell_price": 9
+      }
+    ]
+  },
+  "fishingguild": {
+    "name": "Fishing Guild Shop.",
+    "npc": "fishguildshop",
+    "npc_name": "Roachey",
+    "location": "Unknown",
+    "sell_multiplier": 1000,
+    "buy_multiplier": 700,
+    "allstock": false,
+    "stock": [
+      {
+        "item": "fishing_bait",
+        "quantity": 2000,
+        "restock_rate": 1,
+        "base_price": 3,
+        "buy_price": 3,
+        "sell_price": 2
+      },
+      {
+        "item": "feather",
+        "quantity": 1500,
+        "restock_rate": 1,
+        "base_price": 2,
+        "buy_price": 2,
+        "sell_price": 1
+      },
+      {
+        "item": "raw_cod",
+        "quantity": 0,
+        "restock_rate": 300,
+        "base_price": 25,
+        "buy_price": 25,
+        "sell_price": 17
+      },
+      {
+        "item": "raw_mackerel",
+        "quantity": 0,
+        "restock_rate": 600,
+        "base_price": 17,
+        "buy_price": 17,
+        "sell_price": 11
+      },
+      {
+        "item": "raw_bass",
+        "quantity": 0,
+        "restock_rate": 900,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 84
+      },
+      {
+        "item": "raw_tuna",
+        "quantity": 0,
+        "restock_rate": 2300,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 70
+      },
+      {
+        "item": "raw_lobster",
+        "quantity": 0,
+        "restock_rate": 2600,
+        "base_price": 150,
+        "buy_price": 150,
+        "sell_price": 105
+      },
+      {
+        "item": "raw_swordfish",
+        "quantity": 0,
+        "restock_rate": 2900,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 140
+      },
+      {
+        "item": "cod",
+        "quantity": 0,
+        "restock_rate": 300,
+        "base_price": 25,
+        "buy_price": 25,
+        "sell_price": 17
+      },
+      {
+        "item": "mackerel",
+        "quantity": 0,
+        "restock_rate": 600,
+        "base_price": 17,
+        "buy_price": 17,
+        "sell_price": 11
+      },
+      {
+        "item": "bass",
+        "quantity": 0,
+        "restock_rate": 900,
+        "base_price": 120,
+        "buy_price": 120,
+        "sell_price": 84
+      },
+      {
+        "item": "tuna",
+        "quantity": 0,
+        "restock_rate": 2300,
+        "base_price": 100,
+        "buy_price": 100,
+        "sell_price": 70
+      },
+      {
+        "item": "lobster",
+        "quantity": 0,
+        "restock_rate": 2600,
+        "base_price": 150,
+        "buy_price": 150,
+        "sell_price": 105
+      },
+      {
+        "item": "swordfish",
+        "quantity": 0,
+        "restock_rate": 2900,
+        "base_price": 200,
+        "buy_price": 200,
+        "sell_price": 140
+      }
+    ]
+  }
+}

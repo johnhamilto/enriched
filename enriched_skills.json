@@ -1,0 +1,3633 @@
+{
+  "mining": {
+    "training_methods": [
+      {
+        "activity": "Mine rune stones",
+        "level_req": 1,
+        "xp": 5.0,
+        "product": "blankrune",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine clay",
+        "level_req": 1,
+        "xp": 5.0,
+        "product": "clay",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine copper",
+        "level_req": 1,
+        "xp": 17.5,
+        "product": "copper_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine tin",
+        "level_req": 1,
+        "xp": 17.5,
+        "product": "tin_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine iron",
+        "level_req": 15,
+        "xp": 35.0,
+        "product": "iron_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine coal",
+        "level_req": 30,
+        "xp": 50.0,
+        "product": "coal",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine gold",
+        "level_req": 40,
+        "xp": 65.0,
+        "product": "gold_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine silver",
+        "level_req": 20,
+        "xp": 40.0,
+        "product": "silver_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine mithril",
+        "level_req": 55,
+        "xp": 80.0,
+        "product": "mithril_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine adamantite",
+        "level_req": 70,
+        "xp": 95.0,
+        "product": "adamantite_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine runite",
+        "level_req": 85,
+        "xp": 125.0,
+        "product": "runite_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine blurite",
+        "level_req": 10,
+        "xp": 17.5,
+        "product": "blurite_ore",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine gems",
+        "level_req": 40,
+        "xp": 65.0,
+        "product": "",
+        "tool_required": "any pickaxe"
+      },
+      {
+        "activity": "Mine rock",
+        "level_req": 1,
+        "xp": 1.0,
+        "product": "thpunishrock",
+        "tool_required": "any pickaxe"
+      }
+    ],
+    "tool_progression": [
+      {
+        "tool": "bronze_pickaxe",
+        "wield_level": 0,
+        "obtainable_from": [
+          "Bandit Duty Free (1gp)",
+          "Jiminua's Jungle Store. (1gp)",
+          "Aemad's Adventuring Supplies. (1gp)",
+          "Khazard General Store (1gp)",
+          "West Ardougne General Store (1gp)",
+          "Bob's Brilliant Axes. (1gp)",
+          "Drogo's Mining Emporium. (1gp)",
+          "Nurmof's Pickaxe Shop. (1gp)",
+          "Arhein Store (1gp)",
+          "Bolkoy's Village Shop (1gp)",
+          "Obli's General Store. (1gp)"
+        ]
+      },
+      {
+        "tool": "iron_pickaxe",
+        "wield_level": 0,
+        "obtainable_from": [
+          "Nurmof's Pickaxe Shop. (140gp)"
+        ]
+      },
+      {
+        "tool": "steel_pickaxe",
+        "wield_level": 6,
+        "obtainable_from": [
+          "Nurmof's Pickaxe Shop. (500gp)"
+        ]
+      },
+      {
+        "tool": "mithril_pickaxe",
+        "wield_level": 21,
+        "obtainable_from": [
+          "Nurmof's Pickaxe Shop. (1300gp)"
+        ]
+      },
+      {
+        "tool": "adamant_pickaxe",
+        "wield_level": 31,
+        "obtainable_from": [
+          "Nurmof's Pickaxe Shop. (3200gp)"
+        ]
+      },
+      {
+        "tool": "rune_pickaxe",
+        "wield_level": 41,
+        "obtainable_from": [
+          "Nurmof's Pickaxe Shop. (32000gp)"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "level": 1,
+        "unlocks": "Rune Stones mining"
+      },
+      {
+        "level": 10,
+        "unlocks": "Blurite mining"
+      },
+      {
+        "level": 15,
+        "unlocks": "Iron mining"
+      },
+      {
+        "level": 20,
+        "unlocks": "Silver mining"
+      },
+      {
+        "level": 30,
+        "unlocks": "Coal mining"
+      },
+      {
+        "level": 40,
+        "unlocks": "Gold mining"
+      },
+      {
+        "level": 55,
+        "unlocks": "Mithril mining"
+      },
+      {
+        "level": 70,
+        "unlocks": "Adamantite mining"
+      },
+      {
+        "level": 85,
+        "unlocks": "Runite mining"
+      }
+    ]
+  },
+  "woodcutting": {
+    "training_methods": [
+      {
+        "activity": "Cut Normal tree",
+        "level_req": 0,
+        "xp": 25.0,
+        "product": "logs",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Jungle Tree",
+        "level_req": 0,
+        "xp": 100.0,
+        "product": "logs",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Burnt Tree",
+        "level_req": 0,
+        "xp": 25.0,
+        "product": "charcoal",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Achey Tree",
+        "level_req": 0,
+        "xp": 25.0,
+        "product": "achey_tree_logs",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Oak tree",
+        "level_req": 15,
+        "xp": 37.5,
+        "product": "oak_logs",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Willow tree",
+        "level_req": 30,
+        "xp": 67.5,
+        "product": "willow_logs",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Maple tree",
+        "level_req": 45,
+        "xp": 100.0,
+        "product": "maple_logs",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Yew tree",
+        "level_req": 60,
+        "xp": 175.0,
+        "product": "yew_logs",
+        "tool_required": "any axe"
+      },
+      {
+        "activity": "Cut Magic tree",
+        "level_req": 75,
+        "xp": 250.0,
+        "product": "magic_logs",
+        "tool_required": "any axe"
+      }
+    ],
+    "tool_progression": [
+      {
+        "tool": "bronze_axe",
+        "wield_level": 0,
+        "obtainable_from": [
+          "Bandit Duty Free (14gp)",
+          "Jiminua's Jungle Store. (24gp)",
+          "Bob's Brilliant Axes. (16gp)",
+          "Obli's General Store. (24gp)",
+          "smithing_bronze2 (20gp)"
+        ]
+      },
+      {
+        "tool": "iron_axe",
+        "wield_level": 0,
+        "obtainable_from": [
+          "Jiminua's Jungle Store. (84gp)",
+          "Armoury (84gp)",
+          "Aemad's Adventuring Supplies. (72gp)",
+          "Bob's Brilliant Axes. (56gp)",
+          "Gulluck and Sons (56gp)",
+          "Obli's General Store. (84gp)",
+          "smithing_iron2 (72gp)"
+        ]
+      },
+      {
+        "tool": "steel_axe",
+        "wield_level": 6,
+        "obtainable_from": [
+          "Armoury (300gp)",
+          "Bob's Brilliant Axes. (200gp)",
+          "Gulluck and Sons (200gp)",
+          "smithing_steel2 (260gp)"
+        ]
+      },
+      {
+        "tool": "black_axe",
+        "wield_level": 11,
+        "obtainable_from": []
+      },
+      {
+        "tool": "mithril_axe",
+        "wield_level": 21,
+        "obtainable_from": [
+          "smithing_mithril2 (676gp)"
+        ]
+      },
+      {
+        "tool": "adamant_axe",
+        "wield_level": 31,
+        "obtainable_from": [
+          "smithing_adamant2 (1664gp)"
+        ]
+      },
+      {
+        "tool": "rune_axe",
+        "wield_level": 41,
+        "obtainable_from": [
+          "smithing_rune2 (16640gp)"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "level": 15,
+        "unlocks": "Oak tree cutting"
+      },
+      {
+        "level": 30,
+        "unlocks": "Willow tree cutting"
+      },
+      {
+        "level": 45,
+        "unlocks": "Maple tree cutting"
+      },
+      {
+        "level": 60,
+        "unlocks": "Yew tree cutting"
+      },
+      {
+        "level": 75,
+        "unlocks": "Magic tree cutting"
+      }
+    ]
+  },
+  "fishing": {
+    "training_methods": [
+      {
+        "activity": "Fish Shrimps",
+        "level_req": 1,
+        "xp": 10.0,
+        "product": "shrimps",
+        "tool_required": "small_net"
+      },
+      {
+        "activity": "Fish Sardine",
+        "level_req": 5,
+        "xp": 20.0,
+        "product": "sardine",
+        "tool_required": "fishing_rod"
+      },
+      {
+        "activity": "Fish Herring",
+        "level_req": 10,
+        "xp": 30.0,
+        "product": "herring",
+        "tool_required": "fishing_rod"
+      },
+      {
+        "activity": "Fish Anchovies",
+        "level_req": 15,
+        "xp": 40.0,
+        "product": "anchovies",
+        "tool_required": "small_net"
+      },
+      {
+        "activity": "Fish Trout",
+        "level_req": 20,
+        "xp": 50.0,
+        "product": "trout",
+        "tool_required": "fly_fishing_rod"
+      },
+      {
+        "activity": "Fish Pike",
+        "level_req": 25,
+        "xp": 60.0,
+        "product": "pike",
+        "tool_required": "fishing_rod"
+      },
+      {
+        "activity": "Fish Salmon",
+        "level_req": 30,
+        "xp": 70.0,
+        "product": "salmon",
+        "tool_required": "fly_fishing_rod"
+      },
+      {
+        "activity": "Fish Tuna",
+        "level_req": 35,
+        "xp": 80.0,
+        "product": "tuna",
+        "tool_required": "harpoon"
+      },
+      {
+        "activity": "Fish Lobster",
+        "level_req": 40,
+        "xp": 90.0,
+        "product": "lobster",
+        "tool_required": "lobster_pot"
+      },
+      {
+        "activity": "Fish Swordfish",
+        "level_req": 50,
+        "xp": 100.0,
+        "product": "swordfish",
+        "tool_required": "harpoon"
+      },
+      {
+        "activity": "Fish Lava eel",
+        "level_req": 53,
+        "xp": 60.0,
+        "product": "lava_eel",
+        "tool_required": "fishing_rod"
+      },
+      {
+        "activity": "Fish Shark",
+        "level_req": 76,
+        "xp": 110.0,
+        "product": "shark",
+        "tool_required": "harpoon"
+      }
+    ],
+    "milestones": [
+      {
+        "level": 5,
+        "unlocks": "Fish Sardine"
+      },
+      {
+        "level": 10,
+        "unlocks": "Fish Herring"
+      },
+      {
+        "level": 15,
+        "unlocks": "Fish Anchovies"
+      },
+      {
+        "level": 20,
+        "unlocks": "Fish Trout"
+      },
+      {
+        "level": 25,
+        "unlocks": "Fish Pike"
+      },
+      {
+        "level": 30,
+        "unlocks": "Fish Salmon"
+      },
+      {
+        "level": 35,
+        "unlocks": "Fish Tuna"
+      },
+      {
+        "level": 40,
+        "unlocks": "Fish Lobster"
+      },
+      {
+        "level": 50,
+        "unlocks": "Fish Swordfish"
+      },
+      {
+        "level": 53,
+        "unlocks": "Fish Lava eel"
+      },
+      {
+        "level": 76,
+        "unlocks": "Fish Shark"
+      }
+    ]
+  },
+  "cooking": {
+    "training_methods": [
+      {
+        "activity": "Cook burnt_meat",
+        "level_req": 0,
+        "xp": 0.0,
+        "raw_item": "cooked_meat",
+        "product": "burnt_meat"
+      },
+      {
+        "activity": "Cook cooked_ugthanki_meat",
+        "level_req": 1,
+        "xp": 40.0,
+        "raw_item": "raw_ugthanki_meat",
+        "product": "cooked_ugthanki_meat"
+      },
+      {
+        "activity": "Cook cooked_meat",
+        "level_req": 1,
+        "xp": 30.0,
+        "raw_item": "raw_beef",
+        "product": "cooked_meat"
+      },
+      {
+        "activity": "Cook cooked_meat",
+        "level_req": 1,
+        "xp": 30.0,
+        "raw_item": "raw_rat_meat",
+        "product": "cooked_meat"
+      },
+      {
+        "activity": "Cook cooked_meat",
+        "level_req": 1,
+        "xp": 30.0,
+        "raw_item": "raw_bear_meat",
+        "product": "cooked_meat"
+      },
+      {
+        "activity": "Cook cooked_chicken",
+        "level_req": 1,
+        "xp": 30.0,
+        "raw_item": "raw_chicken",
+        "product": "cooked_chicken"
+      },
+      {
+        "activity": "Cook bread",
+        "level_req": 1,
+        "xp": 40.0,
+        "raw_item": "bread_dough",
+        "product": "bread"
+      },
+      {
+        "activity": "Cook shrimp",
+        "level_req": 1,
+        "xp": 30.0,
+        "raw_item": "raw_shrimp",
+        "product": "shrimp"
+      },
+      {
+        "activity": "Cook anchovies",
+        "level_req": 1,
+        "xp": 30.0,
+        "raw_item": "raw_anchovies",
+        "product": "anchovies"
+      },
+      {
+        "activity": "Cook sardine",
+        "level_req": 1,
+        "xp": 40.0,
+        "raw_item": "raw_sardine",
+        "product": "sardine"
+      },
+      {
+        "activity": "Cook soda_ash",
+        "level_req": 1,
+        "xp": 0.0,
+        "raw_item": "seaweed",
+        "product": "soda_ash"
+      },
+      {
+        "activity": "Cook half_baked_bowl",
+        "level_req": 1,
+        "xp": 3.0,
+        "raw_item": "raw_gnomebowl",
+        "product": "half_baked_bowl"
+      },
+      {
+        "activity": "Cook half_baked_crunchy",
+        "level_req": 1,
+        "xp": 3.0,
+        "raw_item": "raw_crunchies",
+        "product": "half_baked_crunchy"
+      },
+      {
+        "activity": "Cook half_baked_batta",
+        "level_req": 1,
+        "xp": 3.0,
+        "raw_item": "raw_batta",
+        "product": "half_baked_batta"
+      },
+      {
+        "activity": "Cook unfinished_chocolate_saturday3",
+        "level_req": 1,
+        "xp": 0.0,
+        "raw_item": "unfinished_chocolate_saturday2",
+        "product": "unfinished_chocolate_saturday3"
+      },
+      {
+        "activity": "Cook drunk_dragon",
+        "level_req": 1,
+        "xp": 60.0,
+        "raw_item": "unfinished_drunk_dragon3",
+        "product": "drunk_dragon"
+      },
+      {
+        "activity": "Cook spoilt_batta",
+        "level_req": 1,
+        "xp": 0.0,
+        "raw_item": "half_baked_batta",
+        "product": "spoilt_batta"
+      },
+      {
+        "activity": "Cook spoilt_crunchies",
+        "level_req": 1,
+        "xp": 0.0,
+        "raw_item": "half_baked_crunchy",
+        "product": "spoilt_crunchies"
+      },
+      {
+        "activity": "Cook spoilt_gnomebowl",
+        "level_req": 1,
+        "xp": 0.0,
+        "raw_item": "half_baked_bowl",
+        "product": "spoilt_gnomebowl"
+      },
+      {
+        "activity": "Cook swamppaste",
+        "level_req": 1,
+        "xp": 2.0,
+        "raw_item": "rawswamppaste",
+        "product": "swamppaste"
+      },
+      {
+        "activity": "Cook herring",
+        "level_req": 5,
+        "xp": 50.0,
+        "raw_item": "raw_herring",
+        "product": "herring"
+      },
+      {
+        "activity": "Cook redberry_pie",
+        "level_req": 10,
+        "xp": 60.0,
+        "raw_item": "uncooked_redberry_pie",
+        "product": "redberry_pie"
+      },
+      {
+        "activity": "Cook giant_carp",
+        "level_req": 10,
+        "xp": 0.0,
+        "raw_item": "raw_giant_carp",
+        "product": "giant_carp"
+      },
+      {
+        "activity": "Cook mackerel",
+        "level_req": 10,
+        "xp": 60.0,
+        "raw_item": "raw_mackerel",
+        "product": "mackerel"
+      },
+      {
+        "activity": "Cook trout",
+        "level_req": 15,
+        "xp": 70.0,
+        "raw_item": "raw_trout",
+        "product": "trout"
+      },
+      {
+        "activity": "Cook cod",
+        "level_req": 18,
+        "xp": 75.0,
+        "raw_item": "raw_cod",
+        "product": "cod"
+      },
+      {
+        "activity": "Cook meat_pie",
+        "level_req": 20,
+        "xp": 80.0,
+        "raw_item": "uncooked_meat_pie",
+        "product": "meat_pie"
+      },
+      {
+        "activity": "Cook pike",
+        "level_req": 20,
+        "xp": 80.0,
+        "raw_item": "raw_pike",
+        "product": "pike"
+      },
+      {
+        "activity": "Cook stew",
+        "level_req": 25,
+        "xp": 90.0,
+        "raw_item": "uncooked_stew",
+        "product": "stew"
+      },
+      {
+        "activity": "Cook salmon",
+        "level_req": 25,
+        "xp": 90.0,
+        "raw_item": "raw_salmon",
+        "product": "salmon"
+      },
+      {
+        "activity": "Cook apple_pie",
+        "level_req": 30,
+        "xp": 100.0,
+        "raw_item": "uncooked_apple_pie",
+        "product": "apple_pie"
+      },
+      {
+        "activity": "Cook tuna",
+        "level_req": 30,
+        "xp": 100.0,
+        "raw_item": "raw_tuna",
+        "product": "tuna"
+      },
+      {
+        "activity": "Cook plain_pizza",
+        "level_req": 35,
+        "xp": 110.0,
+        "raw_item": "uncooked_pizza",
+        "product": "plain_pizza"
+      },
+      {
+        "activity": "Cook cake",
+        "level_req": 40,
+        "xp": 120.0,
+        "raw_item": "uncooked_cake",
+        "product": "cake"
+      },
+      {
+        "activity": "Cook lobster",
+        "level_req": 40,
+        "xp": 120.0,
+        "raw_item": "raw_lobster",
+        "product": "lobster"
+      },
+      {
+        "activity": "Cook bass",
+        "level_req": 43,
+        "xp": 130.0,
+        "raw_item": "raw_bass",
+        "product": "bass"
+      },
+      {
+        "activity": "Cook swordfish",
+        "level_req": 45,
+        "xp": 140.0,
+        "raw_item": "raw_swordfish",
+        "product": "swordfish"
+      },
+      {
+        "activity": "Cook cooked_oomlie",
+        "level_req": 50,
+        "xp": 30.0,
+        "raw_item": "wrapped_oomlie",
+        "product": "cooked_oomlie"
+      },
+      {
+        "activity": "Cook lava_eel",
+        "level_req": 53,
+        "xp": 140.0,
+        "raw_item": "raw_lava_eel",
+        "product": "lava_eel"
+      },
+      {
+        "activity": "Cook pitta_bread",
+        "level_req": 58,
+        "xp": 40.0,
+        "raw_item": "uncooked_pitta_bread",
+        "product": "pitta_bread"
+      },
+      {
+        "activity": "Cook curry",
+        "level_req": 60,
+        "xp": 125.0,
+        "raw_item": "uncooked_curry",
+        "product": "curry"
+      },
+      {
+        "activity": "Cook shark",
+        "level_req": 80,
+        "xp": 210.0,
+        "raw_item": "raw_shark",
+        "product": "shark"
+      },
+      {
+        "activity": "Cook seaturtle",
+        "level_req": 82,
+        "xp": 211.3,
+        "raw_item": "raw_seaturtle",
+        "product": "seaturtle"
+      },
+      {
+        "activity": "Cook mantaray",
+        "level_req": 91,
+        "xp": 216.3,
+        "raw_item": "raw_mantaray",
+        "product": "mantaray"
+      }
+    ],
+    "milestones": [
+      {
+        "level": 1,
+        "unlocks": "Cook cooked_ugthanki_meat"
+      },
+      {
+        "level": 5,
+        "unlocks": "Cook herring"
+      },
+      {
+        "level": 10,
+        "unlocks": "Cook redberry_pie"
+      },
+      {
+        "level": 15,
+        "unlocks": "Cook trout"
+      },
+      {
+        "level": 18,
+        "unlocks": "Cook cod"
+      },
+      {
+        "level": 20,
+        "unlocks": "Cook meat_pie"
+      },
+      {
+        "level": 25,
+        "unlocks": "Cook stew"
+      },
+      {
+        "level": 30,
+        "unlocks": "Cook apple_pie"
+      },
+      {
+        "level": 35,
+        "unlocks": "Cook plain_pizza"
+      },
+      {
+        "level": 40,
+        "unlocks": "Cook cake"
+      },
+      {
+        "level": 43,
+        "unlocks": "Cook bass"
+      },
+      {
+        "level": 45,
+        "unlocks": "Cook swordfish"
+      },
+      {
+        "level": 50,
+        "unlocks": "Cook cooked_oomlie"
+      },
+      {
+        "level": 53,
+        "unlocks": "Cook lava_eel"
+      },
+      {
+        "level": 58,
+        "unlocks": "Cook pitta_bread"
+      },
+      {
+        "level": 60,
+        "unlocks": "Cook curry"
+      },
+      {
+        "level": 80,
+        "unlocks": "Cook shark"
+      },
+      {
+        "level": 82,
+        "unlocks": "Cook seaturtle"
+      },
+      {
+        "level": 91,
+        "unlocks": "Cook mantaray"
+      }
+    ]
+  },
+  "smithing": {
+    "training_methods": [
+      {
+        "activity": "Smith Bronze dagger",
+        "level_req": 1,
+        "xp": 1.25,
+        "product": "bronze_dagger",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze axe",
+        "level_req": 1,
+        "xp": 1.25,
+        "product": "bronze_axe",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smelt bronze_bar",
+        "level_req": 1,
+        "xp": 6.2,
+        "product": "bronze_bar",
+        "ingredient": "copper_ore",
+        "ingredient_secondary": "tin_ore",
+        "ingredient_secondary_count": 1,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Bronze mace",
+        "level_req": 2,
+        "xp": 2.5,
+        "product": "bronze_mace",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze med helm",
+        "level_req": 3,
+        "xp": 3.75,
+        "product": "bronze_med_helm",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze sword",
+        "level_req": 4,
+        "xp": 5.0,
+        "product": "bronze_sword",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze dart tip",
+        "level_req": 4,
+        "xp": 5.0,
+        "product": "bronze_dart_tip",
+        "product_amount": 10,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze wire",
+        "level_req": 4,
+        "xp": 5.0,
+        "product": "bronzecraftwire",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze scimitar",
+        "level_req": 5,
+        "xp": 6.25,
+        "product": "bronze_scimitar",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Bronze arrowtips",
+        "level_req": 5,
+        "xp": 6.25,
+        "product": "bronze_arrowheads",
+        "product_amount": 15,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze longsword",
+        "level_req": 6,
+        "xp": 7.5,
+        "product": "bronze_longsword",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Bronze full helm",
+        "level_req": 7,
+        "xp": 8.75,
+        "product": "bronze_full_helm",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Bronze knife",
+        "level_req": 7,
+        "xp": 8.75,
+        "product": "bronze_knife",
+        "product_amount": 5,
+        "bar": "bronze_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze sq shield",
+        "level_req": 8,
+        "xp": 10.0,
+        "product": "bronze_sq_shield",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Bronze warhammer",
+        "level_req": 9,
+        "xp": 11.25,
+        "product": "bronze_warhammer",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Bronze battleaxe",
+        "level_req": 10,
+        "xp": 12.5,
+        "product": "bronze_battleaxe",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Bronze chainbody",
+        "level_req": 11,
+        "xp": 13.75,
+        "product": "bronze_chainbody",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Bronze kiteshield",
+        "level_req": 12,
+        "xp": 15.0,
+        "product": "bronze_kiteshield",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Bronze 2h sword",
+        "level_req": 14,
+        "xp": 17.5,
+        "product": "bronze_2h_sword",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Iron dagger",
+        "level_req": 15,
+        "xp": 18.75,
+        "product": "iron_dagger",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smelt iron_bar",
+        "level_req": 15,
+        "xp": 12.5,
+        "product": "iron_bar",
+        "ingredient": "iron_ore",
+        "ingredient_secondary": "",
+        "ingredient_secondary_count": 0,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Iron axe",
+        "level_req": 16,
+        "xp": 20.0,
+        "product": "iron_axe",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze platelegs",
+        "level_req": 16,
+        "xp": 20.0,
+        "product": "bronze_platelegs",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Bronze plateskirt",
+        "level_req": 16,
+        "xp": 20.0,
+        "product": "bronze_plateskirt",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Iron mace",
+        "level_req": 17,
+        "xp": 21.25,
+        "product": "iron_mace",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Bronze platebody",
+        "level_req": 18,
+        "xp": 22.5,
+        "product": "bronze_platebody",
+        "product_amount": 1,
+        "bar": "bronze_bar",
+        "bar_amount": 5
+      },
+      {
+        "activity": "Smith Iron med helm",
+        "level_req": 18,
+        "xp": 22.5,
+        "product": "iron_med_helm",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Iron sword",
+        "level_req": 19,
+        "xp": 23.75,
+        "product": "iron_sword",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Iron dart tip",
+        "level_req": 19,
+        "xp": 23.75,
+        "product": "iron_dart_tip",
+        "product_amount": 10,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Iron scimitar",
+        "level_req": 20,
+        "xp": 25.0,
+        "product": "iron_scimitar",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Iron arrowtips",
+        "level_req": 20,
+        "xp": 25.0,
+        "product": "iron_arrowheads",
+        "product_amount": 15,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smelt silver_bar",
+        "level_req": 20,
+        "xp": 13.7,
+        "product": "silver_bar",
+        "ingredient": "silver_ore",
+        "ingredient_secondary": "",
+        "ingredient_secondary_count": 0,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Iron longsword",
+        "level_req": 21,
+        "xp": 26.25,
+        "product": "iron_longsword",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Iron full helm",
+        "level_req": 22,
+        "xp": 27.5,
+        "product": "iron_full_helm",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Iron knife",
+        "level_req": 22,
+        "xp": 27.5,
+        "product": "iron_knife",
+        "product_amount": 5,
+        "bar": "iron_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Iron sq shield",
+        "level_req": 23,
+        "xp": 28.75,
+        "product": "iron_sq_shield",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Iron warhammer",
+        "level_req": 24,
+        "xp": 30.0,
+        "product": "iron_warhammer",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Iron battleaxe",
+        "level_req": 25,
+        "xp": 31.25,
+        "product": "iron_battleaxe",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Iron chainbody",
+        "level_req": 26,
+        "xp": 32.5,
+        "product": "iron_chainbody",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Iron kiteshield",
+        "level_req": 27,
+        "xp": 33.75,
+        "product": "iron_kiteshield",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Iron 2h sword",
+        "level_req": 29,
+        "xp": 36.25,
+        "product": "iron_2h_sword",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel dagger",
+        "level_req": 30,
+        "xp": 37.5,
+        "product": "steel_dagger",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smelt steel_bar",
+        "level_req": 30,
+        "xp": 17.5,
+        "product": "steel_bar",
+        "ingredient": "iron_ore",
+        "ingredient_secondary": "coal",
+        "ingredient_secondary_count": 2,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Steel axe",
+        "level_req": 31,
+        "xp": 38.75,
+        "product": "steel_axe",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Iron platelegs",
+        "level_req": 31,
+        "xp": 38.75,
+        "product": "iron_platelegs",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Iron plateskirt",
+        "level_req": 31,
+        "xp": 38.75,
+        "product": "iron_plateskirt",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel mace",
+        "level_req": 32,
+        "xp": 40.0,
+        "product": "steel_mace",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Iron platebody",
+        "level_req": 33,
+        "xp": 41.25,
+        "product": "iron_platebody",
+        "product_amount": 1,
+        "bar": "iron_bar",
+        "bar_amount": 5
+      },
+      {
+        "activity": "Smith Steel med helm",
+        "level_req": 33,
+        "xp": 41.25,
+        "product": "steel_med_helm",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Steel sword",
+        "level_req": 34,
+        "xp": 42.5,
+        "product": "steel_sword",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Steel dart tip",
+        "level_req": 34,
+        "xp": 42.5,
+        "product": "steel_dart_tip",
+        "product_amount": 10,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Nails",
+        "level_req": 34,
+        "xp": 42.5,
+        "product": "nails",
+        "product_amount": 2,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Steel scimitar",
+        "level_req": 35,
+        "xp": 43.75,
+        "product": "steel_scimitar",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Steel arrowtips",
+        "level_req": 35,
+        "xp": 43.75,
+        "product": "steel_arrowheads",
+        "product_amount": 15,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Steel longsword",
+        "level_req": 36,
+        "xp": 45.0,
+        "product": "steel_longsword",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Steel studs",
+        "level_req": 36,
+        "xp": 45.0,
+        "product": "studs",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Steel full helm",
+        "level_req": 37,
+        "xp": 46.25,
+        "product": "steel_full_helm",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Steel knife",
+        "level_req": 37,
+        "xp": 46.25,
+        "product": "steel_knife",
+        "product_amount": 5,
+        "bar": "steel_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Steel sq shield",
+        "level_req": 38,
+        "xp": 47.5,
+        "product": "steel_sq_shield",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Steel warhammer",
+        "level_req": 39,
+        "xp": 48.75,
+        "product": "steel_warhammer",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel battleaxe",
+        "level_req": 40,
+        "xp": 50.0,
+        "product": "steel_battleaxe",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smelt gold_bar",
+        "level_req": 40,
+        "xp": 22.5,
+        "product": "gold_bar",
+        "ingredient": "gold_ore",
+        "ingredient_secondary": "",
+        "ingredient_secondary_count": 0,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smelt perfect_gold_bar",
+        "level_req": 40,
+        "xp": 22.5,
+        "product": "perfect_gold_bar",
+        "ingredient": "perfect_gold_ore",
+        "ingredient_secondary": "",
+        "ingredient_secondary_count": 0,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Steel chainbody",
+        "level_req": 41,
+        "xp": 51.25,
+        "product": "steel_chainbody",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel kiteshield",
+        "level_req": 42,
+        "xp": 52.5,
+        "product": "steel_kiteshield",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel 2h sword",
+        "level_req": 44,
+        "xp": 55.0,
+        "product": "steel_2h_sword",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel platelegs",
+        "level_req": 46,
+        "xp": 57.5,
+        "product": "steel_platelegs",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel plateskirt",
+        "level_req": 46,
+        "xp": 57.5,
+        "product": "steel_plateskirt",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Steel platebody",
+        "level_req": 48,
+        "xp": 60.0,
+        "product": "steel_platebody",
+        "product_amount": 1,
+        "bar": "steel_bar",
+        "bar_amount": 5
+      },
+      {
+        "activity": "Smith Mithril dagger",
+        "level_req": 50,
+        "xp": 62.5,
+        "product": "mithril_dagger",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smelt mithril_bar",
+        "level_req": 50,
+        "xp": 30.0,
+        "product": "mithril_bar",
+        "ingredient": "mithril_ore",
+        "ingredient_secondary": "coal",
+        "ingredient_secondary_count": 4,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Mithril axe",
+        "level_req": 51,
+        "xp": 63.75,
+        "product": "mithril_axe",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Mithril mace",
+        "level_req": 52,
+        "xp": 65.0,
+        "product": "mithril_mace",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Mithril med helm",
+        "level_req": 53,
+        "xp": 66.25,
+        "product": "mithril_med_helm",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Mithril sword",
+        "level_req": 54,
+        "xp": 67.5,
+        "product": "mithril_sword",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Mithril dart tip",
+        "level_req": 54,
+        "xp": 67.5,
+        "product": "mithril_dart_tip",
+        "product_amount": 10,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Mithril scimitar",
+        "level_req": 55,
+        "xp": 68.75,
+        "product": "mithril_scimitar",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Mithril arrowtips",
+        "level_req": 55,
+        "xp": 68.75,
+        "product": "mithril_arrowheads",
+        "product_amount": 15,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Mithril longsword",
+        "level_req": 56,
+        "xp": 70.0,
+        "product": "mithril_longsword",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Mithril full helm",
+        "level_req": 57,
+        "xp": 71.25,
+        "product": "mithril_full_helm",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Mithril knife",
+        "level_req": 57,
+        "xp": 71.25,
+        "product": "mithril_knife",
+        "product_amount": 5,
+        "bar": "mithril_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Mithril sq shield",
+        "level_req": 58,
+        "xp": 72.5,
+        "product": "mithril_sq_shield",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Mithril warhammer",
+        "level_req": 59,
+        "xp": 73.75,
+        "product": "mithril_warhammer",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Mithril battleaxe",
+        "level_req": 60,
+        "xp": 75.0,
+        "product": "mithril_battleaxe",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Mithril chainbody",
+        "level_req": 61,
+        "xp": 76.25,
+        "product": "mithril_chainbody",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Mithril kiteshield",
+        "level_req": 62,
+        "xp": 77.5,
+        "product": "mithril_kiteshield",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Mithril 2h sword",
+        "level_req": 64,
+        "xp": 80.0,
+        "product": "mithril_2h_sword",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Mithril platelegs",
+        "level_req": 66,
+        "xp": 82.5,
+        "product": "mithril_platelegs",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Mithril plateskirt",
+        "level_req": 66,
+        "xp": 82.5,
+        "product": "mithril_plateskirt",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Mithril platebody",
+        "level_req": 68,
+        "xp": 85.0,
+        "product": "mithril_platebody",
+        "product_amount": 1,
+        "bar": "mithril_bar",
+        "bar_amount": 5
+      },
+      {
+        "activity": "Smith Adamant dagger",
+        "level_req": 70,
+        "xp": 87.5,
+        "product": "adamant_dagger",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smelt adamantite_bar",
+        "level_req": 70,
+        "xp": 37.5,
+        "product": "adamantite_bar",
+        "ingredient": "adamantite_ore",
+        "ingredient_secondary": "coal",
+        "ingredient_secondary_count": 6,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Adamant axe",
+        "level_req": 71,
+        "xp": 88.75,
+        "product": "adamant_axe",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant mace",
+        "level_req": 72,
+        "xp": 90.0,
+        "product": "adamant_mace",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant med helm",
+        "level_req": 73,
+        "xp": 91.25,
+        "product": "adamant_med_helm",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant sword",
+        "level_req": 74,
+        "xp": 92.5,
+        "product": "adamant_sword",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant dart tip",
+        "level_req": 74,
+        "xp": 92.5,
+        "product": "adamant_dart_tip",
+        "product_amount": 10,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant scimitar",
+        "level_req": 75,
+        "xp": 93.75,
+        "product": "adamant_scimitar",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Adamant arrowtips",
+        "level_req": 75,
+        "xp": 93.75,
+        "product": "adamant_arrowheads",
+        "product_amount": 15,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant longsword",
+        "level_req": 76,
+        "xp": 95.0,
+        "product": "adamant_longsword",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Adamant full helm",
+        "level_req": 77,
+        "xp": 96.25,
+        "product": "adamant_full_helm",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Adamant knife",
+        "level_req": 77,
+        "xp": 96.25,
+        "product": "adamant_knife",
+        "product_amount": 5,
+        "bar": "adamantite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant sq shield",
+        "level_req": 78,
+        "xp": 97.5,
+        "product": "adamant_sq_shield",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Adamnt warhammer",
+        "level_req": 79,
+        "xp": 98.75,
+        "product": "adamnt_warhammer",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Adamant battleaxe",
+        "level_req": 80,
+        "xp": 100.0,
+        "product": "adamant_battleaxe",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Adamant chainbody",
+        "level_req": 81,
+        "xp": 101.25,
+        "product": "adamant_chainbody",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Adamant kiteshield",
+        "level_req": 82,
+        "xp": 102.5,
+        "product": "adamant_kiteshield",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Adamant 2h sword",
+        "level_req": 84,
+        "xp": 105.0,
+        "product": "adamant_2h_sword",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune dagger",
+        "level_req": 85,
+        "xp": 106.25,
+        "product": "rune_dagger",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smelt runite_bar",
+        "level_req": 85,
+        "xp": 50.0,
+        "product": "runite_bar",
+        "ingredient": "runite_ore",
+        "ingredient_secondary": "coal",
+        "ingredient_secondary_count": 8,
+        "type": "smelting"
+      },
+      {
+        "activity": "Smith Rune axe",
+        "level_req": 86,
+        "xp": 107.5,
+        "product": "rune_axe",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant platelegs",
+        "level_req": 86,
+        "xp": 107.5,
+        "product": "adamant_platelegs",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Adamant plateskirt",
+        "level_req": 86,
+        "xp": 107.5,
+        "product": "adamant_plateskirt",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune mace",
+        "level_req": 87,
+        "xp": 108.75,
+        "product": "rune_mace",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Adamant platebody",
+        "level_req": 88,
+        "xp": 110.0,
+        "product": "adamant_platebody",
+        "product_amount": 1,
+        "bar": "adamantite_bar",
+        "bar_amount": 5
+      },
+      {
+        "activity": "Smith Rune med helm",
+        "level_req": 88,
+        "xp": 110.0,
+        "product": "rune_med_helm",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Rune sword",
+        "level_req": 89,
+        "xp": 111.25,
+        "product": "rune_sword",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Rune dart tip",
+        "level_req": 89,
+        "xp": 111.25,
+        "product": "rune_dart_tip",
+        "product_amount": 10,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Rune scimitar",
+        "level_req": 90,
+        "xp": 112.5,
+        "product": "rune_scimitar",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Rune arrowtips",
+        "level_req": 90,
+        "xp": 112.5,
+        "product": "rune_arrowheads",
+        "product_amount": 15,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Rune longsword",
+        "level_req": 91,
+        "xp": 113.75,
+        "product": "rune_longsword",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Rune full helm",
+        "level_req": 92,
+        "xp": 115.0,
+        "product": "rune_full_helm",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Rune knife",
+        "level_req": 92,
+        "xp": 115.0,
+        "product": "rune_knife",
+        "product_amount": 5,
+        "bar": "runite_bar",
+        "bar_amount": 1
+      },
+      {
+        "activity": "Smith Rune sq shield",
+        "level_req": 93,
+        "xp": 116.25,
+        "product": "rune_sq_shield",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 2
+      },
+      {
+        "activity": "Smith Rune warhammer",
+        "level_req": 94,
+        "xp": 117.5,
+        "product": "rune_warhammer",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune battleaxe",
+        "level_req": 95,
+        "xp": 118.75,
+        "product": "rune_battleaxe",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune chainbody",
+        "level_req": 96,
+        "xp": 120.0,
+        "product": "rune_chainbody",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune kiteshield",
+        "level_req": 97,
+        "xp": 121.25,
+        "product": "rune_kiteshield",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune 2h sword",
+        "level_req": 99,
+        "xp": 123.75,
+        "product": "rune_2h_sword",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune platelegs",
+        "level_req": 99,
+        "xp": 123.75,
+        "product": "rune_platelegs",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune plateskirt",
+        "level_req": 99,
+        "xp": 123.75,
+        "product": "rune_plateskirt",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 3
+      },
+      {
+        "activity": "Smith Rune platebody",
+        "level_req": 99,
+        "xp": 123.75,
+        "product": "rune_platebody",
+        "product_amount": 1,
+        "bar": "runite_bar",
+        "bar_amount": 5
+      }
+    ],
+    "milestones": [
+      {
+        "level": 1,
+        "unlocks": "Smelt bronze_bar"
+      },
+      {
+        "level": 15,
+        "unlocks": "Smelt iron_bar"
+      },
+      {
+        "level": 30,
+        "unlocks": "Smelt steel_bar"
+      },
+      {
+        "level": 40,
+        "unlocks": "Smelt gold_bar"
+      },
+      {
+        "level": 50,
+        "unlocks": "Smelt mithril_bar"
+      },
+      {
+        "level": 70,
+        "unlocks": "Smelt adamantite_bar"
+      },
+      {
+        "level": 85,
+        "unlocks": "Smelt runite_bar"
+      }
+    ]
+  },
+  "crafting": {
+    "training_methods": [
+      {
+        "activity": "Craft Beer glass",
+        "level_req": 0,
+        "xp": 17.5,
+        "product": "beer_glass",
+        "type": "glass"
+      },
+      {
+        "activity": "Craft Ball of wool",
+        "level_req": 0,
+        "xp": 2.5,
+        "product": "ball_of_wool",
+        "type": "spinning"
+      },
+      {
+        "activity": "Craft Opal",
+        "level_req": 1,
+        "xp": 15.0,
+        "product": "opal",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Leather gloves",
+        "level_req": 1,
+        "xp": 13.8,
+        "product": "leather_gloves",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Pot",
+        "level_req": 1,
+        "xp": 6.3,
+        "product": "pot_empty",
+        "type": "pottery"
+      },
+      {
+        "activity": "Craft Gold ring",
+        "level_req": 5,
+        "xp": 15.0,
+        "product": "gold_ring",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Gold necklace",
+        "level_req": 6,
+        "xp": 20.0,
+        "product": "gold_necklace",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Leather boots",
+        "level_req": 7,
+        "xp": 16.3,
+        "product": "leather_boots",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Pie dish",
+        "level_req": 7,
+        "xp": 10.0,
+        "product": "piedish",
+        "type": "pottery"
+      },
+      {
+        "activity": "Craft Gold amulet",
+        "level_req": 8,
+        "xp": 30.0,
+        "product": "unstrung_gold_amulet",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Bowl",
+        "level_req": 8,
+        "xp": 15.0,
+        "product": "bowl_empty",
+        "type": "pottery"
+      },
+      {
+        "activity": "Craft Leather cowl",
+        "level_req": 9,
+        "xp": 18.5,
+        "product": "leather_cowl",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Bow string",
+        "level_req": 10,
+        "xp": 15.0,
+        "product": "bow_string",
+        "type": "spinning"
+      },
+      {
+        "activity": "Craft Leather vambraces",
+        "level_req": 11,
+        "xp": 22.0,
+        "product": "leather_vambraces",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Jade",
+        "level_req": 13,
+        "xp": 20.0,
+        "product": "jade",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Leather body",
+        "level_req": 14,
+        "xp": 25.0,
+        "product": "leather_armour",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Red topaz",
+        "level_req": 16,
+        "xp": 25.0,
+        "product": "red_topaz",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Unstrung symbol",
+        "level_req": 16,
+        "xp": 50.0,
+        "product": "nostringstar",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Unstrung emblem",
+        "level_req": 17,
+        "xp": 50.0,
+        "product": "nostringsnake",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Silver sickle",
+        "level_req": 18,
+        "xp": 50.0,
+        "product": "silver_sickle",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Leather chaps",
+        "level_req": 18,
+        "xp": 27.0,
+        "product": "leather_chaps",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Sapphire",
+        "level_req": 20,
+        "xp": 50.0,
+        "product": "sapphire",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Sapphire ring",
+        "level_req": 20,
+        "xp": 40.0,
+        "product": "sapphire_ring",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Sapphire necklace",
+        "level_req": 20,
+        "xp": 55.0,
+        "product": "sapphire_necklace",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Sapphire amulet",
+        "level_req": 24,
+        "xp": 65.0,
+        "product": "unstrung_sapphire_amulet",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Emerald",
+        "level_req": 27,
+        "xp": 67.5,
+        "product": "emerald",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Emerald ring",
+        "level_req": 27,
+        "xp": 55.0,
+        "product": "emerald_ring",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Hardleather body",
+        "level_req": 28,
+        "xp": 35.0,
+        "product": "hardleather_body",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Emerald necklace",
+        "level_req": 29,
+        "xp": 60.0,
+        "product": "emerald_necklace",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Emerald amulet",
+        "level_req": 31,
+        "xp": 70.0,
+        "product": "unstrung_emerald_amulet",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Vial",
+        "level_req": 33,
+        "xp": 35.0,
+        "product": "vial_empty",
+        "type": "glass"
+      },
+      {
+        "activity": "Craft Ruby",
+        "level_req": 34,
+        "xp": 85.0,
+        "product": "ruby",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Ruby ring",
+        "level_req": 34,
+        "xp": 70.0,
+        "product": "ruby_ring",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft 'perfect' ring",
+        "level_req": 34,
+        "xp": 70.0,
+        "product": "perfect_ruby_ring",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Coif",
+        "level_req": 38,
+        "xp": 37.0,
+        "product": "coif",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Ruby necklace",
+        "level_req": 40,
+        "xp": 75.0,
+        "product": "ruby_necklace",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft 'perfect' necklace",
+        "level_req": 40,
+        "xp": 75.0,
+        "product": "perfect_ruby_necklace",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Studded body",
+        "level_req": 41,
+        "xp": 40.0,
+        "product": "studded_body",
+        "type": "studded"
+      },
+      {
+        "activity": "Craft Diamond",
+        "level_req": 43,
+        "xp": 107.5,
+        "product": "diamond",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Diamond ring",
+        "level_req": 43,
+        "xp": 85.0,
+        "product": "diamond_ring",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Studded chaps",
+        "level_req": 44,
+        "xp": 42.0,
+        "product": "studded_chaps",
+        "type": "studded"
+      },
+      {
+        "activity": "Craft Unpowered orb",
+        "level_req": 46,
+        "xp": 52.5,
+        "product": "stafforb",
+        "type": "glass"
+      },
+      {
+        "activity": "Craft Ruby amulet",
+        "level_req": 50,
+        "xp": 85.0,
+        "product": "unstrung_ruby_amulet",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Water battlestaff",
+        "level_req": 54,
+        "xp": 100.0,
+        "product": "water_battlestaff",
+        "type": "battlestaves"
+      },
+      {
+        "activity": "Craft Dragonstone",
+        "level_req": 55,
+        "xp": 137.5,
+        "product": "dragonstone",
+        "type": "gem_cutting"
+      },
+      {
+        "activity": "Craft Dragonstone ring",
+        "level_req": 55,
+        "xp": 100.0,
+        "product": "dragonstone_ring",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Diamond necklace",
+        "level_req": 56,
+        "xp": 90.0,
+        "product": "diamond_necklace",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Dragon vambraces",
+        "level_req": 57,
+        "xp": 62.0,
+        "product": "dragon_vambraces",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Earth battlestaff",
+        "level_req": 58,
+        "xp": 112.5,
+        "product": "earth_battlestaff",
+        "type": "battlestaves"
+      },
+      {
+        "activity": "Craft Dragonhide chaps",
+        "level_req": 60,
+        "xp": 124.0,
+        "product": "dragonhide_chaps",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Fire battlestaff",
+        "level_req": 62,
+        "xp": 125.0,
+        "product": "fire_battlestaff",
+        "type": "battlestaves"
+      },
+      {
+        "activity": "Craft Dragonhide body",
+        "level_req": 63,
+        "xp": 186.0,
+        "product": "dragonhide_body",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Dragon vambraces",
+        "level_req": 66,
+        "xp": 70.0,
+        "product": "blue_dragon_vambraces",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Air battlestaff",
+        "level_req": 66,
+        "xp": 137.5,
+        "product": "air_battlestaff",
+        "type": "battlestaves"
+      },
+      {
+        "activity": "Craft Dragonhide chaps",
+        "level_req": 68,
+        "xp": 140.0,
+        "product": "blue_dragonhide_chaps",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Diamond amulet",
+        "level_req": 70,
+        "xp": 100.0,
+        "product": "unstrung_diamond_amulet",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Dragonhide body",
+        "level_req": 71,
+        "xp": 210.0,
+        "product": "blue_dragonhide_body",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Dragon necklace",
+        "level_req": 72,
+        "xp": 105.0,
+        "product": "dragonstone_necklace",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Dragon vambraces",
+        "level_req": 73,
+        "xp": 78.0,
+        "product": "red_dragon_vambraces",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Dragonhide chaps",
+        "level_req": 75,
+        "xp": 156.0,
+        "product": "red_dragonhide_chaps",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Dragonhide body",
+        "level_req": 77,
+        "xp": 234.0,
+        "product": "red_dragonhide_body",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Dragon vambraces",
+        "level_req": 79,
+        "xp": 86.0,
+        "product": "black_dragon_vambraces",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Dragonstoneamulet",
+        "level_req": 80,
+        "xp": 150.0,
+        "product": "unstrung_dragonstone_amulet",
+        "type": "jewellery"
+      },
+      {
+        "activity": "Craft Dragonhide chaps",
+        "level_req": 82,
+        "xp": 172.0,
+        "product": "black_dragonhide_chaps",
+        "type": "leather"
+      },
+      {
+        "activity": "Craft Dragonhide body",
+        "level_req": 84,
+        "xp": 258.0,
+        "product": "black_dragonhide_body",
+        "type": "leather"
+      }
+    ],
+    "milestones": []
+  },
+  "fletching": {
+    "training_methods": [
+      {
+        "activity": "Fletch bronze_dart",
+        "level_req": 1,
+        "xp": 1.8,
+        "product": "bronze_dart",
+        "type": "darts"
+      },
+      {
+        "activity": "Fletch bronze_arrow",
+        "level_req": 1,
+        "xp": 1.3,
+        "product": "bronze_arrow",
+        "type": "arrows"
+      },
+      {
+        "activity": "Fletch shortbow",
+        "level_req": 5,
+        "xp": 5.0,
+        "product": "shortbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_shortbow",
+        "level_req": 5,
+        "xp": 5.0,
+        "product": "unstrung_shortbow",
+        "material": "logs"
+      },
+      {
+        "activity": "Fletch longbow",
+        "level_req": 10,
+        "xp": 10.0,
+        "product": "longbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_longbow",
+        "level_req": 10,
+        "xp": 10.0,
+        "product": "unstrung_longbow",
+        "material": "logs"
+      },
+      {
+        "activity": "Fletch opal_bolttips",
+        "level_req": 11,
+        "xp": 1.5,
+        "product": "opal_bolttips",
+        "type": "bolts"
+      },
+      {
+        "activity": "Fletch opal_bolt",
+        "level_req": 11,
+        "xp": 1.6,
+        "product": "opal_bolt",
+        "type": "bolts"
+      },
+      {
+        "activity": "Fletch iron_arrow",
+        "level_req": 15,
+        "xp": 2.5,
+        "product": "iron_arrow",
+        "type": "arrows"
+      },
+      {
+        "activity": "Fletch oak_shortbow",
+        "level_req": 20,
+        "xp": 16.5,
+        "product": "oak_shortbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_oak_shortbow",
+        "level_req": 20,
+        "xp": 16.5,
+        "product": "unstrung_oak_shortbow",
+        "material": "oak_logs"
+      },
+      {
+        "activity": "Fletch iron_dart",
+        "level_req": 22,
+        "xp": 3.8,
+        "product": "iron_dart",
+        "type": "darts"
+      },
+      {
+        "activity": "Fletch oak_longbow",
+        "level_req": 25,
+        "xp": 25.0,
+        "product": "oak_longbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_oak_longbow",
+        "level_req": 25,
+        "xp": 25.0,
+        "product": "unstrung_oak_longbow",
+        "material": "oak_logs"
+      },
+      {
+        "activity": "Fletch steel_arrow",
+        "level_req": 30,
+        "xp": 5.0,
+        "product": "steel_arrow",
+        "type": "arrows"
+      },
+      {
+        "activity": "Fletch willow_shortbow",
+        "level_req": 35,
+        "xp": 33.2,
+        "product": "willow_shortbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_willow_shortbow",
+        "level_req": 35,
+        "xp": 33.3,
+        "product": "unstrung_willow_shortbow",
+        "material": "willow_logs"
+      },
+      {
+        "activity": "Fletch steel_dart",
+        "level_req": 37,
+        "xp": 7.5,
+        "product": "steel_dart",
+        "type": "darts"
+      },
+      {
+        "activity": "Fletch willow_longbow",
+        "level_req": 40,
+        "xp": 41.5,
+        "product": "willow_longbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_willow_longbow",
+        "level_req": 40,
+        "xp": 41.5,
+        "product": "unstrung_willow_longbow",
+        "material": "willow_logs"
+      },
+      {
+        "activity": "Fletch pearl_bolttips",
+        "level_req": 41,
+        "xp": 3.2,
+        "product": "pearl_bolttips",
+        "type": "bolts"
+      },
+      {
+        "activity": "Fletch pearl_bolttips",
+        "level_req": 41,
+        "xp": 3.2,
+        "product": "pearl_bolttips",
+        "type": "bolts"
+      },
+      {
+        "activity": "Fletch pearl_bolt",
+        "level_req": 41,
+        "xp": 3.2,
+        "product": "pearl_bolt",
+        "type": "bolts"
+      },
+      {
+        "activity": "Fletch mithril_arrow",
+        "level_req": 45,
+        "xp": 7.5,
+        "product": "mithril_arrow",
+        "type": "arrows"
+      },
+      {
+        "activity": "Fletch maple_shortbow",
+        "level_req": 50,
+        "xp": 50.0,
+        "product": "maple_shortbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_maple_shortbow",
+        "level_req": 50,
+        "xp": 50.0,
+        "product": "unstrung_maple_shortbow",
+        "material": "maple_logs"
+      },
+      {
+        "activity": "Fletch barbed_bolt",
+        "level_req": 51,
+        "xp": 9.5,
+        "product": "barbed_bolt",
+        "type": "bolts"
+      },
+      {
+        "activity": "Fletch mithril_dart",
+        "level_req": 52,
+        "xp": 11.2,
+        "product": "mithril_dart",
+        "type": "darts"
+      },
+      {
+        "activity": "Fletch maple_longbow",
+        "level_req": 55,
+        "xp": 58.2,
+        "product": "maple_longbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_maple_longbow",
+        "level_req": 55,
+        "xp": 58.3,
+        "product": "unstrung_maple_longbow",
+        "material": "maple_logs"
+      },
+      {
+        "activity": "Fletch adamant_arrow",
+        "level_req": 60,
+        "xp": 10.0,
+        "product": "adamant_arrow",
+        "type": "arrows"
+      },
+      {
+        "activity": "Fletch yew_shortbow",
+        "level_req": 65,
+        "xp": 67.5,
+        "product": "yew_shortbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_yew_shortbow",
+        "level_req": 65,
+        "xp": 67.5,
+        "product": "unstrung_yew_shortbow",
+        "material": "yew_logs"
+      },
+      {
+        "activity": "Fletch adamant_dart",
+        "level_req": 67,
+        "xp": 15.0,
+        "product": "adamant_dart",
+        "type": "darts"
+      },
+      {
+        "activity": "Fletch yew_longbow",
+        "level_req": 70,
+        "xp": 75.0,
+        "product": "yew_longbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_yew_longbow",
+        "level_req": 70,
+        "xp": 75.0,
+        "product": "unstrung_yew_longbow",
+        "material": "yew_logs"
+      },
+      {
+        "activity": "Fletch rune_arrow",
+        "level_req": 75,
+        "xp": 12.5,
+        "product": "rune_arrow",
+        "type": "arrows"
+      },
+      {
+        "activity": "Fletch magic_shortbow",
+        "level_req": 80,
+        "xp": 83.2,
+        "product": "magic_shortbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_magic_shortbow",
+        "level_req": 80,
+        "xp": 83.3,
+        "product": "unstrung_magic_shortbow",
+        "material": "magic_logs"
+      },
+      {
+        "activity": "Fletch rune_dart",
+        "level_req": 81,
+        "xp": 18.8,
+        "product": "rune_dart",
+        "type": "darts"
+      },
+      {
+        "activity": "Fletch magic_longbow",
+        "level_req": 85,
+        "xp": 91.5,
+        "product": "magic_longbow",
+        "type": "bows"
+      },
+      {
+        "activity": "Fletch unstrung_magic_longbow",
+        "level_req": 85,
+        "xp": 91.5,
+        "product": "unstrung_magic_longbow",
+        "material": "magic_logs"
+      }
+    ],
+    "milestones": []
+  },
+  "herblore": {
+    "training_methods": [
+      {
+        "activity": "Make snakeweed_sol",
+        "level_req": 0,
+        "product": "snakeweed_sol",
+        "ingredient": "snake_weed"
+      },
+      {
+        "activity": "Make ardrigal_sol",
+        "level_req": 0,
+        "product": "ardrigal_sol",
+        "ingredient": "ardrigal"
+      },
+      {
+        "activity": "Make guamvial",
+        "level_req": 3,
+        "product": "guamvial",
+        "ingredient": "guam_leaf"
+      },
+      {
+        "activity": "Make 3dose1attack",
+        "level_req": 3,
+        "product": "3dose1attack",
+        "ingredient": "eye_of_newt"
+      },
+      {
+        "activity": "Make marrentillvial",
+        "level_req": 5,
+        "product": "marrentillvial",
+        "ingredient": "marentill"
+      },
+      {
+        "activity": "Make 3doseantipoison",
+        "level_req": 5,
+        "product": "3doseantipoison",
+        "ingredient": "unicorn_horn_dust"
+      },
+      {
+        "activity": "Make tarrominvial",
+        "level_req": 12,
+        "product": "tarrominvial",
+        "ingredient": "tarromin"
+      },
+      {
+        "activity": "Make 3dose1strength",
+        "level_req": 12,
+        "product": "3dose1strength",
+        "ingredient": "limpwurt_root"
+      },
+      {
+        "activity": "Make harralandervial",
+        "level_req": 22,
+        "product": "harralandervial",
+        "ingredient": "harralander"
+      },
+      {
+        "activity": "Make 3dosestatrestore",
+        "level_req": 22,
+        "product": "3dosestatrestore",
+        "ingredient": "red_spiders_eggs"
+      },
+      {
+        "activity": "Make blamish_oil",
+        "level_req": 25,
+        "product": "blamish_oil",
+        "ingredient": "blamish_snail_slime"
+      },
+      {
+        "activity": "Make ranarrvial",
+        "level_req": 30,
+        "product": "ranarrvial",
+        "ingredient": "ranarr_weed"
+      },
+      {
+        "activity": "Make 3dose1defense",
+        "level_req": 30,
+        "product": "3dose1defense",
+        "ingredient": "white_berries"
+      },
+      {
+        "activity": "Make 3doseprayerrestore",
+        "level_req": 38,
+        "product": "3doseprayerrestore",
+        "ingredient": "snape_grass"
+      },
+      {
+        "activity": "Make iritvial",
+        "level_req": 45,
+        "product": "iritvial",
+        "ingredient": "irit_leaf"
+      },
+      {
+        "activity": "Make 3dose2attack",
+        "level_req": 45,
+        "product": "3dose2attack",
+        "ingredient": "eye_of_newt"
+      },
+      {
+        "activity": "Make 3dose2antipoison",
+        "level_req": 48,
+        "product": "3dose2antipoison",
+        "ingredient": "unicorn_horn_dust"
+      },
+      {
+        "activity": "Make avantoevial",
+        "level_req": 50,
+        "product": "avantoevial",
+        "ingredient": "avantoe"
+      },
+      {
+        "activity": "Make 3dosefisherspotion",
+        "level_req": 50,
+        "product": "3dosefisherspotion",
+        "ingredient": "snape_grass"
+      },
+      {
+        "activity": "Make kwuarmvial",
+        "level_req": 55,
+        "product": "kwuarmvial",
+        "ingredient": "kwuarm"
+      },
+      {
+        "activity": "Make 3dose2strength",
+        "level_req": 55,
+        "product": "3dose2strength",
+        "ingredient": "limpwurt_root"
+      },
+      {
+        "activity": "Make weapon_poison",
+        "level_req": 60,
+        "product": "weapon_poison",
+        "ingredient": "dragon_scale_dust"
+      },
+      {
+        "activity": "Make cadantinevial",
+        "level_req": 66,
+        "product": "cadantinevial",
+        "ingredient": "cadantine"
+      },
+      {
+        "activity": "Make 3dose2defense",
+        "level_req": 66,
+        "product": "3dose2defense",
+        "ingredient": "white_berries"
+      },
+      {
+        "activity": "Make lantadymevial",
+        "level_req": 69,
+        "product": "lantadymevial",
+        "ingredient": "lantadyme"
+      },
+      {
+        "activity": "Make 3dose1antidragon",
+        "level_req": 69,
+        "product": "3dose1antidragon",
+        "ingredient": "dragon_scale_dust"
+      },
+      {
+        "activity": "Make dwarfweedvial",
+        "level_req": 72,
+        "product": "dwarfweedvial",
+        "ingredient": "dwarf_weed"
+      },
+      {
+        "activity": "Make 3doserangerspotion",
+        "level_req": 72,
+        "product": "3doserangerspotion",
+        "ingredient": "wine_of_zamorak"
+      },
+      {
+        "activity": "Make torstolvial",
+        "level_req": 78,
+        "product": "torstolvial",
+        "ingredient": "torstol"
+      },
+      {
+        "activity": "Make 3dosepotionofzamorak",
+        "level_req": 78,
+        "product": "3dosepotionofzamorak",
+        "ingredient": "jangerberries"
+      }
+    ],
+    "milestones": []
+  },
+  "runecraft": {
+    "training_methods": [
+      {
+        "activity": "Craft Air runes",
+        "level_req": 1,
+        "xp": 5.0,
+        "product": "airrune",
+        "talisman": "air_talisman",
+        "members": false
+      },
+      {
+        "activity": "Craft Mind runes",
+        "level_req": 2,
+        "xp": 5.5,
+        "product": "mindrune",
+        "talisman": "mind_talisman",
+        "members": false
+      },
+      {
+        "activity": "Craft Water runes",
+        "level_req": 5,
+        "xp": 6.0,
+        "product": "waterrune",
+        "talisman": "water_talisman",
+        "members": false
+      },
+      {
+        "activity": "Craft Earth runes",
+        "level_req": 9,
+        "xp": 6.5,
+        "product": "earthrune",
+        "talisman": "earth_talisman",
+        "members": false
+      },
+      {
+        "activity": "Craft Fire runes",
+        "level_req": 14,
+        "xp": 7.0,
+        "product": "firerune",
+        "talisman": "fire_talisman",
+        "members": false
+      },
+      {
+        "activity": "Craft Body runes",
+        "level_req": 20,
+        "xp": 7.5,
+        "product": "bodyrune",
+        "talisman": "body_talisman",
+        "members": false
+      },
+      {
+        "activity": "Craft Cosmic runes",
+        "level_req": 27,
+        "xp": 8.0,
+        "product": "cosmicrune",
+        "talisman": "cosmic_talisman",
+        "members": true
+      },
+      {
+        "activity": "Craft Chaos runes",
+        "level_req": 35,
+        "xp": 8.5,
+        "product": "chaosrune",
+        "talisman": "chaos_talisman",
+        "members": true
+      },
+      {
+        "activity": "Craft Nature runes",
+        "level_req": 44,
+        "xp": 9.0,
+        "product": "naturerune",
+        "talisman": "nature_talisman",
+        "members": true
+      },
+      {
+        "activity": "Craft Law runes",
+        "level_req": 54,
+        "xp": 9.5,
+        "product": "lawrune",
+        "talisman": "law_talisman",
+        "members": true
+      },
+      {
+        "activity": "Craft Death runes",
+        "level_req": 65,
+        "xp": 10.0,
+        "product": "deathrune",
+        "talisman": "death_talisman",
+        "members": true
+      }
+    ],
+    "milestones": [
+      {
+        "level": 1,
+        "unlocks": "Air rune crafting"
+      },
+      {
+        "level": 2,
+        "unlocks": "Mind rune crafting"
+      },
+      {
+        "level": 5,
+        "unlocks": "Water rune crafting"
+      },
+      {
+        "level": 9,
+        "unlocks": "Earth rune crafting"
+      },
+      {
+        "level": 14,
+        "unlocks": "Fire rune crafting"
+      },
+      {
+        "level": 20,
+        "unlocks": "Body rune crafting"
+      },
+      {
+        "level": 27,
+        "unlocks": "Cosmic rune crafting"
+      },
+      {
+        "level": 35,
+        "unlocks": "Chaos rune crafting"
+      },
+      {
+        "level": 44,
+        "unlocks": "Nature rune crafting"
+      },
+      {
+        "level": 54,
+        "unlocks": "Law rune crafting"
+      },
+      {
+        "level": 65,
+        "unlocks": "Death rune crafting"
+      }
+    ]
+  },
+  "prayer": {
+    "training_methods": [],
+    "milestones": [
+      {
+        "level": 1,
+        "unlocks": "Thick Skin"
+      },
+      {
+        "level": 4,
+        "unlocks": "Burst of Strength"
+      },
+      {
+        "level": 7,
+        "unlocks": "Clarity of Thought"
+      },
+      {
+        "level": 10,
+        "unlocks": "Rock Skin"
+      },
+      {
+        "level": 13,
+        "unlocks": "Superhuman Strength"
+      },
+      {
+        "level": 16,
+        "unlocks": "Improved Reflexes"
+      },
+      {
+        "level": 19,
+        "unlocks": "Rapid Restore"
+      },
+      {
+        "level": 22,
+        "unlocks": "Rapid Heal"
+      },
+      {
+        "level": 25,
+        "unlocks": "Protect Item"
+      },
+      {
+        "level": 28,
+        "unlocks": "Steel Skin"
+      },
+      {
+        "level": 31,
+        "unlocks": "Ultimate Strength"
+      },
+      {
+        "level": 34,
+        "unlocks": "Incredible Reflexes"
+      },
+      {
+        "level": 37,
+        "unlocks": "Protect from Magic"
+      },
+      {
+        "level": 40,
+        "unlocks": "Protect from Missiles"
+      },
+      {
+        "level": 43,
+        "unlocks": "Protect from Melee"
+      }
+    ]
+  },
+  "magic": {
+    "training_methods": [
+      {
+        "activity": "enchant_level1",
+        "level_req": 7,
+        "xp": 17.5,
+        "members": false,
+        "runes_required": "waterrune,1,cosmicrune,1,null,null"
+      },
+      {
+        "activity": "bones_to_bananas",
+        "level_req": 15,
+        "xp": 25.0,
+        "members": false,
+        "runes_required": "earthrune,2,waterrune,2,naturerune,1"
+      },
+      {
+        "activity": "low_alch",
+        "level_req": 21,
+        "xp": 31.0,
+        "members": false,
+        "runes_required": "naturerune,1,firerune,3,null,null"
+      },
+      {
+        "activity": "teleport_varrock",
+        "level_req": 25,
+        "xp": 35.0,
+        "members": false,
+        "runes_required": "firerune,1,airrune,3,lawrune,1"
+      },
+      {
+        "activity": "enchant_level2",
+        "level_req": 27,
+        "xp": 37.0,
+        "members": false,
+        "runes_required": "airrune,3,cosmicrune,1,null,null"
+      },
+      {
+        "activity": "teleport_lumbridge",
+        "level_req": 31,
+        "xp": 41.0,
+        "members": false,
+        "runes_required": "earthrune,1,airrune,3,lawrune,1"
+      },
+      {
+        "activity": "telegrab",
+        "level_req": 33,
+        "xp": 43.0,
+        "members": false,
+        "runes_required": "airrune,1,lawrune,1,null,null"
+      },
+      {
+        "activity": "teleport_falador",
+        "level_req": 37,
+        "xp": 48.0,
+        "members": false,
+        "runes_required": "waterrune,1,airrune,3,lawrune,1"
+      },
+      {
+        "activity": "superheat",
+        "level_req": 43,
+        "xp": 53.0,
+        "members": false,
+        "runes_required": "naturerune,1,firerune,4,null,null"
+      },
+      {
+        "activity": "teleport_camelot",
+        "level_req": 45,
+        "xp": 55.5,
+        "members": true,
+        "runes_required": "airrune,5,lawrune,1,null,null"
+      },
+      {
+        "activity": "enchant_level3",
+        "level_req": 49,
+        "xp": 59.0,
+        "members": false,
+        "runes_required": "firerune,5,cosmicrune,1,null,null"
+      },
+      {
+        "activity": "teleport_ardougne",
+        "level_req": 51,
+        "xp": 61.0,
+        "members": true,
+        "runes_required": "waterrune,2,lawrune,2,null,null"
+      },
+      {
+        "activity": "high_alch",
+        "level_req": 55,
+        "xp": 65.0,
+        "members": false,
+        "runes_required": "naturerune,1,firerune,5,null,null"
+      },
+      {
+        "activity": "charge_water_orb",
+        "level_req": 56,
+        "xp": 66.0,
+        "members": true,
+        "runes_required": "waterrune,30,cosmicrune,3,null,null"
+      },
+      {
+        "activity": "enchant_level4",
+        "level_req": 57,
+        "xp": 67.0,
+        "members": false,
+        "runes_required": "earthrune,10,cosmicrune,1,null,null"
+      },
+      {
+        "activity": "teleport_watchtower",
+        "level_req": 58,
+        "xp": 68.0,
+        "members": true,
+        "runes_required": "earthrune,2,lawrune,2,null,null"
+      },
+      {
+        "activity": "charge_earth_orb",
+        "level_req": 60,
+        "xp": 70.0,
+        "members": true,
+        "runes_required": "earthrune,30,cosmicrune,3,null,null"
+      },
+      {
+        "activity": "charge_fire_orb",
+        "level_req": 63,
+        "xp": 73.0,
+        "members": true,
+        "runes_required": "firerune,30,cosmicrune,3,null,null"
+      },
+      {
+        "activity": "charge_air_orb",
+        "level_req": 66,
+        "xp": 76.0,
+        "members": true,
+        "runes_required": "airrune,30,cosmicrune,3,null,null"
+      },
+      {
+        "activity": "enchant_level5",
+        "level_req": 68,
+        "xp": 78.0,
+        "members": true,
+        "runes_required": "earthrune,15,waterrune,15,cosmicrune,1"
+      },
+      {
+        "activity": "charge",
+        "level_req": 80,
+        "xp": 180.0,
+        "members": true,
+        "runes_required": "firerune,3,bloodrune,3,airrune,3"
+      }
+    ],
+    "milestones": []
+  },
+  "thieving": {
+    "training_methods": [
+      {
+        "activity": "Pickpocket man's pocket",
+        "level_req": 1,
+        "xp": 8.0,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Pickpocket woman's pocket",
+        "level_req": 1,
+        "xp": 8.0,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Steal from baker's stall",
+        "level_req": 5,
+        "xp": 16.0,
+        "type": "stall"
+      },
+      {
+        "activity": "Steal from tea stall",
+        "level_req": 5,
+        "xp": 16.0,
+        "type": "stall"
+      },
+      {
+        "activity": "Pickpocket farmer's pocket",
+        "level_req": 10,
+        "xp": 14.5,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Steal from silk stall",
+        "level_req": 20,
+        "xp": 24.0,
+        "type": "stall"
+      },
+      {
+        "activity": "Pickpocket warrior's pocket",
+        "level_req": 25,
+        "xp": 26.0,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Pickpocket rogue's pocket",
+        "level_req": 32,
+        "xp": 36.5,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Steal from fur stall",
+        "level_req": 35,
+        "xp": 36.0,
+        "type": "stall"
+      },
+      {
+        "activity": "Pickpocket guard's pocket",
+        "level_req": 40,
+        "xp": 46.8,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Steal from silver stall",
+        "level_req": 50,
+        "xp": 54.0,
+        "type": "stall"
+      },
+      {
+        "activity": "Pickpocket knight's pocket",
+        "level_req": 55,
+        "xp": 84.3,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Pickpocket watchman's pocket",
+        "level_req": 65,
+        "xp": 137.5,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Steal from spice stall",
+        "level_req": 65,
+        "xp": 81.0,
+        "type": "stall"
+      },
+      {
+        "activity": "Pickpocket paladin's pocket",
+        "level_req": 70,
+        "xp": 151.8,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Pickpocket gnome's pocket",
+        "level_req": 75,
+        "xp": 198.3,
+        "type": "pickpocket"
+      },
+      {
+        "activity": "Steal from gem stall",
+        "level_req": 75,
+        "xp": 16.0,
+        "type": "stall"
+      },
+      {
+        "activity": "Pickpocket hero's pocket",
+        "level_req": 80,
+        "xp": 273.3,
+        "type": "pickpocket"
+      }
+    ],
+    "milestones": [
+      {
+        "level": 1,
+        "unlocks": "Pickpocket man's pocket"
+      },
+      {
+        "level": 5,
+        "unlocks": "Steal from baker's stall"
+      },
+      {
+        "level": 10,
+        "unlocks": "Pickpocket farmer's pocket"
+      },
+      {
+        "level": 20,
+        "unlocks": "Steal from silk stall"
+      },
+      {
+        "level": 25,
+        "unlocks": "Pickpocket warrior's pocket"
+      },
+      {
+        "level": 32,
+        "unlocks": "Pickpocket rogue's pocket"
+      },
+      {
+        "level": 35,
+        "unlocks": "Steal from fur stall"
+      },
+      {
+        "level": 40,
+        "unlocks": "Pickpocket guard's pocket"
+      },
+      {
+        "level": 50,
+        "unlocks": "Steal from silver stall"
+      },
+      {
+        "level": 55,
+        "unlocks": "Pickpocket knight's pocket"
+      },
+      {
+        "level": 65,
+        "unlocks": "Pickpocket watchman's pocket"
+      },
+      {
+        "level": 70,
+        "unlocks": "Pickpocket paladin's pocket"
+      },
+      {
+        "level": 75,
+        "unlocks": "Pickpocket gnome's pocket"
+      },
+      {
+        "level": 80,
+        "unlocks": "Pickpocket hero's pocket"
+      }
+    ]
+  },
+  "firemaking": {
+    "training_methods": [
+      {
+        "activity": "Burn logs",
+        "level_req": 1,
+        "xp": 40,
+        "material": "logs"
+      },
+      {
+        "activity": "Burn oak_logs",
+        "level_req": 15,
+        "xp": 60,
+        "material": "oak_logs"
+      },
+      {
+        "activity": "Burn willow_logs",
+        "level_req": 30,
+        "xp": 90,
+        "material": "willow_logs"
+      },
+      {
+        "activity": "Burn maple_logs",
+        "level_req": 45,
+        "xp": 135,
+        "material": "maple_logs"
+      },
+      {
+        "activity": "Burn yew_logs",
+        "level_req": 60,
+        "xp": 202.5,
+        "material": "yew_logs"
+      },
+      {
+        "activity": "Burn magic_logs",
+        "level_req": 75,
+        "xp": 303.8,
+        "material": "magic_logs"
+      }
+    ],
+    "milestones": [
+      {
+        "level": 15,
+        "unlocks": "Burn oak_logs"
+      },
+      {
+        "level": 30,
+        "unlocks": "Burn willow_logs"
+      },
+      {
+        "level": 45,
+        "unlocks": "Burn maple_logs"
+      },
+      {
+        "level": 60,
+        "unlocks": "Burn yew_logs"
+      },
+      {
+        "level": 75,
+        "unlocks": "Burn magic_logs"
+      }
+    ]
+  }
+}
